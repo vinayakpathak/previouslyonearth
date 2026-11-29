@@ -6,17 +6,19 @@ Where you have been on the trip, in your own words, with the newest day at the e
 
 The pizza was decent. Incredibly fatty. Not something I want to go to again and again.
 
-## Thursday 26 November 2026: Plaza de Mayo, La Ideal, Barrio Chino and Barrancas de Belgrano
+## Wednesday 25 November 2026: Barrio Chino and Barrancas de Belgrano
+
+We went to Barrio Chino for dinner. I am fascinated by the fact that Buenos Aires has a nontrivial Asian population. I didn't think Chinese people would want to immigrate all the way to Argentina. Walking around in Barrio Chino was OK. It wasn't very deep or anything. We ate at a Korean restaurant.
+
+Then we also went to a nearby park (Barrancas de Belgrano) where they were doing a milonga. It was quite different from the tango I had heard about. It seemed like people already had partners. There was no trying to make eye contact to get people's attention business. Also, people were quite old and the dance was very slow.
+
+## Thursday 26 November 2026: Plaza de Mayo and La Ideal
 
 We went to Plaza de Mayo at 3:30 and we saw the Madres march. It gave me goosebumps and I also felt emotional to know that those women had their kids kidnapped and they never found them. We marched with the Madres for a bit. This was really the highlight of the day. I felt quite some solidarity with them for some reason, even though I don't really have much to do with their movement.
 
 Also, looking at Casa Rosada and imagining Eva Perón giving her iconic speeches from there was amazing.
 
 We also then walked on the diagonal road to La Ideal. The cafe La Ideal was very palatial, I don't know why. It was also overpriced. It was an OK experience.
-
-We went to Barrio Chino for dinner. I am fascinated by the fact that Buenos Aires has a nontrivial Asian population. I didn't think Chinese people would want to immigrate all the way to Argentina. Walking around in Barrio Chino was OK. It wasn't very deep or anything. We ate at a Korean restaurant.
-
-Then we also went to a nearby park (Barrancas de Belgrano) where they were doing a milonga. It was quite different from the tango I had heard about. It seemed like people already had partners. There was no trying to make eye contact to get people's attention business. Also, people were quite old and the dance was very slow.
 
 ## Friday 27 November 2026: Dinner at La Aguada
 
