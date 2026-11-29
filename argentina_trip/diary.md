@@ -19,3 +19,7 @@ We also then walked on the diagonal road to La Ideal. The cafe La Ideal was very
 They suggested two dishes that they said were good and traditional. One was a steak simmered in milk (matambre a la leche). They said it becomes really soft. But it was quite a disappointment. It came with stuff that looked like milk curds. I mean, the taste was OK. It was garlicky. But still, the thought of eating it with milk curds was quite gross.
 
 They also recommended this veggie dish, which looked like a mix of many different kinds of veggies, but then they added loads of cheese on top. And the veggies weren't even well seasoned. So overall a pretty disappointing dinner.
+
+## Saturday 28 November 2026: ESMA
+
+I went to ESMA but didn't go to Parque de la Memoria. ESMA was quite an intense experience. It was interesting to see many of the things up close that I had only read about. We saw the places where they tortured people, and the place where the cells were, and the places where they took pregnant women to give birth to their kids. It was quite depressing to see all of it.
