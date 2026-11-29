@@ -57,7 +57,7 @@ Where you have already been is in [diary.md](diary.md).
 ## Pizza and the Italians (your chapter, Winter)
 
 - **Güerrín** (Corrientes 1368, since 1932). This is the Buenos Aires pizza your chapter breaks off at: thick, baked in a pan, eaten standing at the counter with a slice of fainá (Genoese chickpea bread) on top. Go on a night walk down Corrientes, Winter's "Broadway", past "the great bookshops" he browsed. **When:** any night, 22:00 to midnight. It's open 11:00–1:00, until 2:00 on Friday and Saturday, and the queues are worst at lunch and around 21:00.
-- **Ñoquis del 29.** An Italian-immigrant custom: gnocchi on the 29th of the month, with a banknote under the plate for luck. The classic place is **Pierino** (Lavalle 3499, Almagro), an Italian trattoria more than a century old, whose ñoquis Time Out counts among the city's best. You choose the sauce. Book on WhatsApp (11 5589-1235); sources disagree on whether it opens on Sunday evenings. **When:** dinner on Sun 29 Nov or Tue 29 Dec.
+- **Ñoquis del 29.** An Italian-immigrant custom: gnocchi on the 29th of the month, with a banknote under the plate for luck. The classic place is **Pierino** (Lavalle 3499, Almagro), an Italian trattoria more than a century old, whose ñoquis Time Out counts among the city's best. You choose the sauce. Book on WhatsApp (11 5589-1235); sources disagree on whether it opens on Sunday evenings. For the cheap version, **Pippo** (Paraná 356, since 1936) had ñoquis from about ARS 7,500 in March 2026; there's usually a queue, but it moves fast. Cheaper still is what most families do: buy fresh ñoquis from a pasta shop and cook them at home. **When:** lunch or dinner on Sun 29 Nov or Tue 29 Dec.
 - **Museo de la Inmigración**, in the 1911 Hotel de Inmigrantes, where new arrivals were put up free. **When:** Wednesday to Sunday, 11:00–18:00, free. There's a weekend guided tour at 15:00.
 
 ## Gauchos (Guerriero, Hudson)
@@ -131,6 +131,7 @@ Two outings cover most of it. Downtown, in daylight: the steel Evitas, then the 
 - Pedemonte: [city heritage](https://buenosaires.gob.ar/areas/cultura/cpphc/sitios/detalle.php?id=15), [Mercado](https://mercado.com.ar/revista/numero-908/la-mesa-siempre-servida/)
 - [Güerrín](https://www.iprofesional.com/turismo/456072-la-pizzeria-de-corrientes-que-siempre-tiene-fila-cuanto-cuesta-comer-y-que-pedir)
 - Pierino: [Time Out](https://www.timeout.com/es/buenos-aires/mejores-noquis-pastas-restaurantes-comida-cantinas), [Infogastronómica](https://www.infogastronomica.com.ar/la-fabulosa-cantina-italiana-que-sirve-los-mejores-ravioles-de-toda-caba-los-platos-son-super-abundantes-y-para-compartir/)
+- Pippo: [Canal 26](https://www.canal26.com/turismo/2026/03/29/noquis-del-29-en-buenos-aires-3-bodegones-imperdibles-para-comer-bien-y-gastar-poco-este-domingo/)
 - MATE BA: [La Nación](https://www.lanacion.com.ar/que-sale/del-chipa-y-la-pastafrola-a-las-catas-a-ciegas-de-mate-como-sera-el-festival-gratis-en-avenida-de-nid27112026/)
 - [The Corrientes bookshops (Turismo BA)](https://turismo.buenosaires.gob.ar/es/article/las-librer%C3%ADas-de-calle-corrientes)
 - [Museo de la Inmigración](https://museos.untref.edu.ar/en/museum-of-immigration)
