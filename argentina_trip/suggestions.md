@@ -12,6 +12,7 @@ Where you have already been is in [diary.md](diary.md).
 | Sat 28 Nov, 12 Dec, 26 Dec | Free guided tour of Chacarita cemetery, 10:00 |
 | Sun 29 Nov, Tue 29 Dec | Ñoquis del 29 (see below) |
 | Sun 29 Nov | MATE BA, a free mate festival on Avenida de Mayo (800 block), 11:00–19:00, the day before the Día Nacional del Mate |
+| Mon 30 Nov – Sun 6 Dec | Semana del Mate: tastings and workshops around the city (see Mate, below) |
 | Sat 5 – Tue 8 Dec | Long weekend: crowds and holiday hours |
 | Thu 10 Dec | Human Rights Day. In 2025 the December human-rights march was on that week's Thursday, so expect a bigger crowd than usual |
 | Fri 11 Dec | Día del Tango (Gardel's birthday). In 2025 there was a free week of events, 10–14 Dec |
@@ -66,6 +67,16 @@ Where you have already been is in [diary.md](diary.md).
 - **Museo de Arte Popular José Hernández** (Av. del Libertador 2373). Gaucho silver, mate gourds and ponchos. It's named after the author of *Martín Fierro*, which Guerriero's dancers read. **When:** Tuesday to Friday 13:00–19:00, weekends 10:00–20:00, free on Wednesdays.
 - **La Morena** (Austria 2032, between Juncal and French). A restaurant of northern food that turns into a peña every night: from about 23:00, regulars and guests play guitar and sing at the tables. They play chacareras, zambas and cuecas, and Guerriero's dancers dance the zamba and the cueca at Laborde. Order empanadas salteñas, humita or a tamal. **When:** any night from about 22:00. The singing gets going after midnight, and from Thursday to Saturday it runs late. Book on 11 6016-9415.
 - **A chacarera or gato lesson.** This is the dance you watched at MATE BA: couples circle each other with their arms raised, snapping their fingers, while the men stamp their feet. The steps are simple, and you can start from nothing. **Folklore Estudio** in the Abasto teaches the chacarera, the gato and the zamba from scratch; Time Out warns that its beginners' classes move fast, so ask for the *básico inicial* level. **Cursos de Folklore** runs a beginners' course that covers the gato and the chacarera. Afterwards, try it out at a peña, such as La Morena. **When:** I couldn't find either school's December timetable, so ask first.
+
+## Mate (France)
+
+France explains the ritual: mate is "usually a communal event", one gourd of shredded leaves filled with hot water, sipped through a metal straw, then refilled and passed on. These places teach you to taste the differences. You like it strong, so ask to compare a sin palo yerba with a smoked (barbacuá) one.
+
+- **Museo del Mate** (Av. de Mayo 853). The museum behind MATE BA, in the building of the old Bazar Inglés, a few doors from the Café Tortoni. Its guided tastings compare several yerbas by aroma, body and bitterness, show you how to prepare them, and add a short history. In May 2026 tickets with a tasting cost roughly ARS 10,000–27,000, depending on the option and the source; they're on Passline. Nothing suggests the tastings are offered in English. **When:** sources disagree: daily 9:00–19:00 (last entry 18:30), or Tuesday to Sunday 10:00–18:00. Take Line A to Piedras or Line C to Avenida de Mayo.
+- **The Mate Station** (Gascón 1478, Palermo). A new mate bar from the people behind Laska Mates. Its tasting of three yerbas, smoked, organic and sin palo, costs ARS 25,500; a plain mateada, with a thermos and the yerba of your choice, is ARS 8,500. **When:** its hours weren't published, so check before going.
+- **A workshop in English.** Mate and Co's "Become a Mate Expert" (on Viator) and the "Yerba Mate Experience" (on Tripadvisor) are small-group sessions in Palermo. You learn to prepare mate and compare yerbas from Argentina, Uruguay, Brazil and Paraguay, with pastries. **When:** see the listings for times and prices.
+- **The Semana del Mate** (30 November – 6 December 2026), the first national mate week, with tastings and workshops at shops and cafés. There's no single programme; the venues post theirs on the Semana del Mate Instagram account.
+- For old silver gourds, see the José Hernández museum, under Gauchos.
 
 ## Tierra del Fuego (Bridges, your chapter)
 
@@ -133,7 +144,10 @@ Two outings cover most of it. Downtown, in daylight: the steel Evitas, then the 
 - [Güerrín](https://www.iprofesional.com/turismo/456072-la-pizzeria-de-corrientes-que-siempre-tiene-fila-cuanto-cuesta-comer-y-que-pedir)
 - Pierino: [Time Out](https://www.timeout.com/es/buenos-aires/mejores-noquis-pastas-restaurantes-comida-cantinas), [Infogastronómica](https://www.infogastronomica.com.ar/la-fabulosa-cantina-italiana-que-sirve-los-mejores-ravioles-de-toda-caba-los-platos-son-super-abundantes-y-para-compartir/)
 - Pippo: [Canal 26](https://www.canal26.com/turismo/2026/03/29/noquis-del-29-en-buenos-aires-3-bodegones-imperdibles-para-comer-bien-y-gastar-poco-este-domingo/)
-- MATE BA: [La Nación](https://www.lanacion.com.ar/que-sale/del-chipa-y-la-pastafrola-a-las-catas-a-ciegas-de-mate-como-sera-el-festival-gratis-en-avenida-de-nid27112026/)
+- Museo del Mate: [Canal 26 (tasting)](https://www.canal26.com/turismo/2026/05/23/cata-de-yerba-en-el-museo-del-mate-guia-para-distinguir-aromas-y-sabores/), [Canal 26 (visit)](https://www.canal26.com/turismo/2026/05/30/el-museo-del-mate-tiene-yerbas-para-todos-los-gustos-cuales-probar-cuanto-salen-y-como-llegar/)
+- [The Mate Station (Canal 26)](https://www.canal26.com/turismo/2026/11/28/ofrecen-degustacion-de-yerbas-por-25500-el-nuevo-bar-de-palermo-que-reivindica-al-mate-con-combos-para-acompanar-con-medialuna-alfajor-o-pizza/)
+- Mate workshops in English: [Viator](https://www.viator.com/tours/Buenos-Aires/Become-a-Mate-Expert-by-Mate-and-Co/d901-337263P1), [Tripadvisor](https://www.tripadvisor.com/AttractionProductReview-g312741-d27879611-Yerba_Mate_Experience_Learn_to_Drink_Mate_like_a_Local-Buenos_Aires_Capital_Federa.html)
+- MATE BA and the Semana del Mate: [La Nación](https://www.lanacion.com.ar/que-sale/del-chipa-y-la-pastafrola-a-las-catas-a-ciegas-de-mate-como-sera-el-festival-gratis-en-avenida-de-nid27112026/)
 - [The Corrientes bookshops (Turismo BA)](https://turismo.buenosaires.gob.ar/es/article/las-librer%C3%ADas-de-calle-corrientes)
 - [Museo de la Inmigración](https://museos.untref.edu.ar/en/museum-of-immigration)
 - [Mataderos](https://turismo.buenosaires.gob.ar/es/otros-establecimientos/feria-de-mataderos)
