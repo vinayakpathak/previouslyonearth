@@ -124,6 +124,34 @@ Added on 27 November 2026, when you said you'd like to see more of Evita. In the
 
 Two outings cover most of it. Downtown, in daylight: the steel Evitas, then the CGT and the foundation's headquarters, about 20 minutes' walk east, and Luna Park, 20 minutes north of them. Dinner at the Museo Evita's restaurant makes a good end to it. The north side in a morning: Recoleta at 9:00, Plaza Evita, then the Museo Evita from 11:00.
 
+## Rihab's list
+
+Things Rihab wants to do, started on 29 November 2026. It only has things that aren't elsewhere in this file.
+
+- **The used bookstalls of Caballito.** Two parks, about 20 minutes' walk apart, have rows of stalls selling second-hand books cheaply.
+  - **Parque Rivadavia** (Av. Rivadavia and Beauchef). Books, magazines, records and films, at a fair that began more than 70 years ago as a magazine swap. Most stalls take cards. On Sundays the park also has a stamp-and-coin fair and an antiques fair.
+  - **Parque Centenario** (Leopoldo Marechal and Franklin). More stalls, and at weekends a craft fair round the park, on Av. Patricias Argentinas, with more used books. The natural history museum of Durrell's book is in this park (see Animals and horses).
+
+  **When:** both open daily, 10:00–20:00 in spring and summer. Las Violetas (below) is on Av. Rivadavia, on the way back to the centre.
+- **A walk by the river.**
+  - **Costanera Sur**, the old riverside promenade near the centre, runs along the edge of the Reserva Ecológica (see Animals and horses), whose paths lead to the river itself.
+  - **Paseo de la Costa**, in Vicente López, just north of the city: more than a kilometre of riverside paths, benches, trees and picnic lawns. Take the Mitre line from Retiro to Vicente López station and walk about ten blocks east.
+  - The Parque de la Memoria (see The dictatorship) is on the river too. The same Mitre line ends at Tigre, on the river delta, about an hour from Retiro.
+- **Cafés to read in.** First the palatial ones, then calm ones with gardens.
+  - **Las Violetas** (Av. Rivadavia 3899, Almagro). A confitería from 1884, with stained glass and marble. There can be a queue. **When:** daily, from the morning to about midnight.
+  - **El Ateneo Grand Splendid** (Av. Santa Fe 1860). A 1919 theatre turned bookshop, with a café on the old stage. It's busy with tourists, so not the calmest.
+  - **Confitería del Molino** (Callao and Rivadavia, by Congress). The great Art Nouveau café hasn't reopened as a café, but it runs free guided tours. Places are released on its website on Fridays at 12:00.
+  - **Muyè** (Ayacucho 1563, Recoleta). A century-old house that belonged to a nephew of President Carlos Pellegrini, with tables in its inner garden and specialty coffee. **When:** daily, 12:00 to midnight.
+  - **Casa Cavia** (Cavia 2985, Palermo Chico). An old mansion with a café, a bookshop and one of the city's most beautiful patios.
+  - **Eterna Cadencia** (Honduras 5574, Palermo). A bookshop with a café and an inner patio, made for reading.
+  - **The National Library's café** (Agüero 2502), on the top floor, looks out over the Palermo parks. The library stands where Evita died (see Eva Perón).
+- **Food from Paraguay, Bolivia and Chile.**
+  - **Paraguay: Tal Cual Bar** (Juncal 2858, Recoleta). A cheap bodegón whose owner, Eva Jacquet González, turned it Paraguayan: chipa, Paraguayan empanadas and more. **When:** Tuesday to Saturday 9:00–midnight, Sunday 12:00–18:00, though these hours may be out of date.
+  - **Bolivia: Liniers**, the Bolivian neighbourhood at the city's western edge, has a market and small restaurants. Try salteñas, sweet-crusted empanadas with a juicy stew inside. Restaurante de Miriam (Ibarrola 7184) serves sopa de maní (peanut soup), pique macho and chairo, and Salteñería El Conejo, the best-known salteña shop, has a branch there. Take the Sarmiento line from Once to Liniers.
+  - **Chile: Pirrukén** (Guardia Vieja 3700, Almagro) has empanadas de pino, completos (loaded hot dogs), chorrillana and sopaipillas with pebre. **Los Chilenos** (Suipacha 1024, Retiro) is an old Chilean restaurant known for seafood such as congrio.
+
+  **When:** most of these listings are a few years old, so check they're still open.
+
 ## Sources
 
 - Mothers' march: [Tiempo Argentino](https://www.tiempoar.com.ar/ta_article/madres-abuelas-y-representantes-de-la-cgt-cta-y-utep-concretaron-un-acto-por-los-derechos-humanos-y-en-rechazo-a-las-politicas-de-milei/amp/), [Conclusión](https://www.conclusion.com.ar/?p=1364904)
@@ -171,3 +199,7 @@ Two outings cover most of it. Downtown, in daylight: the steel Evitas, then the 
 - Plaza Evita: [Ámbito](https://www.ambito.com/politica/eva-peron/que-paso-el-lugar-el-que-murio-evita-n5494775), [city heritage listing](https://buenosaires.gob.ar/areas/cultura/cpphc/sitios/detalle.php?id=27), [Turismo BA](https://turismo.buenosaires.gob.ar/en/article/political-monuments)
 - CGT: [Unidiversidad](https://www.unidiversidad.com.ar/el-robo-del-cuerpo-de-eva-de-una-obsesion-psicopata-al-plan-furtivo-contra-un-simbolo-peligroso), [Público](https://www.publico.es/internacional/robo-cadaver-eva-peron-paso-cuerpo-primera-dama-peronismo.html), [UNESCO](https://whc.unesco.org/fr/listesindicatives/6696), [Turismo BA (foundation building)](https://turismo.buenosaires.gob.ar/es/otros-establecimientos/facultad-de-ingenier%C3%ADa-sede-paseo-col%C3%B3n), [Law 26.714](https://www.argentina.gob.ar/normativa/nacional/ley-26714-192246/texto)
 - República de los Niños: [Canal 26](https://www.canal26.com/turismo/2026/04/13/la-republica-de-los-ninos-en-buenos-aires-donde-queda-y-como-llegar-en-tren/), [iProfesional](https://www.iprofesional.com/turismo/428694-republica-de-los-ninos-2025-precios-ofertas-y-como-llegar)
+- Bookstalls: [city site](https://buenosaires.gob.ar/libros), [Turismo BA: Parque Rivadavia](https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-libros-del-parque-rivadavia), [Turismo BA: Parque Centenario](https://turismo.buenosaires.gob.ar/es/atractivo/ferias-en-el-parque-centenario), [Canal 26](https://www.canal26.com/historia/2026/03/07/empezo-hace-mas-de-70-anos-como-canje-de-revistas-y-hoy-es-una-de-las-ferias-de-libros-mas-importantes-de-buenos-aires/)
+- Riverside walks: [Turismo BA: Costanera Sur](https://turismo.buenosaires.gob.ar/es/atractivo/costanera-sur), [iProfesional](https://www.iprofesional.com/turismo/428882-mejores-escapadas-orillas-del-rio-buenos-aires), [El Cronista on the Paseo de la Costa](https://www.cronista.com/informacion-gral/paseo-de-la-costa-vicente-lopez-todos-los-cambios-que-comenzaron-a-regir-en-diciembre)
+- Cafés: [Las Violetas (Wikipedia)](https://en.wikipedia.org/wiki/Caf%C3%A9_Las_Violetas), [Las Violetas (Yelp)](https://www.yelp.com/biz/las-violetas-buenos-aires-6), [Confitería del Molino (El Cronista)](https://www.cronista.com/clase/gourmet/confiteria-del-molino-como-reservar-tu-lugar-para-recorrer-el-historico-edificio-porteno-que-reinauguro-en-2023/), [Muyè (C5N)](https://www.c5n.com/lifestyle/un-oasis-gastronomico-cocina-autor-y-cafe-especialidad-el-corazon-recoleta-n212802), [Buenos Aires Connect](https://buenosairesconnect.com/libros-librerias-cafe-patio/), [the library café (Baires Secreta)](https://bairessecreta.com/en/the-cafe-hidden-on-the-terrace-of-buenos-aires-most-iconic-brutalist-building-cafe-with-views-of-museums-and-the-palermo-woods/)
+- Paraguayan, Bolivian and Chilean food: [C5N on Tal Cual](https://www.c5n.com/lifestyle/el-bodegon-barato-buenos-aires-que-te-hace-sentir-paraguay-n159168), [La Nación (Paraguay)](https://www.lanacion.com.py/negocios/2024/05/26/local-paraguayo-en-buenos-aires-es-elogiado-por-sus-buenos-precios-y-sabores-unicos/), [Vinómanos](https://vinomanos.com/2023/08/restaurantes-bolivianos-de-buenos-aires/), [Pick Up The Fork](https://pickupthefork.com/2016/08/17/inside-barrio-boliviano-a-food-tour-of-mercado-andino-de-liniers/), [Pirrukén (Modo Turista)](https://www.tiktok.com/@modoturista/video/7288457953944816902), [Los Chilenos (Tripadvisor)](https://www.tripadvisor.co/ShowUserReviews-g312741-d5588492-r281248028-Los_Chilenos_Restaurante-Buenos_Aires_Capital_Federal_District.html)
