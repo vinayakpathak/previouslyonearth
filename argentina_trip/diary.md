@@ -29,3 +29,13 @@ They also recommended this veggie dish, which looked like a mix of many differen
 ## Saturday 28 November 2026: ESMA
 
 I went to ESMA but didn't go to Parque de la Memoria. ESMA was quite an intense experience. It was interesting to see many of the things up close that I had only read about. We saw the places where they tortured people, and the place where the cells were, and the places where they took pregnant women to give birth to their kids. It was quite depressing to see all of it.
+
+## Sunday 29 November 2026: Ñoquis at home, MATE BA and the steel Evitas
+
+Today we had gnocchi for lunch. We went to La Juvenil and purchased gnocchi and some salsa and came back home and cooked it and ate it. It was _really_ delicious. I like this sort of simple stuff. Pasta and tomatoey sauce with an appropriate amount of salt is really a great meal. I can eat it very frequently. It's better than a lot of the fancy stuff I get recommended. It kind of feels closer to home food because home food was always some simple curry with some source of carbs.
+
+Then in the late afternoon we went to the mate festival (MATE BA). There was a dance event happening there which was interesting. First some small kids came out and I think they were dressed as gauchos. The boys seemed dressed like what the people doing malambo dress as. And they were doing similar movements with their feet. Later on there was a music performance on the stage and people were dancing on the floor. I don't know if it was a standard dance. People were often dancing in circles and they would have their hands raised up in the air and they would make weird movements with their feet. It looked quite pleasant and even potentially fun. Even though neither me nor Rihab are into dancing, this looked like something that we could potentially do.
+
+The mate vendors were OK, we didn't really get to taste any mate. Some of them were friendly. Rihab talked to them in Spanish and translated for me. I purchased some mate. I need to understand more about various kinds of mate and what makes good vs bad mate etc. I was lost. I think I like the ones with a stronger taste but that's all I know so far.
+
+We also saw the big steel portrait of Evita Perón speaking into a microphone and also the area where she presumably gave a speech about being a vice president. It was nice to see those historic spots, although it didn't feel as dramatic as seeing the Casa Rosada.
