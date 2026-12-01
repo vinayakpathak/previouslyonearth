@@ -39,3 +39,7 @@ Then in the late afternoon we went to the mate festival (MATE BA). There was a d
 The mate vendors were OK, we didn't really get to taste any mate. Some of them were friendly. Rihab talked to them in Spanish and translated for me. I purchased some mate. I need to understand more about various kinds of mate and what makes good vs bad mate etc. I was lost. I think I like the ones with a stronger taste but that's all I know so far.
 
 We also saw the big steel portrait of Evita Perón speaking into a microphone and also the area where she presumably gave a speech about being a vice president. It was nice to see those historic spots, although it didn't feel as dramatic as seeing the Casa Rosada.
+
+## Monday 30 November 2026: Karu Paraguay
+
+We went to the Paraguayan place Karu Paraguay. I really didn't like it. We ordered a bunch of things for tasting but most things had cheese? And kind of a strong one? Like there was this thing that was like cornbread. But it had cheese in it. There was this other thing that was a more flat bread and it was flaky and it seemed quite promising. But again, it had cheese inside it. There was a quiche-like thing. Cheese. The two things that did not have cheese were empanadas and a cutlet-like thing with minced meat. But the empanadas had dry shredded chicken and the cutlet thing was... meh. I mean it was OK, it wasn't very flavourful.
