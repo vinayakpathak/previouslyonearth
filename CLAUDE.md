@@ -25,10 +25,11 @@ Use the `recommend-books` skill.
 
 ## The Argentina trip
 
-`argentina_trip/` is for the user's trip to Argentina. They are in Buenos Aires for a month from 25 November 2026. `suggestions.md` lists the places in the city you have suggested, tied to their books, with the best times to go. `diary.md` records where they have been.
+`argentina_trip/` is for the user's trip to Argentina. They are in Buenos Aires from 25 November 2026 until they fly out on 28 December, apart from a trip to Mendoza from 10 to 13 December. `suggestions.md` lists the places in the city you have suggested, tied to their books, with the best times to go. `plan.md` fits them into the days they have left, around their work. `diary.md` records where they have been.
 
-- When they tell you about a place they visited, add it to `diary.md` under the date of the visit, keeping the days in order. Use their words, fixing only typos. Then commit and push to `main` without asking.
+- When they tell you about a place they visited, add it to `diary.md` under the date of the visit, keeping the days in order. Use their words, fixing only typos. Tick it off in `plan.md` if it's there. Then commit and push to `main` without asking.
 - Before suggesting places, read the diary, and don't suggest places they have already been.
+- When they ask what to do today, start from that day in `plan.md`. Check that the places are open that day and that the weather suits them, then recommend from the plan. When plans change, or they miss something, move it to a free slot in `plan.md`.
 - They travel with Rihab, whose tastes differ from theirs: she liked the cheese-heavy Paraguayan food that they didn't. Don't rule a place out on their tastes alone. When suggesting a place, say what they are likely to like there and what Rihab is likely to like.
 - `suggestions.md` has a section for things Rihab wants. Add her wishes there, unless they already appear elsewhere in the file.
 

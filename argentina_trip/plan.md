@@ -1,0 +1,150 @@
+# Buenos Aires plan
+
+When to fit in the places from [suggestions.md](suggestions.md) over the rest of your stay. Claude made this plan on 1 December 2026 and keeps it up to date. It ticks things off as you do them (what you thought of them goes in [diary.md](diary.md)) and moves anything you miss to a free slot. When you ask what to do today, Claude starts from that day here, checks that the places are open and the weather is right, and says what each of you is likely to like.
+
+## How it fits
+
+- **Weekday evenings** are free from about 19:30, after most museums have closed. They get cafés, dinners, a milonga or a class, and some evenings are left free for cooking at home.
+- **Weekends and the days off at Christmas** get the daytime places. Each of those days stays in one part of town.
+- **Only one outing needs a weekday break from work,** and it's optional.
+- **Assumed:** you work Monday to Friday until Friday 18 December, including Mon 7 and Tue 8, which are local holidays, and you're off from Monday 21. If that's wrong, say so and Claude will reshuffle.
+- **Missed while you're in Mendoza (10–13 December):** the Human Rights Day march, Gardel's birthday and the polo final. You also fly out the day before the next ñoquis day.
+
+## Week 1: 1–6 December
+
+### Tue 1, evening
+- [ ] Librería Hernández (Av. Corrientes 1436, until 21:00): look for a Guerriero.
+- [ ] Dinner at La Morena (book on 11 6016-9415), with the peña from about 23:00.
+
+### Wed 2, evening
+- [ ] Read in Muyè's garden (Ayacucho 1563, open until midnight). *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio.
+
+### Thu 3, evening
+- Free. Ask Folklore Estudio and Cursos de Folklore about a beginners' chacarera class on a weekday evening; Rihab could call.
+
+### Fri 4, evening
+- [ ] Salón Canning's Friday milonga (Scalabrini Ortiz 1331, from about 22:30), the one in Winter's book. Watch from a table over a late dinner, and check the night in the Hoy Milonga app first. *Both of you:* since neither of you dances, it's for the music and the people-watching.
+
+### Sat 5: the north side, for Evita
+The long weekend begins, so start early.
+- [ ] 9:00 Recoleta cemetery: Evita's grave in the Duarte vault. Then coffee at La Biela, across the road.
+- [ ] Plaza Evita and the National Library, on the site where she died. Go up to the library's top-floor café if it's open.
+- [ ] Museo José Hernández (Av. del Libertador 2373, weekends 10:00–20:00): gaucho silver and old mate gourds.
+- [ ] Casa Cavia (Cavia 2985), three blocks on, for its patio and bookshop.
+- [ ] Lunch in the patio restaurant of the Museo Evita (entrance at J. M. Gutiérrez 3926), then the museum (11:00–19:00).
+- *You:* Evita, from her grave to the shelter her foundation ran, and the gauchos' mate gourds. *Rihab:* Recoleta's vaults for photos, and two of the city's prettiest patios.
+
+### Sun 6: the south side, on the last day of the Semana del Mate
+- [ ] 8:00, if you're up for it: the Reserva Ecológica, for birds and the river. If not, it moves to Christmas Eve.
+- [ ] On the way west: the CGT (Azopardo 802), where Evita's body lay, and her foundation's building across the road (Paseo Colón 850). Both are seen from outside.
+- [ ] San Telmo's Sunday fair, along Defensa: antiques, and lunch.
+- [ ] 15:00 a guided tasting at the Museo del Mate (Av. de Mayo 853). Book on Passline.
+- [ ] 18:00 the free milonga in Plaza Dorrego.
+- *You:* learning to tell yerbas apart, and the CGT from France's book. *Rihab:* the antiques she asked for, and the river.
+
+## Week 2: 7–13 December
+
+### Mon 7, evening
+- Free. It's a bridge holiday, so places keep holiday hours.
+
+### Tue 8, evening (public holiday)
+- [ ] Chilean dinner at Los Chilenos (Suipacha 1024), if it's open on the holiday. *You:* simply cooked fish, such as congrio. *Rihab:* Chilean food, from her list.
+
+### Wed 9, evening
+- Pack for Mendoza.
+
+### Thu 10 – Sun 13
+- Mendoza.
+
+## Week 3: 14–20 December
+
+### Mon 14, evening
+- Free, after Mendoza.
+
+### Tue 15, evening
+- [ ] The chacarera class, if you found one. If not, and you skipped Friday's milonga, go to Salón Canning's Tuesday one.
+
+### Wed 16, evening
+- [ ] A second mate session, after the museum's tasting: The Mate Station (Gascón 1478) if it opens in the evening, or one of the English workshops.
+
+### Thu 17
+- [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
+
+### Fri 18, evening
+- Free.
+
+### Sat 19: downtown, 25 years after the 2001 crash
+- [ ] 11:00 Museo de la Inmigración, in the 1911 Hotel de Inmigrantes. Skip it if you'd rather start at 15:00.
+- [ ] 15:00 Museo Etnográfico (Moreno 350, Saturdays 15:00–19:00): Tierra del Fuego and the people in Bridges' book.
+- [ ] Two blocks away: Librería de Ávila (Alsina 500), if it's open on Saturdays, and the Roca monument on Diagonal Sur.
+- [ ] 19:30 walk Avenida de Mayo from the Plaza to Congress, past the plaques for Gastón Riva and Gustavo Benedetto, on the night the pot-banging began. See what's on for the anniversary.
+- [ ] Dinner at Pedemonte (Av. de Mayo 676).
+- *You:* Winter's crisis on its anniversary, and Bridges' Selk'nam and Yaghan. *Rihab:* Pedemonte's old dining room and its artichoke tart.
+
+### Sun 20: Mataderos
+- [ ] 12:30 Bolivian lunch in Liniers, the next barrio: salteñas at El Conejo, or Restaurante de Miriam (Ibarrola 7184).
+- [ ] 14:00–19:00 the Feria de Mataderos (Lisandro de la Torre and Av. de los Corrales): folk dancing in the street and gaucho riding games. It's your best chance of seeing malambo.
+- Rain stops the fair. If it rains, swap this day with Sun 27.
+- *You:* the dances of Guerriero's world, maybe malambo, and empanadas at the stalls. *Rihab:* Bolivian food, and locro at the fair.
+
+## Christmas week: 21–28 December
+
+### Mon 21: Tigre and the river
+- [ ] Take the Mitre line from Retiro to Tigre, about an hour, for the delta, a boat ride and the Puerto de Frutos market.
+- [ ] On the way back, get off at Vicente López for the Paseo de la Costa at sunset (about 19:50).
+- *You:* a day out of the city, on the water. *Rihab:* two of her river walks.
+
+### Tue 22: west along Avenida Rivadavia, on Line A
+- [ ] 10:00 the Confitería del Molino tour (Rivadavia 1815). It's free but needs booking at [inscripciones-delmolino.hcdn.gob.ar](https://inscripciones-delmolino.hcdn.gob.ar), and December's places may already be out, so book now. Bring your passports.
+- [ ] Parque Rivadavia's bookstalls, then lunch.
+- [ ] 14:00 Parque Centenario: more stalls, and the natural history museum (daily 14:00–19:00), where Durrell kept his animals.
+- [ ] Las Violetas (Rivadavia 3899), for merienda or dinner, since it's open until about midnight. Or have dinner at Pirrukén (Chilean), nearby in Almagro, if you didn't eat Chilean on the 8th.
+- *You:* Durrell's museum and cheap books. *Rihab:* the Molino, the stalls and Las Violetas.
+
+### Wed 23: the dictatorship, by the river
+- [ ] 10:00 Parque de la Memoria (daily 10:00–18:00): the wall of names, beside the river of the death flights.
+- [ ] 15:30 the Abuelas' Casa por la Identidad, on the ESMA grounds. An old listing gives guided visits on Wednesdays at 15:30, so check first.
+- *You:* where Gilliland's Abuelas work. *Rihab:* the park on the river.
+
+### Thu 24: Christmas Eve
+- [ ] In the morning, the Reserva Ecológica, if you skipped it on the 6th. Shops and museums close early; dinner is late, and fireworks go off at midnight.
+
+### Fri 25: Christmas
+- [ ] Most things are shut, so walk in the Palermo park. See Rodin's Sarmiento, on the site of Rosas's house, the 1999 statue of Rosas that almost faces it, and the rose garden.
+
+### Sat 26: Chacarita
+- [ ] 10:00 the free guided tour of Chacarita cemetery, with Gardel's statue. It runs on the fourth Saturday, but check that it's on the day after Christmas.
+- [ ] The British Cemetery next door (Elcano 4568): Thomas and Lucas Bridges' graves. Ask at the office.
+- [ ] The afternoon at Eterna Cadencia (Honduras 5574), the bookshop café with a patio.
+- *You:* the Bridges graves, after their book. *Rihab:* Eterna Cadencia's patio.
+
+### Sun 27: Hudson's birthplace
+- [ ] The Museo Hudson in Florencio Varela, about an hour south: the house of the twenty-five ombú trees, where *Far Away and Long Ago* begins. It opens at weekends, about 11:00–17:00; check its Instagram, @museohudsonpba.
+- If rain stopped Mataderos on the 20th, go there instead.
+- *You:* Hudson's pampas, in person. *Rihab:* a green day out under the ombús.
+
+### Mon 28
+- Fly out.
+
+## Not fitted yet
+
+For free evenings, gaps or swaps:
+- Tango: La Viruta (a class, then dancing late at weekends), Sunderland (Saturday nights), Sin Rumbo and El Beso.
+- Polo: earlier rounds of the Argentine Open, on weekend afternoons.
+- The Ecoparque, the old zoo (Tuesday to Sunday, 11:00–18:00).
+- Luna Park, from outside: 15 minutes north of Sat 19's route.
+- A day trip to the República de los Niños.
+- If you get Mon 7 or Tue 8 off: the Parque de la Memoria, which opens every day.
+- A signed Guerriero: ask in every bookshop.
+
+## If it rains
+
+The Reserva closes, the Mataderos fair is called off and the San Telmo fair thins out. Swap in a museum (Evita, José Hernández, Etnográfico, Inmigración, natural history or the Museo del Mate) or a café.
+
+## Done before the plan
+
+Güerrín, El Ateneo, Barrio Chino and the milonga at Barrancas de Belgrano, the Mothers' march, La Ideal, ESMA, ñoquis, MATE BA and the steel Evitas, and Karu Paraguay. The details are in the diary.
+
+## Sources
+
+Most details are sourced in [suggestions.md](suggestions.md). New here: [Molino tours (C5N)](https://www.c5n.com/sociedad/una-recorrida-la-confiteria-del-molino-la-joya-portena-que-busca-recuperar-su-esplendor-n153942), [Molino tours (El Cronista)](https://cronista.com/clase/gourmet/confiteria-del-molino-como-reservar-tu-lugar-para-recorrer-el-historico-edificio-porteno-que-reinauguro-en-2023), [natural history museum hours (CONICET)](https://www.conicet.gov.ar/?p=11363), [Mataderos (Turismo BA)](https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos), [Museo Hudson (WhichMuseum)](https://whichmuseum.com/museum/museo-hudson-villa-san-luis-21166), [Casa por la Identidad (ANDAR)](https://www.andaragencia.org/?p=32875).
