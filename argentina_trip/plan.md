@@ -13,14 +13,14 @@ When to fit in the places from [suggestions.md](suggestions.md) over the rest of
 ## Week 1: 1–6 December
 
 ### Tue 1, evening
-- [ ] Librería Hernández (Av. Corrientes 1436, until 21:00): look for a Guerriero.
 - [ ] Dinner at La Morena (book on 11 6016-9415), with the peña from about 23:00.
 
 ### Wed 2, evening
 - [ ] Read in Muyè's garden (Ayacucho 1563, open until midnight). *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio.
 
 ### Thu 3, evening
-- Free. Ask Folklore Estudio and Cursos de Folklore about a beginners' chacarera class on a weekday evening; Rihab could call.
+- [ ] Librería Hernández (Av. Corrientes 1436, until 21:00): look for a Guerriero. Moved from Tuesday, when there wasn't time. Go straight after work to get an hour there, and ask them on WhatsApp (+54 9 11 5952-1797) to keep their one copy of *La llamada*. *You:* the most Guerriero in town, in a shop the army raided in 1977. *Rihab:* a Guerriero she can read now, in Spanish.
+- Ask Folklore Estudio and Cursos de Folklore about a beginners' chacarera class on a weekday evening; Rihab could call.
 
 ### Fri 4, evening
 - [ ] Salón Canning's Friday milonga (Scalabrini Ortiz 1331, from about 22:30), the one in Winter's book. Watch from a table over a late dinner, and check the night in the Hoy Milonga app first. *Both of you:* since neither of you dances, it's for the music and the people-watching.
