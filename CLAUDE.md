@@ -28,6 +28,8 @@ Use the `recommend-books` skill.
 
 - When they tell you about a place they visited, add it to `diary.md` under the date of the visit, keeping the days in order. Use their words, fixing only typos. Then commit and push to `main` without asking.
 - Before suggesting places, read the diary, and don't suggest places they have already been.
+- They travel with Rihab, whose tastes differ from theirs: she liked the cheese-heavy Paraguayan food that they didn't. Don't rule a place out on their tastes alone. When suggesting a place, say what they are likely to like there and what Rihab is likely to like.
+- `suggestions.md` has a section for things Rihab wants. Add her wishes there, unless they already appear elsewhere in the file.
 
 ## Git
 
