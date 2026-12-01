@@ -55,3 +55,15 @@ are in `books.yml`.
   Fascism in Europe*, by David I. Kertzer (2014). The stretch: the 1929 deal
   with Mussolini that made Vatican City, and the dictatorship thread again.
   Best read after Mortara.
+
+## 2026-12-01: a Leila Guerriero book to buy in Buenos Aires
+
+- *La llamada: Un retrato*, by Leila Guerriero (2024). The pick: Silvia
+  Labayru, who gave birth while held at ESMA and was later called a traitor by
+  her own comrades, from 19 months of conversations. The dictatorship thread
+  again, days after the user visited ESMA. To buy in Spanish as a keepsake and
+  read in English as *The Call*, due in February 2027.
+- *Los suicidas del fin del mundo: Crónica de un pueblo patagónico*, by Leila
+  Guerriero (2005, reissued 2026). Her first book: a run of young people's
+  suicides in a Patagonian town in 1997–99, told through a few people, like
+  the malambo book. In Spanish only, so suggested for Rihab.

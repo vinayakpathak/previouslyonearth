@@ -6,6 +6,10 @@ Where you have been on the trip, in your own words, with the newest day at the e
 
 The pizza was decent. Incredibly fatty. Not something I want to go to again and again.
 
+## The day after we arrived: El Ateneo Grand Splendid
+
+We went the day after we arrived here, pretty much. I didn't think much of it. It's a large bookstore, so that's good, but I don't care that it looks pretty. Rihab did want some pictures, so I guess she enjoyed it.
+
 ## Wednesday 25 November 2026: Barrio Chino and Barrancas de Belgrano
 
 We went to Barrio Chino for dinner. I am fascinated by the fact that Buenos Aires has a nontrivial Asian population. I didn't think Chinese people would want to immigrate all the way to Argentina. Walking around in Barrio Chino was OK. It wasn't very deep or anything. We ate at a Korean restaurant.
