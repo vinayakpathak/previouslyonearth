@@ -139,7 +139,7 @@ Things Rihab wants to do, started on 29 November 2026. It only has things that a
   - The Parque de la Memoria (see The dictatorship) is on the river too. The same Mitre line ends at Tigre, on the river delta, about an hour from Retiro.
 - **Cafés to read in.** First the palatial ones, then calm ones with gardens.
   - **Las Violetas** (Av. Rivadavia 3899, Almagro). A confitería from 1884, with stained glass and marble. There can be a queue. **When:** daily, from the morning to about midnight.
-  - **El Ateneo Grand Splendid** (Av. Santa Fe 1860). A 1919 theatre turned bookshop, with a café on the old stage. It's busy with tourists, so not the calmest.
+  - **El Ateneo Grand Splendid** (Av. Santa Fe 1860). A 1919 theatre turned bookshop, with a café on the old stage. It's busy with tourists, so not the calmest. **When:** Monday to Saturday 9:00–21:00, Sunday 12:00–21:00, according to its map listing.
   - **Confitería del Molino** (Callao and Rivadavia, by Congress). The great Art Nouveau café hasn't reopened as a café, but it runs free guided tours. Places are released on its website on Fridays at 12:00.
   - **Muyè** (Ayacucho 1563, Recoleta). A century-old house that belonged to a nephew of President Carlos Pellegrini, with tables in its inner garden and specialty coffee. **When:** daily, 12:00 to midnight.
   - **Casa Cavia** (Cavia 2985, Palermo Chico). An old mansion with a café, a bookshop and one of the city's most beautiful patios.
