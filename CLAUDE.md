@@ -15,6 +15,7 @@ When the user tells you about a book they have read, add it to `books.yml`, or u
 - Fill in `read:` from what they said. Keep their words, fixing only typos, and don't add opinions they didn't give. If `status`, `difficulty` or `engagement` isn't clear, make your best guess and tell them which fields you guessed.
 - If the book was recommended in `recommendations.md`, note there how it went.
 - Update `reading-patterns.md`: add, revise or remove the patterns the new book supports or contradicts, naming the books each one rests on. Keep it short. Do the same when they correct an entry.
+- While they are reading a book, they may tell you what they are learning as they go. Log it with `status: reading` the first time, and add each new note to `learned` (or `questions` or `thoughts`) in their words. Fill in `when` once they finish or stop.
 - Run `make` to check that the book still builds.
 - Commit and push to `main` without asking, so the record is the same on every computer.
 
