@@ -67,3 +67,19 @@ are in `books.yml`.
   Guerriero (2005, reissued 2026). Her first book: a run of young people's
   suicides in a Patagonian town in 1997–99, told through a few people, like
   the malambo book. In Spanish only, so suggested for Rihab.
+
+## 2026-12-02: readable books on the Enlightenment
+
+- *The Infidel and the Professor: David Hume, Adam Smith, and the Friendship
+  That Shaped Modern Thought*, by Dennis C. Rasmussen (2017). The pick: the
+  Enlightenment through two friends, the religious sceptic and the economist
+  of the free market that Ghosh's opium traders invoked.
+- *The Dream of Enlightenment: The Rise of Modern Philosophy*, by Anthony
+  Gottlieb (2016). The stretch: the whole cast, one thinker a chapter, from
+  Hobbes and Spinoza to Voltaire and Rousseau, whom Buenos Aires'
+  revolutionaries printed in 1810.
+- *The Invention of Nature: Alexander von Humboldt's New World*, by Andrea
+  Wulf (2015). Travel and biography: a scientist of the Enlightenment crosses
+  Spanish America in 1799–1804 and inspires the young Bolívar.
+- Also Kant's short essay *An Answer to the Question: What Is Enlightenment?*
+  (1784), for a definition from the time.

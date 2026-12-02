@@ -78,9 +78,10 @@ The long weekend begins, so start early.
 - [ ] 11:00 Museo de la Inmigración, in the 1911 Hotel de Inmigrantes. Skip it if you'd rather start at 15:00.
 - [ ] 15:00 Museo Etnográfico (Moreno 350, Saturdays 15:00–19:00): Tierra del Fuego and the people in Bridges' book.
 - [ ] Two blocks away: Librería de Ávila (Alsina 500), if it's open on Saturdays, and the Roca monument on Diagonal Sur.
+- [ ] St John's Anglican Cathedral (25 de Mayo 276), just north of the Plaza: the British community's church since 1831, from Shumway's story of Protestants and Catholics. Look inside if it's open.
 - [ ] 19:30 walk Avenida de Mayo from the Plaza to Congress, past the plaques for Gastón Riva and Gustavo Benedetto, on the night the pot-banging began. See what's on for the anniversary.
 - [ ] Dinner at Pedemonte (Av. de Mayo 676).
-- *You:* Winter's crisis on its anniversary, and Bridges' Selk'nam and Yaghan. *Rihab:* Pedemonte's old dining room and its artichoke tart.
+- *You:* Winter's crisis on its anniversary, Bridges' Selk'nam and Yaghan, and Shumway's Protestants. *Rihab:* Pedemonte's old dining room and its artichoke tart.
 
 ### Sun 20: Mataderos
 - [ ] 12:30 Bolivian lunch in Liniers, the next barrio: salteñas at El Conejo, or Restaurante de Miriam (Ibarrola 7184).
