@@ -16,8 +16,8 @@ When to fit in the places from [suggestions.md](suggestions.md) over the rest of
 - You stayed in. La Morena moved to Wednesday, the first night of the week with singing.
 
 ### Wed 2, evening
-- [ ] About 19:45, read for an hour in Muyè's garden (Ayacucho 1563, open until midnight). *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio.
-- [ ] 21:30 dinner at La Morena (Austria 2032; book on 11 6016-9415), with the singing from about 23:00. *You:* beef empanadas salteñas, juicy and spiced with no cheese, and the lentil stew if it's on. *Rihab:* humita (fresh corn with cheese) and a tamal. *Both of you:* the chacareras and zambas you saw danced at MATE BA.
+- [x] Dinner at La Morena. The empanadas were the best of it, and you left before the singing.
+- Muyè moved to Monday 7.
 
 ### Thu 3, evening
 - [ ] Librería Hernández (Av. Corrientes 1436, until 21:00): look for a Guerriero. Moved from Tuesday, when there wasn't time. Go straight after work to get an hour there, and ask them on WhatsApp (+54 9 11 5952-1797) to keep their one copy of *La llamada*. *You:* the most Guerriero in town, in a shop the army raided in 1977. *Rihab:* a Guerriero she can read now, in Spanish.
@@ -46,7 +46,7 @@ The long weekend begins, so start early.
 ## Week 2: 7–13 December
 
 ### Mon 7, evening
-- Free. It's a bridge holiday, so places keep holiday hours.
+- [ ] About 19:45, read for an hour in Muyè's garden (Ayacucho 1563, open daily until midnight), moved from Wednesday. It's a bridge holiday, so check that it's open. *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio.
 
 ### Tue 8, evening (public holiday)
 - [ ] Chilean dinner at Los Chilenos (Suipacha 1024), if it's open on the holiday. *You:* simply cooked fish, such as congrio. *Rihab:* Chilean food, from her list.
@@ -138,6 +138,7 @@ For free evenings, gaps or swaps:
 - A day trip to the República de los Niños.
 - If you get Mon 7 or Tue 8 off: the Parque de la Memoria, which opens every day.
 - A signed Guerriero: ask in every bookshop.
+- La Morena's singing, which you left before. It starts about 23:00, Wednesday to Saturday, so go late and just have empanadas. Or hear the same kind of music by day at Mataderos on the 20th.
 
 ## If it rains
 

@@ -47,3 +47,7 @@ We also saw the big steel portrait of Evita Perón speaking into a microphone an
 ## Monday 30 November 2026: Karu Paraguay
 
 We went to the Paraguayan place Karu Paraguay. I really didn't like it. We ordered a bunch of things for tasting but most things had cheese? And kind of a strong one? Like there was this thing that was like cornbread (sopa paraguaya). But it had cheese in it. There was this other thing that was a more flat bread (mbejú) and it was flaky and it seemed quite promising. But again, it had cheese inside it. There was a quiche-like thing (chipa guazú). Cheese. The two things that did not have cheese were empanadas and a cutlet-like thing with minced meat (payaguá mascada). But the empanadas had dry shredded chicken and the cutlet thing was... meh. I mean it was OK, it wasn't very flavourful. Rihab did like it.
+
+## Wednesday 2 December 2026: La Morena
+
+We only went to La Morena, and didn't even manage to stay until 11 pm for the music. Their empanadas were delicious. And I also ordered a lentil stew, which was OK. Just didn't have enough flavour. Then we ordered a dessert, which was a flaky cake with dulce de leche in it. It was ginormous. We didn't finish it. I also ordered a drink. I think it was called Fernet? Italian alcohol with Coke. It was also a lot and I didn't finish it. Overall a meh dinner, except for the empanadas.
