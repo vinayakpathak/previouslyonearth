@@ -51,3 +51,7 @@ We went to the Paraguayan place Karu Paraguay. I really didn't like it. We order
 ## Wednesday 2 December 2026: La Morena
 
 We only went to La Morena, and didn't even manage to stay until 11 pm for the music. Their empanadas were delicious. And I also ordered a lentil stew, which was OK. Just didn't have enough flavour. Then we ordered a dessert, which was a flaky cake with dulce de leche in it. It was ginormous. We didn't finish it. I also ordered a drink. I think it was called Fernet? Italian alcohol with Coke. It was also a lot and I didn't finish it. Overall a meh dinner, except for the empanadas.
+
+## Thursday 3 December 2026: La Aguada again
+
+I went to La Aguada again with Thomas, and ate only empanadas. I think empanadas are the main Argentinian thing I like. I should try multiple different kinds of empanadas all over the place.

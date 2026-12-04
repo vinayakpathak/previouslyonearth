@@ -20,15 +20,17 @@ When to fit in the places from [suggestions.md](suggestions.md) over the rest of
 - Muyè moved to Monday 7.
 
 ### Thu 3, evening
-- [ ] Librería Hernández (Av. Corrientes 1436, until 21:00): look for a Guerriero. Moved from Tuesday, when there wasn't time. Go straight after work to get an hour there, and ask them on WhatsApp (+54 9 11 5952-1797) to keep their one copy of *La llamada*. *You:* the most Guerriero in town, in a shop the army raided in 1977. *Rihab:* a Guerriero she can read now, in Spanish.
-- Ask Folklore Estudio and Cursos de Folklore about a beginners' chacarera class on a weekday evening; Rihab could call.
+- You had dinner at La Aguada again, with Thomas, and ate only empanadas, which you now count as the Argentine food you like most. So there's now a different kind of empanada on many days below, and the full list is in [suggestions.md](suggestions.md).
+- Librería Hernández moved to Wednesday 9, and asking about a chacarera class to Friday.
 
 ### Fri 4, evening
-- [ ] Salón Canning's Friday milonga (Scalabrini Ortiz 1331, from about 22:30), the one in Winter's book. Watch from a table over a late dinner, and check the night in the Hoy Milonga app first. *Both of you:* since neither of you dances, it's for the music and the people-watching.
+- [ ] Before 22:00, when Rihab leaves for her padel event: Tucumán empanadas at 1810 Cocina Regional (Julián Álvarez 1998, Palermo; open from 19:00). Tucumán fills them with beef cut by knife, plenty of onion, egg, cumin and paprika, and never potato. *You:* the beef ones, and locro if you're hungry. *Rihab:* humita en chala (sweet corn steamed in its husk) or tamales.
+- Rihab could ask Folklore Estudio and Cursos de Folklore about a beginners' chacarera class on a weekday evening, moved from Thursday.
+- Salón Canning hasn't had a Friday milonga since 2022, so the tango has moved: La Viruta to Friday 18, and Canning's weekend milonga to Saturday 26.
 
 ### Sat 5: the north side, for Evita
-The long weekend begins, so start early.
-- [ ] 9:00 Recoleta cemetery: Evita's grave in the Duarte vault. Then coffee at La Biela, across the road.
+The long weekend begins. Rihab's padel runs until 1:00 the night before, so start at 10:00 rather than 9:00.
+- [ ] 10:00 Recoleta cemetery: Evita's grave in the Duarte vault. Then coffee at La Biela, across the road.
 - [ ] Plaza Evita and the National Library, on the site where she died. Go up to the library's top-floor café if it's open.
 - [ ] Museo José Hernández (Av. del Libertador 2373, weekends 10:00–20:00): gaucho silver and old mate gourds.
 - [ ] Casa Cavia (Cavia 2985), three blocks on, for its patio and bookshop.
@@ -38,10 +40,10 @@ The long weekend begins, so start early.
 ### Sun 6: the south side, on the last day of the Semana del Mate
 - [ ] 8:00, if you're up for it: the Reserva Ecológica, for birds and the river. If not, it moves to Christmas Eve.
 - [ ] On the way west: the CGT (Azopardo 802), where Evita's body lay, and her foundation's building across the road (Paseo Colón 850). Both are seen from outside.
-- [ ] San Telmo's Sunday fair, along Defensa: antiques, and lunch.
+- [ ] San Telmo's Sunday fair, along Defensa: antiques, and lunch. A block off Defensa, El Banco Rojo (Bolívar 866) makes lamb empanadas, mild or spicy, when it has them. Check that it opens on Sundays.
 - [ ] 15:00 a guided tasting at the Museo del Mate (Av. de Mayo 853). Book on Passline.
 - [ ] 18:00 the free milonga in Plaza Dorrego.
-- *You:* learning to tell yerbas apart, and the CGT from France's book. *Rihab:* the antiques she asked for, and the river.
+- *You:* learning to tell yerbas apart, the CGT from France's book, and lamb empanadas. *Rihab:* the antiques she asked for, and the river.
 
 ## Week 2: 7–13 December
 
@@ -49,21 +51,22 @@ The long weekend begins, so start early.
 - [ ] About 19:45, read for an hour in Muyè's garden (Ayacucho 1563, open daily until midnight), moved from Wednesday. It's a bridge holiday, so check that it's open. *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio.
 
 ### Tue 8, evening (public holiday)
-- [ ] Chilean dinner at Los Chilenos (Suipacha 1024), if it's open on the holiday. *You:* simply cooked fish, such as congrio. *Rihab:* Chilean food, from her list.
+- [ ] Chilean dinner at Los Chilenos (Suipacha 1024), if it's open on the holiday. *You:* simply cooked fish, such as congrio, or Chile's empanada de pino (beef, onion, egg and an olive), if they have it. *Rihab:* Chilean food, from her list.
 
 ### Wed 9, evening
+- [ ] Librería Hernández (Av. Corrientes 1436, until 21:00): look for a Guerriero. Moved from Thursday 3. Go straight after work to get an hour there, and ask them on WhatsApp (+54 9 11 5952-1797) to keep their one copy of *La llamada* until then. *You:* the most Guerriero in town, in a shop the army raided in 1977. *Rihab:* a Guerriero she can read now, in Spanish.
 - Pack for Mendoza.
 
 ### Thu 10 – Sun 13
-- Mendoza.
+- Mendoza. Try its empanadas while you're there: baked, with as much onion as beef or more, and a whole green olive in each.
 
 ## Week 3: 14–20 December
 
 ### Mon 14, evening
-- Free, after Mendoza.
+- [ ] An easy dinner after Mendoza: Catamarca empanadas at La Cocina (Av. Pueyrredón 1508), a tiny place open since 1977. *You:* the beef, and the spinach *pascualina*. *Rihab:* the *pikachu*, cheese with spicy onion.
 
 ### Tue 15, evening
-- [ ] The chacarera class, if you found one. If not, and you skipped Friday's milonga, go to Salón Canning's Tuesday one.
+- [ ] The chacarera class, if you found one.
 
 ### Wed 16, evening
 - [ ] A second mate session, after the museum's tasting: The Mate Station (Gascón 1478) if it opens in the evening, or one of the English workshops.
@@ -72,7 +75,7 @@ The long weekend begins, so start early.
 - [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
 
 ### Fri 18, evening
-- Free.
+- [ ] La Viruta (Armenia 1366, Palermo), a milonga in Winter's book, moved from Friday 4. On Fridays there's a class for all levels at 21:45 and a show at 23:00, then dancing. You can just watch from a table, and there's no need to book. Eat first at El Imperfecto (Gascón 1417), ten minutes' walk away. It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. *Rihab:* the fried cheese empanada, in an old house. *Both of you:* the show, and the class if you dare.
 
 ### Sat 19: downtown, 25 years after the 2001 crash
 - [ ] 11:00 Museo de la Inmigración, in the 1911 Hotel de Inmigrantes. Skip it if you'd rather start at 15:00.
@@ -118,7 +121,8 @@ The long weekend begins, so start early.
 - [ ] 10:00 the free guided tour of Chacarita cemetery, with Gardel's statue. It runs on the fourth Saturday, but check that it's on the day after Christmas.
 - [ ] The British Cemetery next door (Elcano 4568): Thomas and Lucas Bridges' graves. Ask at the office.
 - [ ] The afternoon at Eterna Cadencia (Honduras 5574), the bookshop café with a patio.
-- *You:* the Bridges graves, after their book. *Rihab:* Eterna Cadencia's patio.
+- [ ] From 18:00, Salón Canning (Scalabrini Ortiz 1331), the hall in Winter's book, moved from Friday 4. Its milonga now is A Puro Tango, on Saturdays and Sundays from 18:00. Book entry through its Instagram (@a.puro.tango), dress up, and check that it's on the day after Christmas.
+- *You:* the Bridges graves, after their book, and Winter's Canning. *Rihab:* Eterna Cadencia's patio, and the dancers.
 
 ### Sun 27: Hudson's birthplace
 - [ ] The Museo Hudson in Florencio Varela, about an hour south: the house of the twenty-five ombú trees, where *Far Away and Long Ago* begins. It opens at weekends, about 11:00–17:00; check its Instagram, @museohudsonpba.
@@ -131,7 +135,8 @@ The long weekend begins, so start early.
 ## Not fitted yet
 
 For free evenings, gaps or swaps:
-- Tango: La Viruta (a class, then dancing late at weekends), Sunderland (Saturday nights), Sin Rumbo and El Beso.
+- Tango: Parakultural, the milonga that left Canning at the end of 2022, now on Tuesdays and Fridays from 22:30 at Salón Marabú (Maipú 365); Sunderland (Saturday nights), Sin Rumbo and El Beso.
+- More empanadas: El Sanjuanino (Sánchez de Bustamante 1788) fries or bakes them, so order one of each; Costumbres Criollas (Tucumán, in Retiro); La Paceña (Bolivian, in Belgrano). See [suggestions.md](suggestions.md).
 - Polo: earlier rounds of the Argentine Open, on weekend afternoons.
 - The Ecoparque, the old zoo (Tuesday to Sunday, 11:00–18:00).
 - Luna Park, from outside: 15 minutes north of Sat 19's route.

@@ -42,8 +42,8 @@ When to fit each one in is in [plan.md](plan.md), and where you have already bee
 ## Tango (Winter, France)
 
 - **Niño Bien closed in 2013**, sadly. These are the other milongas in Winter's book:
-  - **Salón Canning** (Scalabrini Ortiz 1331): its milonga used to run on Monday, Tuesday and Friday from about 22:30.
-  - **La Viruta** (Armenia 1366): a class first, then dancing until dawn at weekends.
+  - **Salón Canning** (Scalabrini Ortiz 1331). Its famous milonga, Parakultural, which ran on Mondays, Tuesdays and Fridays from about 22:30, left at the end of 2022. It now runs on Tuesdays and Fridays from 22:30 at Salón Marabú (Maipú 365), downtown. Canning's own milonga now is A Puro Tango, on Saturdays and Sundays from 18:00: book entry through its Instagram (@a.puro.tango), and dress up.
+  - **La Viruta** (Armenia 1366): a class first, then dancing until dawn at weekends. On Fridays the class, for all levels, is at 21:45, and there's a show at 23:00. There's no need to book.
   - **Sunderland** (Lugones 3100 block, Villa Urquiza): the "purest" milonga, in an old basketball gym, on Saturday nights.
   - **Sin Rumbo** (Villa Urquiza): a famous club, founded in 1919.
 
@@ -144,6 +144,23 @@ Added on 1 December 2026, when you said you look for her books in every bookshop
 - **Cúspide** (Av. Santa Fe 3492) also lists *La llamada*, but its website doesn't show what each branch has. Yenny–El Ateneo lists it as out of stock. **When:** Cúspide, Monday to Saturday 9:00–21:00, according to its map listing.
 - **A signed copy.** I couldn't find a talk or signing of hers this December. This year's book fair, which she opened, ran from April to May, and the Filba literature festival was in early October. Ask in each shop whether they have a signed copy (*¿tienen algún ejemplar firmado?*), and look out for a presentation before you leave.
 
+## Empanadas, province by province
+
+Added on 3 December 2026, when you said empanadas are the Argentine food you like most and you'd like to try lots of kinds. Each province fills them its own way. The beef ones are the safe bet for you. For Rihab, most places also make cheese or humita (sweet corn) ones.
+
+- **Tucumán.** Beef cut by knife, plenty of onion, chopped egg and spring onion, with cumin and paprika. Potato in the filling counts as a mortal sin there, and each empanada gets exactly 13 pleats. A national poll in 2025 voted Tucumán's the best in the country.
+  - **1810 Cocina Regional** (Julián Álvarez 1998, Palermo). It also has locro, tamales and humita en chala. **When:** daily 11:00–16:00 and 19:00–midnight, until 1:00 on Friday and Saturday.
+  - **Costumbres Criollas** (Esmeralda 1392, Retiro). It's small, and it bakes each one when you order. Rihab's would be the *tambo*: seven cheeses with chives, and a hot sauce. **When:** daily 11:00–15:00 and 19:00–23:00, in 2025.
+- **Salta.** Smaller and spicier, with diced potato and raw spring onion, and llajua on the side, a hot sauce of tomato and chilli. You've had La Morena's.
+  - **El Imperfecto** (Gascón 1417, Palermo). Its kitchen has no gas: everything is cooked in a wood-fired clay oven, apart from the cheese empanadas, which are fried. It makes only beef and cheese, and when they're gone, they're gone. **When:** Wednesday to Friday 20:00–23:00, and weekend lunchtimes 12:30–16:30, in 2025.
+- **Catamarca.** Diced potato in the beef filling, as in Salta.
+  - **La Cocina** (Av. Pueyrredón 1508). A tiny place, open since 1977, with a thick, buttery dough. Time Out's picks are the spinach *pascualina* and the *pikachu*, cheese with spicy onion. **When:** Monday to Saturday, until about midnight.
+- **Fried or baked.** **El Sanjuanino** (Sánchez de Bustamante 1788, and Posadas 1515) makes its beef empanadas both ways, so order one of each. Reviewers say the staff speak English. **When:** evenings, from 19:00.
+- **Bolivia.** The salteña: a sweet crust round a juicy stew. Have them at El Conejo in Liniers (see Rihab's list), or at **La Paceña** (Echeverría 2570, Belgrano), open for more than thirty years, whose empanadas Time Out warns are "quite spicy".
+- **Chile.** The empanada de pino: beef, onion, egg and an olive. At Pirrukén or Los Chilenos (see Rihab's list).
+- **Mendoza.** Baked, with as much onion as beef or more, and a whole green olive in each. Try them there, 10–13 December.
+- **Lamb, in San Telmo.** **El Banco Rojo** (Bolívar 866), a block off Defensa, makes lamb empanadas, mild or spicy, when it has them. **When:** a 2012 listing gives Tuesday to Sunday from 12:00 (Saturday from 18:00), so check.
+
 ## Rihab's list
 
 Things Rihab wants to do, started on 29 November 2026. It only has things that aren't elsewhere in this file.
@@ -181,7 +198,7 @@ Things Rihab wants to do, started on 29 November 2026. It only has things that a
 - [Chacarita tours](https://turismo.buenosaires.gob.ar/es/atractivo/cementerio-de-la-chacarita)
 - Bridges graves: [Wikipedia](https://en.wikipedia.org/wiki/Lucas_Bridges), [patbrit.org](https://www.patbrit.org/eng/cmy/chacarita.htm)
 - [Niño Bien closing](https://mailman.mit.edu/pipermail/tango-l/2013-April/013172.html)
-- [Canning](https://fodors.fodors.com/world/south-america/argentina/buenos-aires/things-to-do/nightlife/reviews/salon-canning-413143)
+- Canning and La Viruta: [Fodor's](https://fodors.fodors.com/world/south-america/argentina/buenos-aires/things-to-do/nightlife/reviews/salon-canning-413143), [Endre Tango on Parakultural leaving Canning (2023)](https://endretango.com/en/salon-canning-a-cult-tango-venue-in-buenos-aires-is-closed/), [Parakultural](https://www.parakultural.com.ar), [Secrets of Buenos Aires (November 2026)](https://secretsofbuenosaires.com/milongas-in-buenos-aires/)
 - [Sunderland](https://www.lanacion.com.ar/buenos-aires/podria-reabrir-el-sabado-la-milonga-del-club-sunderland-nid1817831)
 - [El Beso (Time Out)](https://www.timeout.com/buenos-aires/the-best-milongas-to-enjoy-tango-in-buenos-aires-la-milonga-de-lucy-yira-yira-la-viruta)
 - [La Ideal](https://www.batimes.com.ar/news/culture/after-six-years-the-century-old-confectionery-shop-la-ideal-reopens-a-symbol-of-the-city-of-buenos-aires.phtml)
@@ -227,3 +244,5 @@ Things Rihab wants to do, started on 29 November 2026. It only has things that a
 - Bookshops for Guerriero: [Hernández (search)](https://www.libreriahernandez.com/search/?q=guerriero), [Hernández (contact and hours)](https://www.libreriahernandez.com/contacto/), [Canal 26 on Hernández in the dictatorship](https://www.canal26.com/politica/2026/03/24/memoria-en-papel-la-libreria-de-buenos-aires-que-sobrevivio-al-golpe-de-estado-y-vende-los-libros-prohibidos-por-la-dictadura/), [Cúspide](https://cuspide.com/?s=leila+guerriero&post_type=product), [Yenny–El Ateneo](https://www.yenny-elateneo.com/search?q=guerriero), [KEL](https://www.kelediciones.com/guerriero?_q=guerriero&map=ft)
 - Book fair and Filba: [swissinfo (2026 book fair)](https://www.swissinfo.ch/spa/almada,-cabez%C3%B3n-y-guerriero-abrir%C3%A1n-la-50-feria-del-libro-de-buenos-aires,-dedicada-a-per%C3%BA/90161263), [Perfil (Filba 2026)](https://www.perfil.com/noticias/cultura/filba-internacional-2026-emmanuel-carrere-claire-keegan-y-camila-sosa-villada-y-mas-de-100-escritores-formaran-parte-del-festival-a42.phtml)
 - The British: [St John's (Wikipedia)](https://en.wikipedia.org/wiki/Anglican_Cathedral_of_St._John_the_Baptist), [St John's (city heritage page)](https://buenosaires.gob.ar/gcaba_historico/qr/25-de-mayo-276), [History Today on the 1825 treaty](https://www.historytoday.com/britain-and-argentinas-shared-history), [English Argentines (Wikipedia)](https://en.wikipedia.org/wiki/English_Argentines)
+- Empanadas by province: [Meteored (2026)](https://www.meteored.com.ar/noticias/ocio/ruta-de-las-empanadas-guia-completa-recetas-segun-cada-provincia-argentina-turismo.html), [Canal 26 on Salta's](https://www.canal26.com/general/a-no-confundirla-con-la-tucumana-lo-que-no-le-puede-faltar-a-una-autentica-empanada-saltena--421835), [Los Andes on the 2025 poll](https://www.losandes.com.ar/sociedad/eligieron-la-mejor-empanada-argentina-que-provincia-es-y-como-se-prepara-n5956644)
+- Empanada places: [Time Out (2026)](https://www.timeout.com/buenos-aires/best-empanadas-in-buenos-aires), [La Nación (2023)](https://www.lanacion.com.ar/revista-lugares/la-ruta-de-la-empanada-6-lugares-donde-probar-las-mejores-versiones-de-buenos-aires-nid11102023/), [C5N (2025)](https://www.c5n.com/lifestyle/los-mejores-2-restaurantes-buenos-aires-comer-una-empanada-frita-entrada-n216208), [Canal 26 on salteñas (2026)](https://www.canal26.com/turismo/2026/05/02/donde-comer-la-mejor-empanada-saltena-en-buenos-aires-precios-direcciones-y-secretos-bien-nortenos/), [1810 (Turismo BA)](https://turismo.buenosaires.gob.ar/es/gastronomico/1810-cocina-regional), [El Sanjuanino (Wanderlog)](https://wanderlog.com/place/details/372989/el-sanjuanino), [El Banco Rojo (Pick Up The Fork, 2012)](https://pickupthefork.com/?p=7281), [El Banco Rojo (Lonely Planet)](https://www.lonelyplanet.com/pois/1528866)
