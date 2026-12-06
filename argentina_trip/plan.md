@@ -52,7 +52,7 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 - [ ] Chilean dinner at Los Chilenos (Suipacha 1024), if it's open on the holiday. *You:* simply cooked fish, such as congrio, or Chile's empanada de pino (beef, onion, egg and an olive), if they have it. It often has raisins too, so ask for it *sin pasas* if you'd rather it wasn't sweet. *Rihab:* Chilean food, from her list.
 
 ### Wed 9, evening
-- [ ] Librería Hernández (Av. Corrientes 1436, until 21:00): look for a Guerriero. Moved from Thursday 3. Go straight after work to get an hour there, and ask them on WhatsApp (+54 9 11 5952-1797) to keep their one copy of *La llamada* until then. *You:* the most Guerriero in town, in a shop the army raided in 1977. *Rihab:* a Guerriero she can read now, in Spanish.
+- Librería Hernández is off: Guerriero signed *Los suicidas del fin del mundo* for you on Saturday 5, and you'll buy *The Call*, the English *La llamada*, when it's out. The shop itself is in "Not fitted yet".
 - Pack for Mendoza.
 
 ### Thu 10 – Sun 13
@@ -64,7 +64,7 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 - [ ] An easy dinner after Mendoza: Catamarca empanadas at La Cocina (Av. Pueyrredón 1508), a tiny place open since 1977. *You:* the beef, and the spinach *pascualina*. *Rihab:* the *pikachu*, cheese with spicy onion.
 
 ### Tue 15, evening
-- [ ] The chacarera class, if you found one.
+- [ ] A beginners' chacarera class, if Rihab finds one: ask Folklore Estudio and Cursos de Folklore about a weekday evening. No tango.
 
 ### Wed 16, evening
 - [ ] A second mate session, after the museum's tasting: The Mate Station (Gascón 1478) if it opens in the evening, or one of the English workshops.
@@ -142,6 +142,7 @@ For free evenings, gaps or swaps:
 - A day trip to the República de los Niños.
 - If you get Mon 7 or Tue 8 off: the Parque de la Memoria, which opens every day.
 - The Museo de la Inmigración, in the 1911 Hotel de Inmigrantes, moved from Saturday 19.
+- Librería Hernández (Av. Corrientes 1436, Monday to Saturday 10:00–21:00), the bookshop the army raided in 1977, if you want more books.
 - La Morena's singing, which you left before. It starts about 23:00, Wednesday to Saturday, so go late and just have empanadas. Or hear the same kind of music by day at Mataderos on the 20th.
 
 ## If it rains
