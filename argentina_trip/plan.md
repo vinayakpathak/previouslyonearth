@@ -32,7 +32,7 @@ When to fit in the places from [suggestions.md](suggestions.md) over the rest of
 The long weekend begins. Rihab's padel runs until 1:00 the night before, so start at 10:00 rather than 9:00.
 - [x] 10:00 Recoleta cemetery: Evita's grave in the Duarte vault. Then coffee at La Biela, across the road.
 - Then you had the Bolivian meal Rihab wanted and heard Leila Guerriero speak, so the rest moved: the Museo José Hernández to Sunday 6, Plaza Evita and the National Library to Thursday 17, and the Museo Evita to Saturday 19.
-- [ ] Late: a milonga, to watch Rihab's friend Alejandra dance.
+- [x] Late: La Viruta, from about 23:00 to 2:00, watching Rihab's friend Alejandra dance.
 
 ### Sun 6: the south side, on the last day of the Semana del Mate
 - The Reserva Ecológica moved to Christmas Eve, after the late milonga.
@@ -55,8 +55,10 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 - Librería Hernández is off: Guerriero signed *Los suicidas del fin del mundo* for you on Saturday 5, and you'll buy *The Call*, the English *La llamada*, when it's out. The shop itself is in "Not fitted yet".
 - Pack for Mendoza.
 
-### Thu 10 – Sun 13
-- Mendoza. Try its empanadas while you're there: baked, with as much onion as beef or more, and a whole green olive in each.
+### Thu 10 – Sun 13: Mendoza
+Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five options on the [Mendoza Weekend Menu](https://claude.ai/artifact/NhdQu77zXwunPMTUgqw2Tc) page: rafting and the Cacheuta hot springs, a tandem paraglide, an asado and empanada class, a tour of the high Andes, or wine country by bike.
+- [ ] Thursday evening: empanadas at the Mercado Central (Las Heras 279; open daily until dinner, closed on Sundays). Mendoza's are baked, with as much onion as beef or more, and a whole green olive in each. *You:* cheap empanadas. *Rihab:* the cheese and charcuterie stalls.
+- Dropped: driving to the Andes yourselves, which is six hours at the wheel for scenery.
 
 ## Week 3: 14–20 December
 
@@ -74,7 +76,8 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 - [ ] Evening, while it's still light: Plaza Evita and the National Library, on the site of the palace where she died, moved from Saturday 5. Her statue is in the plaza. Check whether the library and its top-floor café are open in the evening. *You:* where she died, and where the military knocked the house down after the 1955 coup. *Rihab:* the view over the parks from the café.
 
 ### Fri 18, evening
-- [ ] La Viruta (Armenia 1366, Palermo), a milonga in Winter's book, moved from Friday 4. On Fridays there's a class for all levels at 21:45 and a show at 23:00, then dancing. You can just watch from a table, and there's no need to book. Eat first at El Imperfecto (Gascón 1417), ten minutes' walk away. It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. These are Salta's salteñas, like La Morena's, not the sweet-crusted Bolivian kind. *Rihab:* the fried cheese empanada, in an old house. *Both of you:* the show, from a table. Arrive after the class.
+- [ ] Dinner at El Imperfecto (Gascón 1417, Palermo). It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. These are Salta's salteñas, like La Morena's, not the sweet-crusted Bolivian kind. *Rihab:* the fried cheese empanada, in an old house.
+- La Viruta is done: you went on Saturday 5.
 
 ### Sat 19: Evita, then downtown, 25 years after the 2001 crash
 - [ ] 11:00 the Museo Evita (Lafinur 2988, Tuesday to Sunday 11:00–19:00), moved from Saturday 5: the shelter her foundation ran, the first women's voting cards, and her dresses. Then lunch in its patio restaurant (entrance at J. M. Gutiérrez 3926), and Line D from Plaza Italia to Catedral for the afternoon. The Museo de la Inmigración moved to "Not fitted yet".

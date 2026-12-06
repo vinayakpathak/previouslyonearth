@@ -56,7 +56,7 @@ We only went to La Morena, and didn't even manage to stay until 11 pm for the mu
 
 I went to La Aguada again with Thomas, and ate only empanadas. I think empanadas are the main Argentinian thing I like. I should try multiple different kinds of empanadas all over the place.
 
-## Saturday 5 December 2026: Recoleta, La Biela, salteñas and Leila Guerriero
+## Saturday 5 December 2026: Recoleta, La Biela, salteñas, Leila Guerriero and La Viruta
 
 We went to the Recoleta cemetery and looked at some coffins. Eva Perón's thing was the most exciting, I guess. Knowing that people have been obsessed with her dead body and that it was there was cool. We also saw a few others, like there was this one where apparently this girl might have been buried alive accidentally. Anyway, the vibe was also nice. It was kinda pretty even though it was a cemetery. People have put so much money and resources into remembering dead people.
 
@@ -65,3 +65,11 @@ We had a café con leche and medialunas at La Biela. The café was OK. There wer
 We went to the Bolivian restaurant that Rihab had been meaning to. We had two different kinds of salteñas and one peanut soup. Rihab liked all of it because it was new and interesting. I didn't quite enjoy it. The salteñas were good, but their crust was sweet? And the peanut soup had a lot of meat inside it, and I was feeling grossed out. The taste was also not all that amazing. There was some strange herb, I think, in it.
 
 We went to an event where Leila Guerriero was speaking. This was the highlight of the day. She did some book signing after the event, and so I bought her book and got it signed. I told her how I loved her malambo book, and we had a little conversation with her. She seems very friendly, and it was great chatting with her. We got the suicide book signed.
+
+We went to the milonga La Viruta from like 11pm to 2am. We didn't really dance or anything, just observed. Some observations:
+
+- Tango is a calmer and more civilized dance than, like, say, a night club.
+- Most Argentinian dances have interesting footwork, like malambo, chacarera, tango.
+- Rihab's friend Alejandra was giving us some insights. For example, leading seemed very easy, but according to her it's super hard.
+- Seriously though, how can leading be that hard?
+- Most songs sounded sad. Some were more joyful, but still with a tinge of sad.
