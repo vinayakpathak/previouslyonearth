@@ -73,3 +73,7 @@ We went to the milonga La Viruta from like 11pm to 2am. We didn't really dance o
 - Rihab's friend Alejandra was giving us some insights. For example, leading seemed very easy, but according to her it's super hard.
 - Seriously though, how can leading be that hard?
 - Most songs sounded sad. Some were more joyful, but still with a tinge of sad.
+
+## Sunday 6 December 2026: Croque Madame
+
+We ended up going to Croque Madame. It was OK.

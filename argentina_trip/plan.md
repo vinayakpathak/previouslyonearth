@@ -34,14 +34,11 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 - Then you had the Bolivian meal Rihab wanted and heard Leila Guerriero speak, so the rest moved: the Museo José Hernández to Sunday 6, Plaza Evita and the National Library to Thursday 17, and the Museo Evita to Saturday 19.
 - [x] Late: La Viruta, from about 23:00 to 2:00, watching Rihab's friend Alejandra dance.
 
-### Sun 6: the south side, on the last day of the Semana del Mate
-- The Reserva Ecológica moved to Christmas Eve, after the late milonga.
-- [ ] 11:00, if you're up: the Museo José Hernández (Av. del Libertador 2373, weekends 11:00–20:00), moved from Saturday: gaucho silver and old mate gourds, before the tasting.
-- [ ] Then south to the CGT (Azopardo 802), where Evita's body lay, and her foundation's building across the road (Paseo Colón 850). Both are seen from outside.
-- [ ] San Telmo's Sunday fair, along Defensa: antiques, and lunch. A block off Defensa, El Banco Rojo (Bolívar 866) makes lamb empanadas, mild or spicy, when it has them. Check that it opens on Sundays.
-- [ ] 15:00 a guided tasting at the Museo del Mate (Av. de Mayo 853). Book on Passline.
-- [ ] 18:00 the free milonga in Plaza Dorrego.
-- *You:* the gauchos' mate gourds, then learning to tell yerbas apart, the CGT from France's book, and lamb empanadas. *Rihab:* the gaucho silver, and the antiques she asked for.
+### Sun 6: an afternoon of reading in a palace café
+- The Reserva Ecológica moved to Christmas Eve, after the late milonga, and the Museo José Hernández to "Not fitted yet".
+- [x] An afternoon of reading over coffee. You ended up at Croque Madame, and it was OK.
+- Café Gutiérrez, Claude's pick for a long read, moved to "Not fitted yet".
+- The rest of the day moved. The San Telmo fair, El Banco Rojo and the CGT go to Sunday 27, on the way back from the Hudson museum. The Museo del Mate goes to Saturday 19, a few doors from Pedemonte.
 
 ## Week 2: 7–13 December
 
@@ -69,7 +66,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - [ ] A beginners' chacarera class, if Rihab finds one: ask Folklore Estudio and Cursos de Folklore about a weekday evening. No tango.
 
 ### Wed 16, evening
-- [ ] A second mate session, after the museum's tasting: The Mate Station (Gascón 1478) if it opens in the evening, or one of the English workshops.
+- [ ] A mate session: The Mate Station (Gascón 1478) if it opens in the evening, or one of the English workshops.
 
 ### Thu 17
 - [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
@@ -84,6 +81,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - [ ] 15:00 Museo Etnográfico (Moreno 350, Saturdays 15:00–19:00): Tierra del Fuego and the people in Bridges' book.
 - [ ] Two blocks away: Librería de Ávila (Alsina 500), if it's open on Saturdays, and the Roca monument on Diagonal Sur.
 - [ ] St John's Anglican Cathedral (25 de Mayo 276), just north of the Plaza: the British community's church since 1831, from Shumway's story of Protestants and Catholics. Look inside if it's open.
+- [ ] If there's time before the walk: a tasting at the Museo del Mate (Av. de Mayo 853), moved from Sunday 6, a few doors from Pedemonte. Book on Passline. Sources disagree on whether the last entry is at 17:30 or 18:30. *You:* learning to tell yerbas apart, and finding the strong one you like.
 - [ ] 19:30 walk Avenida de Mayo from the Plaza to Congress, past the plaques for Gastón Riva and Gustavo Benedetto, on the night the pot-banging began. See what's on for the anniversary.
 - [ ] Dinner at Pedemonte (Av. de Mayo 676).
 - *You:* Evita's foundation, Winter's crisis on its anniversary, Bridges' Selk'nam and Yaghan, and Shumway's Protestants. *Rihab:* the Museo Evita's dresses and patio, and Pedemonte's old dining room and its artichoke tart.
@@ -128,8 +126,14 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 
 ### Sun 27: Hudson's birthplace
 - [ ] The Museo Hudson in Florencio Varela, about an hour south: the house of the twenty-five ombú trees, where *Far Away and Long Ago* begins. It opens at weekends, about 11:00–17:00; check its Instagram, @museohudsonpba.
+- [ ] On the way back, moved from Sunday 6:
+  - lunch in San Telmo at El Banco Rojo (Bolívar 866), whose lamb empanadas come mild or spicy when it has them;
+  - the Sunday fair along Defensa, until about 17:00;
+  - the CGT (Azopardo 802), where Evita's body lay, and her foundation's old building across the road (Paseo Colón 850), both seen from outside.
+
+  The free milonga in Plaza Dorrego starts at 18:00 if you want to stay.
 - If rain stopped Mataderos on the 20th, go there instead.
-- *You:* Hudson's pampas, in person. *Rihab:* a green day out under the ombús.
+- *You:* Hudson's pampas, in person, then lamb empanadas and the CGT from France's book. *Rihab:* a green day out under the ombús, then San Telmo's antiques.
 
 ### Mon 28
 - Fly out.
@@ -145,7 +149,9 @@ For free evenings, gaps or swaps:
 - A day trip to the República de los Niños.
 - If you get Mon 7 or Tue 8 off: the Parque de la Memoria, which opens every day.
 - The Museo de la Inmigración, in the 1911 Hotel de Inmigrantes, moved from Saturday 19.
+- The Museo José Hernández (Av. del Libertador 2373), with gaucho silver and old mate gourds, missed on Saturday 5 and Sunday 6. It's open at weekends 11:00–20:00, and on Monday and Wednesday to Friday 11:00–19:00.
 - Librería Hernández (Av. Corrientes 1436, Monday to Saturday 10:00–21:00), the bookshop the army raided in 1977, if you want more books.
+- For another afternoon of reading: Café Gutiérrez (Juan María Gutiérrez 2637, in La Isla), a spacious café where people settle in for hours. It's open on Sundays until 21:00.
 - La Morena's singing, which you left before. It starts about 23:00, Wednesday to Saturday, so go late and just have empanadas. Or hear the same kind of music by day at Mataderos on the 20th.
 
 ## If it rains
