@@ -55,3 +55,13 @@ We only went to La Morena, and didn't even manage to stay until 11 pm for the mu
 ## Thursday 3 December 2026: La Aguada again
 
 I went to La Aguada again with Thomas, and ate only empanadas. I think empanadas are the main Argentinian thing I like. I should try multiple different kinds of empanadas all over the place.
+
+## Saturday 5 December 2026: Recoleta, La Biela, salteñas and Leila Guerriero
+
+We went to the Recoleta cemetery and looked at some coffins. Eva Perón's thing was the most exciting, I guess. Knowing that people have been obsessed with her dead body and that it was there was cool. We also saw a few others, like there was this one where apparently this girl might have been buried alive accidentally. Anyway, the vibe was also nice. It was kinda pretty even though it was a cemetery. People have put so much money and resources into remembering dead people.
+
+We had a café con leche and medialunas at La Biela. The café was OK. There were statues of Borges, as I had known. There was a tree outside that looked really, really old. Overall a decent experience.
+
+We went to the Bolivian restaurant that Rihab had been meaning to. We had two different kinds of salteñas and one peanut soup. Rihab liked all of it because it was new and interesting. I didn't quite enjoy it. The salteñas were good, but their crust was sweet? And the peanut soup had a lot of meat inside it, and I was feeling grossed out. The taste was also not all that amazing. There was some strange herb, I think, in it.
+
+We went to an event where Leila Guerriero was speaking. This was the highlight of the day. She did some book signing after the event, and so I bought her book and got it signed. I told her how I loved her malambo book, and we had a little conversation with her. She seems very friendly, and it was great chatting with her.

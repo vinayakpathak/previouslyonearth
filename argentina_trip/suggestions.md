@@ -23,7 +23,7 @@ When to fit each one in is in [plan.md](plan.md), and where you have already bee
 ## Your week
 
 - **Monday:** most museums are closed. Do the cemeteries, the Parque de la Memoria and pizza on Corrientes.
-- **Wednesday:** ESMA in the morning, the Abuelas' house at 15:30, the Parque de la Memoria at sunset. The gaucho museum is free on Wednesdays.
+- **Wednesday:** ESMA in the morning, the Abuelas' house at 15:30, the Parque de la Memoria at sunset.
 - **Thursday:** the Tierra del Fuego museum and the old bookshop from 13:00, the Mothers at 15:30, a milonga after midnight.
 - **Saturday:** the Chacarita tour, polo, and Sunderland at night.
 - **Sunday:** San Telmo, or Mataderos. You have four Sundays, so you can do both.
@@ -64,7 +64,7 @@ When to fit each one in is in [plan.md](plan.md), and where you have already bee
 ## Gauchos (Guerriero, Hudson)
 
 - **Feria de Mataderos** (Lisandro de la Torre and Av. de los Corrales). There's folk dancing in the street, gaucho riding games, locro and empanadas, and the small Museo Criollo de los Corrales. The barrio is named after the slaughterhouses that replaced Hudson's south-side "killing-grounds". Someone in Guerriero's book lives here and calls it "a very unfortunate name". It's your best chance of seeing malambo: Laborde is in January, and no Buenos Aires qualifier turned up. **When:** Sundays, 11:00–19:00, until the end of December, except in rain. It's an hour west, so arrive around 12:00–13:00 for lunch and stay for the afternoon dancing.
-- **Museo de Arte Popular José Hernández** (Av. del Libertador 2373). Gaucho silver, mate gourds and ponchos. It's named after the author of *Martín Fierro*, which Guerriero's dancers read. **When:** Tuesday to Friday 13:00–19:00, weekends 10:00–20:00, free on Wednesdays.
+- **Museo de Arte Popular José Hernández** (Av. del Libertador 2373). Gaucho silver, mate gourds and ponchos. It's named after the author of *Martín Fierro*, which Guerriero's dancers read. **When:** weekends and holidays 11:00–20:00, Monday and Wednesday to Friday 11:00–19:00, closed on Tuesdays. Visitors from abroad pay about ARS 10,000.
 - **La Morena** (Austria 2032, between Juncal and French). A restaurant of northern food that turns into a peña from Wednesday to Saturday: from about 23:00, regulars and guests play guitar and sing at the tables. They play chacareras, zambas and cuecas, and Guerriero's dancers dance the zamba and the cueca at Laborde. Order empanadas salteñas, humita or a tamal. **When:** Wednesday to Saturday, from about 22:00. You found that the singing is only on those nights, though older articles say it's every night. It gets going after midnight, and from Thursday to Saturday it runs late. Book on 11 6016-9415.
 - **A chacarera or gato lesson.** This is the dance you watched at MATE BA: couples circle each other with their arms raised, snapping their fingers, while the men stamp their feet. The steps are simple, and you can start from nothing. **Folklore Estudio** in the Abasto teaches the chacarera, the gato and the zamba from scratch; Time Out warns that its beginners' classes move fast, so ask for the *básico inicial* level. **Cursos de Folklore** runs a beginners' course that covers the gato and the chacarera. Afterwards, try it out at a peña, such as La Morena. **When:** I couldn't find either school's December timetable, so ask first.
 
@@ -179,7 +179,7 @@ Things Rihab wants to do, started on 29 November 2026. It only has things that a
   - **El Ateneo Grand Splendid** (Av. Santa Fe 1860). A 1919 theatre turned bookshop, with a café on the old stage. It's busy with tourists, so not the calmest. **When:** Monday to Saturday 9:00–21:00, Sunday 12:00–21:00, according to its map listing.
   - **Confitería del Molino** (Callao and Rivadavia, by Congress). The great Art Nouveau café hasn't reopened as a café, but it runs free guided tours: Tuesdays and Thursdays at 10:00 and 14:00, Wednesdays at 10:00, and the last Saturday of the month at 10:00 and 13:00. Book at inscripciones-delmolino.hcdn.gob.ar. Sources differ on when places are released (in the last week of the month before, or on Fridays at 12:00), so look early, and bring ID.
   - **Muyè** (Ayacucho 1563, Recoleta). A century-old house that belonged to a nephew of President Carlos Pellegrini, with tables in its inner garden and specialty coffee. **When:** daily, 12:00 to midnight.
-  - **Casa Cavia** (Cavia 2985, Palermo Chico). An old mansion with a café, a bookshop and one of the city's most beautiful patios.
+  - **Casa Cavia** (Cavia 2985, Palermo Chico). A 1927 mansion with one of the city's most beautiful patios. Its bookshop, Ampersand, moved out in 2023, and it's now a restaurant, pastry shop and bar. **When:** breakfast in the garden daily, 10:00–12:00, and afternoon tea in the patio, Tuesday to Saturday 16:00–20:00. Book on WhatsApp (+54 9 11 3640-7805).
   - **Eterna Cadencia** (Honduras 5574, Palermo). A bookshop with a café and an inner patio, made for reading.
   - **The National Library's café** (Agüero 2502), on the top floor, looks out over the Palermo parks. The library stands where Evita died (see Eva Perón).
 - **Food from Paraguay, Bolivia and Chile.**
@@ -217,7 +217,8 @@ Things Rihab wants to do, started on 29 November 2026. It only has things that a
 - [Museo de la Inmigración](https://museos.untref.edu.ar/en/museum-of-immigration)
 - [Mataderos](https://turismo.buenosaires.gob.ar/es/otros-establecimientos/feria-de-mataderos)
 - [San Telmo fair](https://buenosaires.gob.ar/museos/buenos-aires-museo/ferias-permanentes-y-temporarias)
-- [José Hernández museum](https://static.buenosaires.gob.ar/sites/default/files/2023-04/Folleto%20Manos%20a%20la%20obra%20%281%29.pdf)
+- José Hernández museum: [city site](https://buenosaires.gob.ar/museos/museo-de-arte-popular-jose-hernandez), [2023 leaflet](https://static.buenosaires.gob.ar/sites/default/files/2023-04/Folleto%20Manos%20a%20la%20obra%20%281%29.pdf)
+- Casa Cavia: [its site](https://casacavia.com/), [La Nación on Ampersand's move (2024)](https://www.lanacion.com.ar/revista-living/una-casa-tudor-de-barrio-parque-fue-reformada-para-alojar-una-editorial-especializada-nid18092024/), [Lampoon](https://lampoonmagazine.com/casa-cavia-buenos-aires-alejandro-christophersen-kallos-turin/)
 - La Morena: [El Cronista](https://www.cronista.com/clase/break/una-pena-folclorica-en-el-corazon-de-buenos-aires-sirven-las-mejores-empanadas-y-hay-musica-en-vivo-todas-las-noches/), [El Destape (2026)](https://www.eldestapeweb.com/atr/plan-ideal-este-25-mayo-pena-imperdible-ciudad-buenos-aires-202652512427)
 - Folk dance classes: [Folklore Estudio](https://folkloreestudio.com.ar/taller-de-danzas/), [Time Out](https://www.timeout.com/es/buenos-aires/donde-aprender-a-bailar-en-buenos-aires-folklore-ballet-salsa), [Cursos de Folklore](https://cursosdefolklore.com.ar/curso-de-folklore-para-principiantes)
 - [Museo Etnográfico](https://museo.filo.uba.ar/exhibitions)

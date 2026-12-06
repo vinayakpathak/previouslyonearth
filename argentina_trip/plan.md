@@ -30,20 +30,18 @@ When to fit in the places from [suggestions.md](suggestions.md) over the rest of
 
 ### Sat 5: the north side, for Evita
 The long weekend begins. Rihab's padel runs until 1:00 the night before, so start at 10:00 rather than 9:00.
-- [ ] 10:00 Recoleta cemetery: Evita's grave in the Duarte vault. Then coffee at La Biela, across the road.
-- [ ] Plaza Evita and the National Library, on the site where she died. Go up to the library's top-floor café if it's open.
-- [ ] Museo José Hernández (Av. del Libertador 2373, weekends 10:00–20:00): gaucho silver and old mate gourds.
-- [ ] Casa Cavia (Cavia 2985), three blocks on, for its patio and bookshop.
-- [ ] Lunch in the patio restaurant of the Museo Evita (entrance at J. M. Gutiérrez 3926), then the museum (11:00–19:00).
-- *You:* Evita, from her grave to the shelter her foundation ran, and the gauchos' mate gourds. *Rihab:* Recoleta's vaults for photos, and two of the city's prettiest patios.
+- [x] 10:00 Recoleta cemetery: Evita's grave in the Duarte vault. Then coffee at La Biela, across the road.
+- Then you had the Bolivian meal Rihab wanted and heard Leila Guerriero speak, so the rest moved: the Museo José Hernández to Sunday 6, Plaza Evita and the National Library to Thursday 17, and the Museo Evita to Saturday 19.
+- [ ] Late: a milonga, to watch Rihab's friend Alejandra dance.
 
 ### Sun 6: the south side, on the last day of the Semana del Mate
-- [ ] 8:00, if you're up for it: the Reserva Ecológica, for birds and the river. If not, it moves to Christmas Eve.
-- [ ] On the way west: the CGT (Azopardo 802), where Evita's body lay, and her foundation's building across the road (Paseo Colón 850). Both are seen from outside.
+- The Reserva Ecológica moved to Christmas Eve, after the late milonga.
+- [ ] 11:00, if you're up: the Museo José Hernández (Av. del Libertador 2373, weekends 11:00–20:00), moved from Saturday: gaucho silver and old mate gourds, before the tasting.
+- [ ] Then south to the CGT (Azopardo 802), where Evita's body lay, and her foundation's building across the road (Paseo Colón 850). Both are seen from outside.
 - [ ] San Telmo's Sunday fair, along Defensa: antiques, and lunch. A block off Defensa, El Banco Rojo (Bolívar 866) makes lamb empanadas, mild or spicy, when it has them. Check that it opens on Sundays.
 - [ ] 15:00 a guided tasting at the Museo del Mate (Av. de Mayo 853). Book on Passline.
 - [ ] 18:00 the free milonga in Plaza Dorrego.
-- *You:* learning to tell yerbas apart, the CGT from France's book, and lamb empanadas. *Rihab:* the antiques she asked for, and the river.
+- *You:* the gauchos' mate gourds, then learning to tell yerbas apart, the CGT from France's book, and lamb empanadas. *Rihab:* the gaucho silver, and the antiques she asked for.
 
 ## Week 2: 7–13 December
 
@@ -51,7 +49,7 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 - [ ] About 19:45, read for an hour in Muyè's garden (Ayacucho 1563, open daily until midnight), moved from Wednesday. It's a bridge holiday, so check that it's open. *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio.
 
 ### Tue 8, evening (public holiday)
-- [ ] Chilean dinner at Los Chilenos (Suipacha 1024), if it's open on the holiday. *You:* simply cooked fish, such as congrio, or Chile's empanada de pino (beef, onion, egg and an olive), if they have it. *Rihab:* Chilean food, from her list.
+- [ ] Chilean dinner at Los Chilenos (Suipacha 1024), if it's open on the holiday. *You:* simply cooked fish, such as congrio, or Chile's empanada de pino (beef, onion, egg and an olive), if they have it. It often has raisins too, so ask for it *sin pasas* if you'd rather it wasn't sweet. *Rihab:* Chilean food, from her list.
 
 ### Wed 9, evening
 - [ ] Librería Hernández (Av. Corrientes 1436, until 21:00): look for a Guerriero. Moved from Thursday 3. Go straight after work to get an hour there, and ask them on WhatsApp (+54 9 11 5952-1797) to keep their one copy of *La llamada* until then. *You:* the most Guerriero in town, in a shop the army raided in 1977. *Rihab:* a Guerriero she can read now, in Spanish.
@@ -73,24 +71,25 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 
 ### Thu 17
 - [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
+- [ ] Evening, while it's still light: Plaza Evita and the National Library, on the site of the palace where she died, moved from Saturday 5. Her statue is in the plaza. Check whether the library and its top-floor café are open in the evening. *You:* where she died, and where the military knocked the house down after the 1955 coup. *Rihab:* the view over the parks from the café.
 
 ### Fri 18, evening
-- [ ] La Viruta (Armenia 1366, Palermo), a milonga in Winter's book, moved from Friday 4. On Fridays there's a class for all levels at 21:45 and a show at 23:00, then dancing. You can just watch from a table, and there's no need to book. Eat first at El Imperfecto (Gascón 1417), ten minutes' walk away. It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. *Rihab:* the fried cheese empanada, in an old house. *Both of you:* the show, and the class if you dare.
+- [ ] La Viruta (Armenia 1366, Palermo), a milonga in Winter's book, moved from Friday 4. On Fridays there's a class for all levels at 21:45 and a show at 23:00, then dancing. You can just watch from a table, and there's no need to book. Eat first at El Imperfecto (Gascón 1417), ten minutes' walk away. It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. These are Salta's salteñas, like La Morena's, not the sweet-crusted Bolivian kind. *Rihab:* the fried cheese empanada, in an old house. *Both of you:* the show, from a table. Arrive after the class.
 
-### Sat 19: downtown, 25 years after the 2001 crash
-- [ ] 11:00 Museo de la Inmigración, in the 1911 Hotel de Inmigrantes. Skip it if you'd rather start at 15:00.
+### Sat 19: Evita, then downtown, 25 years after the 2001 crash
+- [ ] 11:00 the Museo Evita (Lafinur 2988, Tuesday to Sunday 11:00–19:00), moved from Saturday 5: the shelter her foundation ran, the first women's voting cards, and her dresses. Then lunch in its patio restaurant (entrance at J. M. Gutiérrez 3926), and Line D from Plaza Italia to Catedral for the afternoon. The Museo de la Inmigración moved to "Not fitted yet".
 - [ ] 15:00 Museo Etnográfico (Moreno 350, Saturdays 15:00–19:00): Tierra del Fuego and the people in Bridges' book.
 - [ ] Two blocks away: Librería de Ávila (Alsina 500), if it's open on Saturdays, and the Roca monument on Diagonal Sur.
 - [ ] St John's Anglican Cathedral (25 de Mayo 276), just north of the Plaza: the British community's church since 1831, from Shumway's story of Protestants and Catholics. Look inside if it's open.
 - [ ] 19:30 walk Avenida de Mayo from the Plaza to Congress, past the plaques for Gastón Riva and Gustavo Benedetto, on the night the pot-banging began. See what's on for the anniversary.
 - [ ] Dinner at Pedemonte (Av. de Mayo 676).
-- *You:* Winter's crisis on its anniversary, Bridges' Selk'nam and Yaghan, and Shumway's Protestants. *Rihab:* Pedemonte's old dining room and its artichoke tart.
+- *You:* Evita's foundation, Winter's crisis on its anniversary, Bridges' Selk'nam and Yaghan, and Shumway's Protestants. *Rihab:* the Museo Evita's dresses and patio, and Pedemonte's old dining room and its artichoke tart.
 
 ### Sun 20: Mataderos
-- [ ] 12:30 Bolivian lunch in Liniers, the next barrio: salteñas at El Conejo, or Restaurante de Miriam (Ibarrola 7184).
+- [ ] 12:30 lunch at the fair's stalls: empanadas and locro. Rihab had her Bolivian meal on Saturday 5; if she wants more, Liniers is the next barrio (salteñas at El Conejo, or Restaurante de Miriam, Ibarrola 7184).
 - [ ] 14:00–19:00 the Feria de Mataderos (Lisandro de la Torre and Av. de los Corrales): folk dancing in the street and gaucho riding games. It's your best chance of seeing malambo.
 - Rain stops the fair. If it rains, swap this day with Sun 27.
-- *You:* the dances of Guerriero's world, maybe malambo, and empanadas at the stalls. *Rihab:* Bolivian food, and locro at the fair.
+- *You:* the dances of Guerriero's world, maybe malambo, and empanadas at the stalls. *Rihab:* locro at the fair, and more Bolivian food in Liniers if she wants it.
 
 ## Christmas week: 21–28 December
 
@@ -136,13 +135,13 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 
 For free evenings, gaps or swaps:
 - Tango: Parakultural, the milonga that left Canning at the end of 2022, now on Tuesdays and Fridays from 22:30 at Salón Marabú (Maipú 365); Sunderland (Saturday nights), Sin Rumbo and El Beso.
-- More empanadas: El Sanjuanino (Sánchez de Bustamante 1788) fries or bakes them, so order one of each; Costumbres Criollas (Tucumán, in Retiro); La Paceña (Bolivian, in Belgrano). See [suggestions.md](suggestions.md).
+- More empanadas: El Sanjuanino (Sánchez de Bustamante 1788) fries or bakes them, so order one of each; Costumbres Criollas (Tucumán, in Retiro). La Paceña (Belgrano) makes Bolivian salteñas, so it's more for Rihab, since you found their crust sweet. See [suggestions.md](suggestions.md).
 - Polo: earlier rounds of the Argentine Open, on weekend afternoons.
 - The Ecoparque, the old zoo (Tuesday to Sunday, 11:00–18:00).
 - Luna Park, from outside: 15 minutes north of Sat 19's route.
 - A day trip to the República de los Niños.
 - If you get Mon 7 or Tue 8 off: the Parque de la Memoria, which opens every day.
-- A signed Guerriero: ask in every bookshop.
+- The Museo de la Inmigración, in the 1911 Hotel de Inmigrantes, moved from Saturday 19.
 - La Morena's singing, which you left before. It starts about 23:00, Wednesday to Saturday, so go late and just have empanadas. Or hear the same kind of music by day at Mataderos on the 20th.
 
 ## If it rains
