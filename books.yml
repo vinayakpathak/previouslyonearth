@@ -413,7 +413,7 @@ shumway:
   read:
     status: reading
     difficulty: moderate
-    engagement: good
+    engagement: okay
     learned: |
       - Apparently, just before the independence in 1810, the people born in
         Spain and migrated had higher status than people born in Argentina
@@ -462,3 +462,5 @@ shumway:
         say, indigenous societies? What about ancient times?
     thoughts: |
       - Enlightenment sounds cool.
+      - This Shumway book is getting kinda boring. I can read like 15 mins at
+        a time, but any more than that I start getting bored.

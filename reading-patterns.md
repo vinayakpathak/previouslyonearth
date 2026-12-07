@@ -40,7 +40,9 @@ disagree with.
   *(bridges, gilliland)*
 - **Academic, exhaustive treatments,** even of a great story. Evita's life
   fascinated you, with its drama and heroism, but you could have skipped
-  Hedges's technical detail. *(hedges)*
+  Hedges's technical detail. Shumway's academic history taught you a lot at
+  first, from the criollos to the Enlightenment, but by December 2026 you
+  could read it only 15 minutes at a time. *(hedges, shumway)*
 - **Too many new names and ideas at once.** Mount's first chapter introduced
   them in rapid succession, and you dropped the book. Bridges' many
   characters with unfamiliar names were hard to keep track of over many

@@ -83,3 +83,20 @@ are in `books.yml`.
   Spanish America in 1799–1804 and inspires the young Bolívar.
 - Also Kant's short essay *An Answer to the Question: What Is Enlightenment?*
   (1784), for a definition from the time.
+
+## 2026-12-06: gripping books about Argentina
+
+Asked for when Shumway had become boring after 15 minutes at a time.
+
+- *Operation Massacre*, by Rodolfo Walsh, translated by Daniella Gitlin (1957;
+  translation 2013). The pick: Walsh tracks down the survivors of a secret
+  police execution in 1956, in the true-crime book that began the crónica
+  Guerriero writes. It fills the gap between Evita and the coup, and ends with
+  his open letter to the junta of 1977, mailed the day before he was seized.
+- *Hunting Eichmann*, by Neal Bascomb (2009). The page-turner: how Israeli
+  agents found the Nazi in Buenos Aires and flew him out on the plane that
+  brought Israel's delegation to Argentina's 150th anniversary of 1810.
+- *In Patagonia*, by Bruce Chatwin (1977). The light one, in the user's
+  favourite form: 97 short sections of travel and stories, from Butch Cassidy
+  and the anarchist strikes of 1921 to the Bridges family and Jemmy Button.
+  Some of it is embellished.
