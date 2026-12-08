@@ -100,3 +100,41 @@ Asked for when Shumway had become boring after 15 minutes at a time.
   favourite form: 97 short sections of travel and stories, from Butch Cassidy
   and the anarchist strikes of 1921 to the Bridges family and Jemmy Button.
   Some of it is embellished.
+
+## 2026-12-06: gripping books to buy in Buenos Aires
+
+Asked for the same evening: only books with English copies in the city's
+shops. Of the round above, only *In Patagonia* is stocked (SBS and KEL); the
+other two would arrive from abroad in January. Checked at SBS, KEL and
+Yenny–El Ateneo.
+
+- *Miracle in the Andes: 72 Days on the Mountain and My Long Trek Home*, by
+  Nando Parrado with Vince Rause (2006). The pick, as the surest page-turner:
+  the 1972 crash in the Andes of Mendoza province and Parrado's walk out to
+  Chile. Survival, not history. At SBS.
+- *Somebody Is Walking on Your Grave: My Cemetery Journeys*, by Mariana
+  Enríquez, translated by Megan McDowell (2025). Travel memoir through 21
+  cemeteries, including Recoleta, the dictatorship's common graves and Martín
+  García, after the user's line at Recoleta about the money spent on
+  remembering the dead. At SBS.
+- *In Patagonia*, from the round above, at SBS and KEL.
+- *The Battle for the Falklands*, by Max Hastings and Simon Jenkins (1983). The
+  stretch: the war that ended the dictatorship, mostly from the British side.
+  At SBS.
+
+## 2026-12-08: Rosas, and the couple he had shot
+
+From Shumway's chapter on Camila O'Gorman and Ladislao Gutiérrez, shot in
+1848. There is no English book on the couple, and none on Rosas that reads
+like a story. Of these, only Darwin is in the Buenos Aires shops in English.
+
+- *The Voyage of the Beagle*, by Charles Darwin (1839), chapters 4–7. The
+  pick: Darwin meets Rosas at his camp in 1833 and calls him "a man of an
+  extraordinary character", and in 1845 notes that his hopeful prophecy "has
+  turned out entirely and miserably wrong". At KEL, or free online.
+- *Argentine Caudillo: Juan Manuel de Rosas*, by John Lynch (2001). The short
+  biography, 185 pages, by the historian of the standard one. Academic.
+- *Facundo: Civilization and Barbarism*, by Domingo F. Sarmiento, translated
+  by Kathleen Ross (1845; translation 2003). The stretch: the book against
+  Rosas, written in exile by the man who later became president.
+- Also the film *Camila* (1984), by María Luisa Bemberg, for the couple.

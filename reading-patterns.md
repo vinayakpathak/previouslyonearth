@@ -58,7 +58,9 @@ disagree with.
   through France, Timerman and Gilliland. Pick the next book on a thread in a
   form you enjoy, not just the most authoritative one. Evita's thread is
   still open: her story fascinated you, though Hedges told it too
-  academically. *(france, hedges, durrell, timerman, gilliland)*
+  academically. Shumway, even while it bored you, opened two more: the
+  Enlightenment and the dictator Rosas. *(france, hedges, durrell, timerman,
+  gilliland, shumway)*
 - **After an intense book, you want something lighter.** *(hudson after
   gilliland)*
 

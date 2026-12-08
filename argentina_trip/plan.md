@@ -44,6 +44,7 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 
 ### Mon 7, evening
 - [ ] About 19:45, read for an hour in Muyè's garden (Ayacucho 1563, open daily until midnight), moved from Wednesday. It's a bridge holiday, so check that it's open. *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio.
+- [ ] Then dinner. Rihab may want to stay for Muyè's dinner menu. Or, if you didn't make it on Friday 4, have Tucumán empanadas at 1810 (Julián Álvarez 1998), which opens on Mondays 19:00–24:00. El Sanjuanino is closed on Mondays.
 
 ### Tue 8, evening (public holiday)
 - [ ] Chilean dinner at Los Chilenos (Suipacha 1024), if it's open on the holiday. *You:* simply cooked fish, such as congrio, or Chile's empanada de pino (beef, onion, egg and an olive), if they have it. It often has raisins too, so ask for it *sin pasas* if you'd rather it wasn't sweet. *Rihab:* Chilean food, from her list.
