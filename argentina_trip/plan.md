@@ -65,7 +65,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 
 ### Tue 15, evening
 - No beginners' chacarera class turned up for tonight, so the class moved to "Not fitted yet".
-- [ ] About 19:45, an hour in Muyè's garden (Ayacucho 1563, open daily until midnight), moved from Wednesday 23. It's a warm, dry evening, and the sun sets at 20:02. *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its garden.
+- [ ] About 19:45, an hour in Muyè's garden (Ayacucho 1563, open daily until 23:30 or later), moved from Wednesday 23. It's a warm, dry evening, and the sun sets at 20:02. *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its garden.
 - [ ] About 21:00, dinner at La Cocina (Av. Pueyrredón 1508), 13 minutes' walk from Muyè, moved from Thursday 17: Catamarca empanadas in a tiny place open since 1977. *You:* the beef, and the spinach *pascualina*. *Rihab:* the *pikachu*, cheese with spicy onion.
 
 ### Wed 16, evening
