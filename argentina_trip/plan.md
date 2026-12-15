@@ -57,6 +57,7 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five options on the [Mendoza Weekend Menu](https://claude.ai/artifact/NhdQu77zXwunPMTUgqw2Tc) page: rafting and the Cacheuta hot springs, a tandem paraglide, an asado and empanada class, a tour of the high Andes, or wine country by bike.
 - [ ] Thursday evening: empanadas at the Mercado Central (Las Heras 279; open daily until dinner, closed on Sundays). Mendoza's are baked, with as much onion as beef or more, and a whole green olive in each. *You:* cheap empanadas. *Rihab:* the cheese and charcuterie stalls.
 - Dropped: driving to the Andes yourselves, which is six hours at the wheel for scenery.
+- You went wine tasting at a private venue, and had tortitas.
 
 ## Week 3: 14–20 December
 

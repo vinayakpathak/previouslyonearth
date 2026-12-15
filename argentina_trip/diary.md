@@ -77,3 +77,9 @@ We went to the milonga La Viruta from like 11pm to 2am. We didn't really dance o
 ## Sunday 6 December 2026: Croque Madame
 
 We ended up going to Croque Madame. It was OK.
+
+## Thursday 10 – Sunday 13 December 2026: Mendoza
+
+The Mendoza trip was meh. There is too much traffic everywhere in Argentina. The things I liked were all food related. I liked tortitas. And I went wine tasting in a private venue. That was an interesting experience because I was able to tell the difference between the different kinds of wine.
+
+The airport was easy. Small. And security was not annoying. There was no need to take out my laptop and stuff. We basically got there one hour before boarding.
