@@ -24,7 +24,7 @@ When to fit in the places from [suggestions.md](suggestions.md) over the rest of
 - Librería Hernández moved to Wednesday 9, and asking about a chacarera class to Friday.
 
 ### Fri 4, evening
-- [ ] Before 22:00, when Rihab leaves for her padel event: Tucumán empanadas at 1810 Cocina Regional (Julián Álvarez 1998, Palermo; open from 19:00). Tucumán fills them with beef cut by knife, plenty of onion, egg, cumin and paprika, and never potato. *You:* the beef ones, and locro if you're hungry. *Rihab:* humita en chala (sweet corn steamed in its husk) or tamales.
+- You didn't go to 1810, so its Tucumán empanadas moved to Wednesday 16.
 - Rihab could ask Folklore Estudio and Cursos de Folklore about a beginners' chacarera class on a weekday evening, moved from Thursday.
 - Salón Canning hasn't had a Friday milonga since 2022, so the tango has moved: La Viruta to Friday 18, and Canning's weekend milonga to Saturday 26.
 
@@ -43,11 +43,10 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 ## Week 2: 7–13 December
 
 ### Mon 7, evening
-- [ ] About 19:45, read for an hour in Muyè's garden (Ayacucho 1563, open daily until midnight), moved from Wednesday. It's a bridge holiday, so check that it's open. *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio.
-- [ ] Then dinner. Rihab may want to stay for Muyè's dinner menu. Or, if you didn't make it on Friday 4, have Tucumán empanadas at 1810 (Julián Álvarez 1998), which opens on Mondays 19:00–24:00. El Sanjuanino is closed on Mondays.
+- You didn't go, so Muyè moved to Wednesday 23.
 
 ### Tue 8, evening (public holiday)
-- [ ] Chilean dinner at Los Chilenos (Suipacha 1024), if it's open on the holiday. *You:* simply cooked fish, such as congrio, or Chile's empanada de pino (beef, onion, egg and an olive), if they have it. It often has raisins too, so ask for it *sin pasas* if you'd rather it wasn't sweet. *Rihab:* Chilean food, from her list.
+- You didn't go to Los Chilenos, so the Chilean dinner moved to Pirrukén on Tuesday 22. Los Chilenos is in "Not fitted yet".
 
 ### Wed 9, evening
 - Librería Hernández is off: Guerriero signed *Los suicidas del fin del mundo* for you on Saturday 5, and you'll buy *The Call*, the English *La llamada*, when it's out. The shop itself is in "Not fitted yet".
@@ -55,24 +54,26 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 
 ### Thu 10 – Sun 13: Mendoza
 Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five options on the [Mendoza Weekend Menu](https://claude.ai/artifact/NhdQu77zXwunPMTUgqw2Tc) page: rafting and the Cacheuta hot springs, a tandem paraglide, an asado and empanada class, a tour of the high Andes, or wine country by bike.
-- [ ] Thursday evening: empanadas at the Mercado Central (Las Heras 279; open daily until dinner, closed on Sundays). Mendoza's are baked, with as much onion as beef or more, and a whole green olive in each. *You:* cheap empanadas. *Rihab:* the cheese and charcuterie stalls.
+- You didn't get to the Mercado Central, so Mendoza's empanadas are still untried.
 - Dropped: driving to the Andes yourselves, which is six hours at the wheel for scenery.
 - You went wine tasting at a private venue, and had tortitas.
 
 ## Week 3: 14–20 December
 
 ### Mon 14, evening
-- [ ] An easy dinner after Mendoza: Catamarca empanadas at La Cocina (Av. Pueyrredón 1508), a tiny place open since 1977. *You:* the beef, and the spinach *pascualina*. *Rihab:* the *pikachu*, cheese with spicy onion.
+- You didn't go, so La Cocina moved to Thursday 17.
 
 ### Tue 15, evening
 - [ ] A beginners' chacarera class, if Rihab finds one: ask Folklore Estudio and Cursos de Folklore about a weekday evening. No tango.
 
 ### Wed 16, evening
 - [ ] A mate session: The Mate Station (Gascón 1478) if it opens in the evening, or one of the English workshops.
+- [ ] Then dinner at 1810 Cocina Regional (Julián Álvarez 1998), 7 minutes' walk from The Mate Station, moved from Friday 4. It opens daily from 19:00. Tucumán fills its empanadas with beef cut by knife, plenty of onion, egg, cumin and paprika, and never potato. *You:* the beef ones, and locro if you're hungry. *Rihab:* humita en chala (sweet corn steamed in its husk) or tamales.
 
 ### Thu 17
 - [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
 - [ ] Evening, while it's still light: Plaza Evita and the National Library, on the site of the palace where she died, moved from Saturday 5. Her statue is in the plaza. Check whether the library and its top-floor café are open in the evening. *You:* where she died, and where the military knocked the house down after the 1955 coup. *Rihab:* the view over the parks from the café.
+- [ ] Then dinner at La Cocina (Av. Pueyrredón 1508), 15 minutes' walk from the library, moved from Monday 14: Catamarca empanadas in a tiny place open since 1977. Listings agree it's open on Thursday evenings. *You:* the beef, and the spinach *pascualina*. *Rihab:* the *pikachu*, cheese with spicy onion.
 
 ### Fri 18, evening
 - [ ] Dinner at El Imperfecto (Gascón 1417, Palermo). It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. These are Salta's salteñas, like La Morena's, not the sweet-crusted Bolivian kind. *Rihab:* the fried cheese empanada, in an old house.
@@ -105,12 +106,14 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - [ ] 10:00 the Confitería del Molino tour (Rivadavia 1815). It's free but needs booking at [inscripciones-delmolino.hcdn.gob.ar](https://inscripciones-delmolino.hcdn.gob.ar), and December's places may already be out, so book now. Bring your passports.
 - [ ] Parque Rivadavia's bookstalls, then lunch.
 - [ ] 14:00 Parque Centenario: more stalls, and the natural history museum (daily 14:00–19:00), where Durrell kept his animals.
-- [ ] Las Violetas (Rivadavia 3899), for merienda or dinner, since it's open until about midnight. Or have dinner at Pirrukén (Chilean), nearby in Almagro, if you didn't eat Chilean on the 8th.
+- [ ] Las Violetas (Rivadavia 3899) for merienda.
+- [ ] Dinner at Pirrukén (Guardia Vieja 3700), nearby in Almagro, moved from Tuesday 8. It may have closed: the last sign of it online is a 2023 video, so check its Instagram, @pirruken, first. If it has, have dinner at Las Violetas instead, which is open until about midnight. *You:* Chile's empanada de pino (beef, onion, egg and an olive). It often has raisins too, so ask for it *sin pasas* if you'd rather it wasn't sweet. *Rihab:* Chilean food, from her list.
 - *You:* Durrell's museum and cheap books. *Rihab:* the Molino, the stalls and Las Violetas.
 
 ### Wed 23: the dictatorship, by the river
 - [ ] 10:00 Parque de la Memoria (daily 10:00–18:00): the wall of names, beside the river of the death flights.
 - [ ] 15:30 the Abuelas' Casa por la Identidad, on the ESMA grounds. An old listing gives guided visits on Wednesdays at 15:30, so check first.
+- [ ] Evening: read for an hour in Muyè's garden (Ayacucho 1563, open daily until midnight), moved from Monday 7. *You:* a calm garden to read in, after a heavy day. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio, and its dinner menu if she wants to stay.
 - *You:* where Gilliland's Abuelas work. *Rihab:* the park on the river.
 
 ### Thu 24: Christmas Eve
@@ -149,7 +152,7 @@ For free evenings, gaps or swaps:
 - The Ecoparque, the old zoo (Tuesday to Sunday, 11:00–18:00).
 - Luna Park, from outside: 15 minutes north of Sat 19's route.
 - A day trip to the República de los Niños.
-- If you get Mon 7 or Tue 8 off: the Parque de la Memoria, which opens every day.
+- Chilean food, if Pirrukén has closed: Los Chilenos (Suipacha 1024, Retiro), moved from Tuesday 8. It may have closed too, since listings disagree, and one gives it lunch hours only (11:30–16:00, closed on Saturdays). *You:* simply cooked fish, such as congrio. *Rihab:* Chilean food, from her list.
 - The Museo de la Inmigración, in the 1911 Hotel de Inmigrantes, moved from Saturday 19.
 - The Museo José Hernández (Av. del Libertador 2373), with gaucho silver and old mate gourds, missed on Saturday 5 and Sunday 6. It's open at weekends 11:00–20:00, and on Monday and Wednesday to Friday 11:00–19:00.
 - Librería Hernández (Av. Corrientes 1436, Monday to Saturday 10:00–21:00), the bookshop the army raided in 1977, if you want more books.
@@ -166,4 +169,4 @@ Güerrín, El Ateneo, Barrio Chino and the milonga at Barrancas de Belgrano, the
 
 ## Sources
 
-Most details are sourced in [suggestions.md](suggestions.md). New here: [Molino tours (C5N)](https://www.c5n.com/sociedad/una-recorrida-la-confiteria-del-molino-la-joya-portena-que-busca-recuperar-su-esplendor-n153942), [Molino tours (El Cronista)](https://cronista.com/clase/gourmet/confiteria-del-molino-como-reservar-tu-lugar-para-recorrer-el-historico-edificio-porteno-que-reinauguro-en-2023), [natural history museum hours (CONICET)](https://www.conicet.gov.ar/?p=11363), [Mataderos (Turismo BA)](https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos), [Museo Hudson (WhichMuseum)](https://whichmuseum.com/museum/museo-hudson-villa-san-luis-21166), [Casa por la Identidad (ANDAR)](https://www.andaragencia.org/?p=32875).
+Most details are sourced in [suggestions.md](suggestions.md). New here: [Molino tours (C5N)](https://www.c5n.com/sociedad/una-recorrida-la-confiteria-del-molino-la-joya-portena-que-busca-recuperar-su-esplendor-n153942), [Molino tours (El Cronista)](https://cronista.com/clase/gourmet/confiteria-del-molino-como-reservar-tu-lugar-para-recorrer-el-historico-edificio-porteno-que-reinauguro-en-2023), [natural history museum hours (CONICET)](https://www.conicet.gov.ar/?p=11363), [Mataderos (Turismo BA)](https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos), [Museo Hudson (WhichMuseum)](https://whichmuseum.com/museum/museo-hudson-villa-san-luis-21166), [Casa por la Identidad (ANDAR)](https://www.andaragencia.org/?p=32875), [Los Chilenos (Sluurpy)](https://www.sluurpy.fr/buenos-aires/restaurant/2283805/los-chilenos-restaurante), [La Cocina's hours (AFAR)](https://www.afar.com/places/la-cocina-buenos-aires), [La Cocina's hours (Foodle)](https://foodle.pro/restaurants/buenos-aires/la-cocina).

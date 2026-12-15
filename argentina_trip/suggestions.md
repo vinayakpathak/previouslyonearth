@@ -158,7 +158,7 @@ Added on 3 December 2026, when you said empanadas are the Argentine food you lik
 - **Fried or baked.** **El Sanjuanino** (Sánchez de Bustamante 1788, and Posadas 1515) makes its beef empanadas both ways, so order one of each. Reviewers say the staff speak English. **When:** evenings, from 19:00.
 - **Bolivia.** The salteña: a sweet crust round a juicy stew. Have them at El Conejo in Liniers (see Rihab's list), or at **La Paceña** (Echeverría 2570, Belgrano), open for more than thirty years, whose empanadas Time Out warns are "quite spicy".
 - **Chile.** The empanada de pino: beef, onion, egg and an olive. At Pirrukén or Los Chilenos (see Rihab's list).
-- **Mendoza.** Baked, with as much onion as beef or more, and a whole green olive in each. Try them there, 10–13 December.
+- **Mendoza.** Baked, with as much onion as beef or more, and a whole green olive in each. You didn't get to try them in Mendoza.
 - **Lamb, in San Telmo.** **El Banco Rojo** (Bolívar 866), a block off Defensa, makes lamb empanadas, mild or spicy, when it has them. **When:** a 2012 listing gives Tuesday to Sunday from 12:00 (Saturday from 18:00), so check.
 
 ## Rihab's list
@@ -187,7 +187,7 @@ Things Rihab wants to do, started on 29 November 2026. It only has things that a
   - **Bolivia: Liniers**, the Bolivian neighbourhood at the city's western edge, has a market and small restaurants. Try salteñas, sweet-crusted empanadas with a juicy stew inside. Restaurante de Miriam (Ibarrola 7184) serves sopa de maní (peanut soup), pique macho and chairo, and Salteñería El Conejo, the best-known salteña shop, has a branch there. Take the Sarmiento line from Once to Liniers.
   - **Chile: Pirrukén** (Guardia Vieja 3700, Almagro) has empanadas de pino, completos (loaded hot dogs), chorrillana and sopaipillas with pebre. **Los Chilenos** (Suipacha 1024, Retiro) is an old Chilean restaurant known for seafood such as congrio.
 
-  **When:** most of these listings are a few years old, so check they're still open.
+  **When:** most of these listings are a few years old, so check they're still open. In December 2026 neither Chilean place could be confirmed: the last sign of Pirrukén online is a 2023 video, and listings disagree on whether Los Chilenos has closed. One gives it lunch hours only, 11:30–16:00, closed on Saturdays.
 
 ## Sources
 
