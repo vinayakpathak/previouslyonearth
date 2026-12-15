@@ -43,7 +43,7 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 ## Week 2: 7–13 December
 
 ### Mon 7, evening
-- You didn't go, so Muyè moved to Wednesday 23.
+- You didn't go, so Muyè moved to Tuesday 15.
 
 ### Tue 8, evening (public holiday)
 - You didn't go to Los Chilenos, so the Chilean dinner moved to Pirrukén on Tuesday 22. Los Chilenos is in "Not fitted yet".
@@ -61,10 +61,12 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 ## Week 3: 14–20 December
 
 ### Mon 14, evening
-- You didn't go, so La Cocina moved to Thursday 17.
+- You didn't go, so La Cocina moved to Tuesday 15.
 
 ### Tue 15, evening
-- [ ] A beginners' chacarera class, if Rihab finds one: ask Folklore Estudio and Cursos de Folklore about a weekday evening. No tango.
+- No beginners' chacarera class turned up for tonight, so the class moved to "Not fitted yet".
+- [ ] About 19:45, an hour in Muyè's garden (Ayacucho 1563, open daily until midnight), moved from Wednesday 23. It's a warm, dry evening, and the sun sets at 20:02. *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its garden.
+- [ ] About 21:00, dinner at La Cocina (Av. Pueyrredón 1508), 13 minutes' walk from Muyè, moved from Thursday 17: Catamarca empanadas in a tiny place open since 1977. *You:* the beef, and the spinach *pascualina*. *Rihab:* the *pikachu*, cheese with spicy onion.
 
 ### Wed 16, evening
 - [ ] A mate session: The Mate Station (Gascón 1478) if it opens in the evening, or one of the English workshops.
@@ -73,7 +75,6 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 ### Thu 17
 - [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
 - [ ] Evening, while it's still light: Plaza Evita and the National Library, on the site of the palace where she died, moved from Saturday 5. Her statue is in the plaza. Check whether the library and its top-floor café are open in the evening. *You:* where she died, and where the military knocked the house down after the 1955 coup. *Rihab:* the view over the parks from the café.
-- [ ] Then dinner at La Cocina (Av. Pueyrredón 1508), 15 minutes' walk from the library, moved from Monday 14: Catamarca empanadas in a tiny place open since 1977. Listings agree it's open on Thursday evenings. *You:* the beef, and the spinach *pascualina*. *Rihab:* the *pikachu*, cheese with spicy onion.
 
 ### Fri 18, evening
 - [ ] Dinner at El Imperfecto (Gascón 1417, Palermo). It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. These are Salta's salteñas, like La Morena's, not the sweet-crusted Bolivian kind. *Rihab:* the fried cheese empanada, in an old house.
@@ -113,7 +114,6 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 ### Wed 23: the dictatorship, by the river
 - [ ] 10:00 Parque de la Memoria (daily 10:00–18:00): the wall of names, beside the river of the death flights.
 - [ ] 15:30 the Abuelas' Casa por la Identidad, on the ESMA grounds. An old listing gives guided visits on Wednesdays at 15:30, so check first.
-- [ ] Evening: read for an hour in Muyè's garden (Ayacucho 1563, open daily until midnight), moved from Monday 7. *You:* a calm garden to read in, after a heavy day. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its patio, and its dinner menu if she wants to stay.
 - *You:* where Gilliland's Abuelas work. *Rihab:* the park on the river.
 
 ### Thu 24: Christmas Eve
@@ -147,6 +147,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 
 For free evenings, gaps or swaps:
 - Tango: Parakultural, the milonga that left Canning at the end of 2022, now on Tuesdays and Fridays from 22:30 at Salón Marabú (Maipú 365); Sunderland (Saturday nights), Sin Rumbo and El Beso.
+- A beginners' chacarera class, moved from Tuesday 15, when none turned up. Cursos de Folklore's beginners' course (Rivadavia 1180) meets on Thursdays, 18:30–19:30, in work hours, and you have to enrol; its page still shows a September start. Folklore Estudio's website no longer loads. No tango.
 - More empanadas: El Sanjuanino (Sánchez de Bustamante 1788) fries or bakes them, so order one of each; Costumbres Criollas (Tucumán, in Retiro). La Paceña (Belgrano) makes Bolivian salteñas, so it's more for Rihab, since you found their crust sweet. See [suggestions.md](suggestions.md).
 - Polo: earlier rounds of the Argentine Open, on weekend afternoons.
 - The Ecoparque, the old zoo (Tuesday to Sunday, 11:00–18:00).
@@ -169,4 +170,4 @@ Güerrín, El Ateneo, Barrio Chino and the milonga at Barrancas de Belgrano, the
 
 ## Sources
 
-Most details are sourced in [suggestions.md](suggestions.md). New here: [Molino tours (C5N)](https://www.c5n.com/sociedad/una-recorrida-la-confiteria-del-molino-la-joya-portena-que-busca-recuperar-su-esplendor-n153942), [Molino tours (El Cronista)](https://cronista.com/clase/gourmet/confiteria-del-molino-como-reservar-tu-lugar-para-recorrer-el-historico-edificio-porteno-que-reinauguro-en-2023), [natural history museum hours (CONICET)](https://www.conicet.gov.ar/?p=11363), [Mataderos (Turismo BA)](https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos), [Museo Hudson (WhichMuseum)](https://whichmuseum.com/museum/museo-hudson-villa-san-luis-21166), [Casa por la Identidad (ANDAR)](https://www.andaragencia.org/?p=32875), [Los Chilenos (Sluurpy)](https://www.sluurpy.fr/buenos-aires/restaurant/2283805/los-chilenos-restaurante), [La Cocina's hours (AFAR)](https://www.afar.com/places/la-cocina-buenos-aires), [La Cocina's hours (Foodle)](https://foodle.pro/restaurants/buenos-aires/la-cocina).
+Most details are sourced in [suggestions.md](suggestions.md). New here: [Molino tours (C5N)](https://www.c5n.com/sociedad/una-recorrida-la-confiteria-del-molino-la-joya-portena-que-busca-recuperar-su-esplendor-n153942), [Molino tours (El Cronista)](https://cronista.com/clase/gourmet/confiteria-del-molino-como-reservar-tu-lugar-para-recorrer-el-historico-edificio-porteno-que-reinauguro-en-2023), [natural history museum hours (CONICET)](https://www.conicet.gov.ar/?p=11363), [Mataderos (Turismo BA)](https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos), [Museo Hudson (WhichMuseum)](https://whichmuseum.com/museum/museo-hudson-villa-san-luis-21166), [Casa por la Identidad (ANDAR)](https://www.andaragencia.org/?p=32875), [Muyè (Time Out, 2025)](https://www.timeout.com/buenos-aires/openings-new-restaurants-muye-amina-barragan-la-piccola), [Los Chilenos (Sluurpy)](https://www.sluurpy.fr/buenos-aires/restaurant/2283805/los-chilenos-restaurante), [La Cocina's hours (AFAR)](https://www.afar.com/places/la-cocina-buenos-aires), [La Cocina's hours (Foodle)](https://foodle.pro/restaurants/buenos-aires/la-cocina).
