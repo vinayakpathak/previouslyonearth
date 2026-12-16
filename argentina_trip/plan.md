@@ -7,6 +7,7 @@ When to fit in the places from [suggestions.md](suggestions.md) over the rest of
 - **Weekday evenings** are free from about 19:30, after most museums have closed. They get cafés, dinners, a milonga or a class, and some evenings are left free for cooking at home.
 - **Weekends and the days off at Christmas** get the daytime places. Each of those days stays in one part of town.
 - **Only one outing needs a weekday break from work,** and it's optional.
+- **Empanadas** come about twice a week at most, and never two days running: on 16 December you said you don't want them every day.
 - **Assumed:** you work Monday to Friday until Friday 18 December, including Mon 7 and Tue 8, which are local holidays, and you're off from Monday 21. If that's wrong, say so and Claude will reshuffle.
 - **Missed while you're in Mendoza (10–13 December):** the Human Rights Day march, Gardel's birthday and the polo final. You also fly out the day before the next ñoquis day.
 
@@ -67,11 +68,12 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - No beginners' chacarera class turned up for tonight, so the class moved to "Not fitted yet".
 - You skipped Muyè. Neither of you cares about it, so it's off the list.
 - [x] Dinner at La Cocina (Av. Pueyrredón 1508), moved from Thursday 17. The empanadas were nice.
-- You also tried the tortilla at a Madrid restaurant, and it was very average next to the one you had in Madrid.
+- You also tried the tortilla at Lady Madrid Bar, and it was very average next to the one you had in Madrid.
 
 ### Wed 16, evening
-- The Mate Station closes at 20:00, too early for after work, so the mate tasting moved to Friday 18, two minutes from El Imperfecto.
-- [ ] Dinner at 1810 Cocina Regional (Julián Álvarez 1998), 17 minutes' walk from home, moved from Friday 4. It's open from 19:00 to midnight, and its website mentions no booking. Tucumán fills its empanadas with beef cut by knife, plenty of onion, egg, cumin and paprika, and never potato. It's about 27°C and dry at 20:00, and the sun sets at 20:03. *You:* the *tucumanas*, and the *carne picante* to compare. Skip the locro, a meat stew with chorizo. *Rihab:* the locro, or humita en chala (sweet corn steamed in its husk), and a provolone empanada.
+- The Mate Station closes at 20:00, too early for after work, so the mate tasting moved to Friday 18.
+- You had empanadas yesterday and don't want them every day, so 1810 moved to Friday 18 as well, 7 minutes' walk from The Mate Station.
+- A free evening. The easy dinner is pasta cooked at home, like the ñoquis from La Juvenil on Sunday 29 November.
 
 ### Thu 17
 - [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
@@ -79,7 +81,8 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 
 ### Fri 18, evening
 - [ ] Before 20:00, a mate tasting at The Mate Station (Gascón 1478), moved from Wednesday 16. It closes at 20:00, but it has a cowork area with free wifi, so you could work from there in the afternoon and order the tasting when you finish. Three yerbas, smoked, organic and sin palo, cost ARS 25,500; for two, "La Experiencia Argentina" adds a mozzarella pizza and two medialunas for ARS 51,000. *You:* telling the yerbas apart, and finding the strong one you like. *Rihab:* the pizza, and Maycha, a drink like matcha made from yerba.
-- [ ] At 20:00, dinner at El Imperfecto (Gascón 1417, Palermo), two minutes' walk away. It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. These are Salta's salteñas, like La Morena's, not the sweet-crusted Bolivian kind. *Rihab:* the fried cheese empanada, in an old house.
+- [ ] At about 20:00, dinner at 1810 Cocina Regional (Julián Álvarez 1998), 7 minutes' walk from The Mate Station, moved from Wednesday 16. It's open until 1:00 on Fridays, and its website mentions no booking. Tucumán fills its empanadas with beef cut by knife, plenty of onion, egg, cumin and paprika, and never potato. *You:* the *tucumanas*, and the *carne picante* to compare. Skip the locro, a meat stew with chorizo. *Rihab:* the locro, or humita en chala (sweet corn steamed in its husk), and a provolone empanada.
+- El Imperfecto moved to "Not fitted yet", to keep this week to two empanada dinners. Its Salta empanadas are the kind you had at La Morena.
 - La Viruta is done: you went on Saturday 5.
 
 ### Sat 19: Evita, then downtown, 25 years after the 2001 crash
@@ -96,7 +99,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - [ ] 12:30 lunch at the fair's stalls: empanadas and locro. Rihab had her Bolivian meal on Saturday 5; if she wants more, Liniers is the next barrio (salteñas at El Conejo, or Restaurante de Miriam, Ibarrola 7184).
 - [ ] 14:00–19:00 the Feria de Mataderos (Lisandro de la Torre and Av. de los Corrales): folk dancing in the street and gaucho riding games. It's your best chance of seeing malambo.
 - Rain stops the fair. If it rains, swap this day with Sun 27.
-- *You:* the dances of Guerriero's world, maybe malambo, and empanadas at the stalls. *Rihab:* locro at the fair, and more Bolivian food in Liniers if she wants it.
+- *You:* the dances of Guerriero's world, maybe malambo. *Rihab:* locro at the fair, and more Bolivian food in Liniers if she wants it.
 
 ## Christmas week: 21–28 December
 
@@ -150,7 +153,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 For free evenings, gaps or swaps:
 - Tango: Parakultural, the milonga that left Canning at the end of 2022, now on Tuesdays and Fridays from 22:30 at Salón Marabú (Maipú 365); Sunderland (Saturday nights), Sin Rumbo and El Beso.
 - A beginners' chacarera class, moved from Tuesday 15, when none turned up. Cursos de Folklore's beginners' course (Rivadavia 1180) meets on Thursdays, 18:30–19:30, in work hours, and you have to enrol; its page still shows a September start. Folklore Estudio's website no longer loads. No tango.
-- More empanadas: El Sanjuanino (Sánchez de Bustamante 1788) fries or bakes them, so order one of each; Costumbres Criollas (Tucumán, in Retiro). La Paceña (Belgrano) makes Bolivian salteñas, so it's more for Rihab, since you found their crust sweet. See [suggestions.md](suggestions.md).
+- More empanadas, about twice a week at most: El Imperfecto (Gascón 1417, Palermo), moved from Friday 18, bakes Salta ones in a wood-fired clay oven, Wednesday to Friday 20:00–23:00; El Sanjuanino (Sánchez de Bustamante 1788) fries or bakes them, so order one of each; Costumbres Criollas (Tucumán, in Retiro). La Paceña (Belgrano) makes Bolivian salteñas, so it's more for Rihab, since you found their crust sweet. See [suggestions.md](suggestions.md).
 - Polo: earlier rounds of the Argentine Open, on weekend afternoons.
 - The Ecoparque, the old zoo (Tuesday to Sunday, 11:00–18:00).
 - Luna Park, from outside: 15 minutes north of Sat 19's route.

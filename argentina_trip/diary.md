@@ -84,6 +84,6 @@ The Mendoza trip was meh. There is too much traffic everywhere in Argentina. The
 
 The airport was easy. Small. And security was not annoying. There was no need to take out my laptop and stuff. We basically got there one hour before boarding.
 
-## Tuesday 15 December 2026: La Cocina and a Madrid restaurant
+## Tuesday 15 December 2026: La Cocina and Lady Madrid Bar
 
-We went to La Cocina for their empanadas. They were nice. We also went to a Madrid restaurant whose name I have forgotten. Bar de Madrid or something? We wanted to have the Spanish omelette because last time we had it in Madrid and it was mind-blowing. But this one was very average. Quite disappointing actually. And it cost like 24 ARS or something.
+We went to La Cocina for their empanadas. They were nice. We also went to a Madrid restaurant whose name I have forgotten. Bar de Madrid or something? (It was the Lady Madrid Bar.) We wanted to have the Spanish omelette because last time we had it in Madrid and it was mind-blowing. But this one was very average. Quite disappointing actually. And it cost like 24,000 ARS or something.

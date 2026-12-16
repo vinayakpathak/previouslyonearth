@@ -146,7 +146,7 @@ Added on 1 December 2026, when you said you look for her books in every bookshop
 
 ## Empanadas, province by province
 
-Added on 3 December 2026, when you said empanadas are the Argentine food you like most and you'd like to try lots of kinds. Each province fills them its own way. The beef ones are the safe bet for you. For Rihab, most places also make cheese or humita (sweet corn) ones.
+Added on 3 December 2026, when you said empanadas are the Argentine food you like most and you'd like to try lots of kinds. On 16 December you said you don't want them every day, so the plan has them about twice a week at most. Each province fills them its own way. The beef ones are the safe bet for you. For Rihab, most places also make cheese or humita (sweet corn) ones.
 
 - **Tucumán.** Beef cut by knife, plenty of onion, chopped egg and spring onion, with cumin and paprika. Potato in the filling counts as a mortal sin there, and each empanada gets exactly 13 pleats. A national poll in 2025 voted Tucumán's the best in the country.
   - **1810 Cocina Regional** (Julián Álvarez 1998, Palermo). It also has locro (a meat stew with beans, corn, squash and chorizo), tamales and humita en chala. Take-away collected at the counter is 20% off if you pay cash. **When:** daily 11:00–16:00 and 19:00–midnight, until 1:00 on Friday and Saturday, according to its website in December 2026.
