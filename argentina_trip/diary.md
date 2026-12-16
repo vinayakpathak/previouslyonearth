@@ -83,3 +83,7 @@ We ended up going to Croque Madame. It was OK.
 The Mendoza trip was meh. There is too much traffic everywhere in Argentina. The things I liked were all food related. I liked tortitas. And I went wine tasting in a private venue. That was an interesting experience because I was able to tell the difference between the different kinds of wine.
 
 The airport was easy. Small. And security was not annoying. There was no need to take out my laptop and stuff. We basically got there one hour before boarding.
+
+## Tuesday 15 December 2026: La Cocina and a Madrid restaurant
+
+We went to La Cocina for their empanadas. They were nice. We also went to a Madrid restaurant whose name I have forgotten. Bar de Madrid or something? We wanted to have the Spanish omelette because last time we had it in Madrid and it was mind-blowing. But this one was very average. Quite disappointing actually. And it cost like 24 ARS or something.

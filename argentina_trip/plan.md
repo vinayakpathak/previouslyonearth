@@ -65,19 +65,21 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 
 ### Tue 15, evening
 - No beginners' chacarera class turned up for tonight, so the class moved to "Not fitted yet".
-- [ ] About 19:45, an hour in Muyè's garden (Ayacucho 1563, open daily until 23:30 or later), moved from Wednesday 23. It's a warm, dry evening, and the sun sets at 20:02. *You:* a calm garden to read in. The kitchen is chef-driven, so keep it to coffee. *Rihab:* the century-old house and its garden.
-- [ ] About 21:00, dinner at La Cocina (Av. Pueyrredón 1508), 13 minutes' walk from Muyè, moved from Thursday 17: Catamarca empanadas in a tiny place open since 1977. *You:* the beef, and the spinach *pascualina*. *Rihab:* the *pikachu*, cheese with spicy onion.
+- You skipped Muyè. Neither of you cares about it, so it's off the list.
+- [x] Dinner at La Cocina (Av. Pueyrredón 1508), moved from Thursday 17. The empanadas were nice.
+- You also tried the tortilla at a Madrid restaurant, and it was very average next to the one you had in Madrid.
 
 ### Wed 16, evening
-- [ ] A mate session: The Mate Station (Gascón 1478) if it opens in the evening, or one of the English workshops.
-- [ ] Then dinner at 1810 Cocina Regional (Julián Álvarez 1998), 7 minutes' walk from The Mate Station, moved from Friday 4. It opens daily from 19:00. Tucumán fills its empanadas with beef cut by knife, plenty of onion, egg, cumin and paprika, and never potato. *You:* the beef ones, and locro if you're hungry. *Rihab:* humita en chala (sweet corn steamed in its husk) or tamales.
+- The Mate Station closes at 20:00, too early for after work, so the mate tasting moved to Friday 18, two minutes from El Imperfecto.
+- [ ] Dinner at 1810 Cocina Regional (Julián Álvarez 1998), 17 minutes' walk from home, moved from Friday 4. It's open from 19:00 to midnight, and its website mentions no booking. Tucumán fills its empanadas with beef cut by knife, plenty of onion, egg, cumin and paprika, and never potato. It's about 27°C and dry at 20:00, and the sun sets at 20:03. *You:* the *tucumanas*, and the *carne picante* to compare. Skip the locro, a meat stew with chorizo. *Rihab:* the locro, or humita en chala (sweet corn steamed in its husk), and a provolone empanada.
 
 ### Thu 17
 - [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
 - [ ] Evening, while it's still light: Plaza Evita and the National Library, on the site of the palace where she died, moved from Saturday 5. Her statue is in the plaza. Check whether the library and its top-floor café are open in the evening. *You:* where she died, and where the military knocked the house down after the 1955 coup. *Rihab:* the view over the parks from the café.
 
 ### Fri 18, evening
-- [ ] Dinner at El Imperfecto (Gascón 1417, Palermo). It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. These are Salta's salteñas, like La Morena's, not the sweet-crusted Bolivian kind. *Rihab:* the fried cheese empanada, in an old house.
+- [ ] Before 20:00, a mate tasting at The Mate Station (Gascón 1478), moved from Wednesday 16. It closes at 20:00, but it has a cowork area with free wifi, so you could work from there in the afternoon and order the tasting when you finish. Three yerbas, smoked, organic and sin palo, cost ARS 25,500; for two, "La Experiencia Argentina" adds a mozzarella pizza and two medialunas for ARS 51,000. *You:* telling the yerbas apart, and finding the strong one you like. *Rihab:* the pizza, and Maycha, a drink like matcha made from yerba.
+- [ ] At 20:00, dinner at El Imperfecto (Gascón 1417, Palermo), two minutes' walk away. It makes Salta empanadas in a wood-fired clay oven, Wednesday to Friday from 20:00 to 23:00, until they run out. *You:* the beef salteña, to compare with La Morena's, with llajua, a hot sauce. These are Salta's salteñas, like La Morena's, not the sweet-crusted Bolivian kind. *Rihab:* the fried cheese empanada, in an old house.
 - La Viruta is done: you went on Saturday 5.
 
 ### Sat 19: Evita, then downtown, 25 years after the 2001 crash
@@ -170,4 +172,4 @@ Güerrín, El Ateneo, Barrio Chino and the milonga at Barrancas de Belgrano, the
 
 ## Sources
 
-Most details are sourced in [suggestions.md](suggestions.md). New here: [Molino tours (C5N)](https://www.c5n.com/sociedad/una-recorrida-la-confiteria-del-molino-la-joya-portena-que-busca-recuperar-su-esplendor-n153942), [Molino tours (El Cronista)](https://cronista.com/clase/gourmet/confiteria-del-molino-como-reservar-tu-lugar-para-recorrer-el-historico-edificio-porteno-que-reinauguro-en-2023), [natural history museum hours (CONICET)](https://www.conicet.gov.ar/?p=11363), [Mataderos (Turismo BA)](https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos), [Museo Hudson (WhichMuseum)](https://whichmuseum.com/museum/museo-hudson-villa-san-luis-21166), [Casa por la Identidad (ANDAR)](https://www.andaragencia.org/?p=32875), [Muyè (Time Out, 2025)](https://www.timeout.com/buenos-aires/openings-new-restaurants-muye-amina-barragan-la-piccola), [Los Chilenos (Sluurpy)](https://www.sluurpy.fr/buenos-aires/restaurant/2283805/los-chilenos-restaurante), [La Cocina's hours (AFAR)](https://www.afar.com/places/la-cocina-buenos-aires), [La Cocina's hours (Foodle)](https://foodle.pro/restaurants/buenos-aires/la-cocina).
+Most details are sourced in [suggestions.md](suggestions.md). New here: [Molino tours (C5N)](https://www.c5n.com/sociedad/una-recorrida-la-confiteria-del-molino-la-joya-portena-que-busca-recuperar-su-esplendor-n153942), [Molino tours (El Cronista)](https://cronista.com/clase/gourmet/confiteria-del-molino-como-reservar-tu-lugar-para-recorrer-el-historico-edificio-porteno-que-reinauguro-en-2023), [natural history museum hours (CONICET)](https://www.conicet.gov.ar/?p=11363), [Mataderos (Turismo BA)](https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos), [Museo Hudson (WhichMuseum)](https://whichmuseum.com/museum/museo-hudson-villa-san-luis-21166), [Casa por la Identidad (ANDAR)](https://www.andaragencia.org/?p=32875), [Los Chilenos (Sluurpy)](https://www.sluurpy.fr/buenos-aires/restaurant/2283805/los-chilenos-restaurante), [La Cocina's hours (AFAR)](https://www.afar.com/places/la-cocina-buenos-aires), [La Cocina's hours (Foodle)](https://foodle.pro/restaurants/buenos-aires/la-cocina).
