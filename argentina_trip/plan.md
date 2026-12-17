@@ -79,6 +79,8 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 ### Thu 17
 - [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
 - [ ] If it's dry after work, see the statue in Plaza Evita, moved from Saturday 5. The library stands on the grounds of the palace where Evita died. You can listen to the [1952 radio announcement](https://sedici.unlp.edu.ar/handle/10915/30279) on your phone anywhere. No need to go back inside.
+  - The statue is at the corner of Austria and Libertador. Nothing marks the room where she died: only some of the palace's trees and its staff building survived the demolition, ordered in 1956. Sunset is at 20:04. Light drizzle is possible from 19:00 and heavier showers from about 22:00, so take an umbrella.
+- [ ] Afterwards, dinner without empanadas, since 1810 is tomorrow: Norte (Arenales 2600, at Ecuador), an old bodegón whose specialty is a tortilla 3 cm high. Have Rihab phone (4825-1275) or WhatsApp (11 6212 4264) first, because nothing on its website is dated after 2020. *You:* the plain potato-and-onion tortilla, or tallarines with tuco. *Rihab:* the *española*, with cantimpalo sausage, or a milanesa napolitana. If it has closed, La Rambla (Posadas 1602), open until midnight, makes its tortilla to order, runny if you ask, but it's pricier. Both are under "A proper tortilla" in [suggestions.md](suggestions.md).
 
 ### Fri 18, evening
 - [ ] Before 20:00, a mate tasting at The Mate Station (Gascón 1478), moved from Wednesday 16. It closes at 20:00, but it has a cowork area with free wifi, so you could work from there in the afternoon and order the tasting when you finish. Three yerbas, smoked, organic and sin palo, cost ARS 25,500; for two, "La Experiencia Argentina" adds a mozzarella pizza and two medialunas for ARS 51,000. *You:* telling the yerbas apart, and finding the strong one you like. *Rihab:* the pizza, and Maycha, a drink like matcha made from yerba.
@@ -87,7 +89,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - La Viruta is done: you went on Saturday 5.
 
 ### Sat 19: Evita, then downtown, 25 years after the 2001 crash
-- [ ] 11:00 the Museo Evita (Lafinur 2988, Tuesday to Sunday 11:00–19:00), moved from Saturday 5: the shelter her foundation ran, the first women's voting cards, and her dresses. Then lunch in its patio restaurant (entrance at J. M. Gutiérrez 3926), and Line D from Plaza Italia to Catedral for the afternoon. The Museo de la Inmigración moved to "Not fitted yet".
+- [ ] 11:00 the Museo Evita (Lafinur 2988, Tuesday to Sunday 11:00–19:00), moved from Saturday 5: the shelter her foundation ran, the first women's voting cards, and her dresses. Then lunch in its patio restaurant (entrance at J. M. Gutiérrez 3926), whose tortilla, with caramelised onion and garlic toast, is on Time Out's 2026 list of the city's best; ask for it *más húmeda* if you like it runny. Then Line D from Plaza Italia to Catedral for the afternoon. The Museo de la Inmigración moved to "Not fitted yet".
 - [ ] 15:00 Museo Etnográfico (Moreno 350, Saturdays 15:00–19:00): Tierra del Fuego and the people in Bridges' book.
 - [ ] Two blocks away: Librería de Ávila (Alsina 500), if it's open on Saturdays, and the Roca monument on Diagonal Sur.
 - [ ] St John's Anglican Cathedral (25 de Mayo 276), just north of the Plaza: the British community's church since 1831, from Shumway's story of Protestants and Catholics. Look inside if it's open.
