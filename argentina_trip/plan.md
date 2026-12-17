@@ -64,7 +64,8 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 ### Mon 14, evening
 - You didn't go, so La Cocina moved to Tuesday 15.
 
-### Tue 15, evening
+### Tue 15
+- [x] National Library (probably Tuesday 15). You went to study and work. The sixth floor was full and you couldn't take your laptops into the fifth. You didn't do any sightseeing.
 - No beginners' chacarera class turned up for tonight, so the class moved to "Not fitted yet".
 - You skipped Muyè. Neither of you cares about it, so it's off the list.
 - [x] Dinner at La Cocina (Av. Pueyrredón 1508), moved from Thursday 17. The empanadas were nice.
@@ -77,7 +78,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 
 ### Thu 17
 - [ ] *Optional, in work hours:* march with the Mothers again at 15:30, on the last ordinary Thursday before you leave.
-- [ ] Evening, while it's still light: Plaza Evita and the National Library, on the site of the palace where she died, moved from Saturday 5. Her statue is in the plaza. Check whether the library and its top-floor café are open in the evening. *You:* where she died, and where the military knocked the house down after the 1955 coup. *Rihab:* the view over the parks from the café.
+- [ ] If it's dry after work, see the statue in Plaza Evita, moved from Saturday 5. The library stands on the grounds of the palace where Evita died. You can listen to the [1952 radio announcement](https://sedici.unlp.edu.ar/handle/10915/30279) on your phone anywhere. No need to go back inside.
 
 ### Fri 18, evening
 - [ ] Before 20:00, a mate tasting at The Mate Station (Gascón 1478), moved from Wednesday 16. It closes at 20:00, but it has a cowork area with free wifi, so you could work from there in the afternoon and order the tasting when you finish. Three yerbas, smoked, organic and sin palo, cost ARS 25,500; for two, "La Experiencia Argentina" adds a mozzarella pizza and two medialunas for ARS 51,000. *You:* telling the yerbas apart, and finding the strong one you like. *Rihab:* the pizza, and Maycha, a drink like matcha made from yerba.
