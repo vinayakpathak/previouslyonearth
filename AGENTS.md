@@ -13,6 +13,7 @@ When the user tells you about a book they have read, add it to `books.yml`, or u
 - Add new books at the end, since the file is in the order they were read.
 - Give it `topics`: places (countries, then regions), periods (centuries or named eras) and themes. Reuse topics already in the file before making new ones. Give its `form` too, such as travel memoir or narrative history.
 - Fill in `read:` from what they said. Keep their words, fixing only typos, and don't add opinions they didn't give. If `status`, `difficulty` or `engagement` isn't clear, make your best guess and tell them which fields you guessed.
+- Whenever they describe what they've read, extract their questions and anything they say they want to understand better. Append these in their own words to that book's `read.questions` in `books.yml`, creating the section if needed. Keep the questions even if you answer them in chat.
 - If the book was recommended in `recommendations.md`, note there how it went.
 - Update `reading-patterns.md`: add, revise or remove the patterns the new book supports or contradicts, naming the books each one rests on. Keep it short. Do the same when they correct an entry.
 - While they are reading a book, they may tell you what they are learning as they go. Log it with `status: reading` the first time, and add each new note to `learned` (or `questions` or `thoughts`) in their words. Fill in `when` once they finish or stop.

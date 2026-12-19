@@ -64,13 +64,15 @@ Straight quotes (`"…"`) and dashes (`--` for –, `---` for —) are converted
 
 `books.yml` lists the books you have read for the book. All of them appear at the back under **Bookshelf**, cited or not. Each entry has a key, like `bridges:`, that you use to cite it. The format is [Hayagriva's](https://github.com/typst/hayagriva/blob/main/docs/file-format.md).
 
-`books.yml` is also your reading record. Each entry has `topics` (places, periods and themes), a `form` (the kind of book, such as travel memoir) and a `read:` section with your notes: how hard and how engaging you found the book, what you learned, what it left you curious about, and anything else. These never appear in the book. The fields are described at the top of `books.yml`. You don't have to write them yourself: tell Claude what you thought of a book and it will add the entry.
+`books.yml` is also your reading record. Each entry has `topics` (places, periods and themes), a `form` (the kind of book, such as travel memoir) and a `read:` section with your notes. These fields are described at the top of `books.yml` and never appear in the book.
+
+Tell Codex what you've read and what you thought of it. It records your notes in your own words and saves your questions under `read.questions`, even when it answers them in chat.
 
 ## What to read next
 
-Ask Claude for a book, for example "a new book about Germany", or run `/recommend-books`. It reads `books.yml` and your chapters, and recommends a few books at the margin of what you know: ones that build on what you have read, are a little harder than comfortable, and are written in a way you have enjoyed. Each round of recommendations is recorded in `recommendations.md`. What Claude has concluded about how you read, such as which kinds of book work for you and which don't, is kept in `reading-patterns.md`, with the books each conclusion rests on. Edit anything you disagree with.
+Ask Codex for a book in plain language, or type `$recommend-books a new book about Germany`. Codex reads `books.yml` and your chapters to find books that build on what you know, stretch you a little and are written in a way you enjoy. Each round of recommendations goes in `recommendations.md`. The reading preferences Codex infers from your notes go in `reading-patterns.md`, with the books each conclusion rests on. Edit anything you disagree with.
 
-The steps it follows are in `.claude/skills/recommend-books/SKILL.md`, and `CLAUDE.md` tells Claude how this repo works. Both are in git, so they work on any computer with this repo.
+The project instructions live in [AGENTS.md](AGENTS.md) at the repository root. The [recommend-books skill](.agents/skills/recommend-books/SKILL.md) describes how Codex selects, checks and records recommendations.
 
 ## The samples
 

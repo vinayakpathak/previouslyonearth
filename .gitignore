@@ -2,7 +2,7 @@
 /previously-on-earth.pdf
 /previously-on-earth-print.pdf
 
-# Claude Code's settings for one computer; the shared ones are in .claude/.
+# Keep any machine-specific Claude Code settings private.
 /.claude/settings.local.json
 
 .DS_Store
