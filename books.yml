@@ -414,9 +414,10 @@ shumway:
   # Gorriti, who married Manuel Isidoro Belzu before he became president.
   # https://mujer.sea.gob.bo/src/personajeResultado.php?variable=28
   read:
-    status: reading
-    difficulty: moderate
-    engagement: okay
+    when: 2026-12
+    status: finished
+    difficulty: hard
+    engagement: slog
     learned: |
       - Apparently, just before the independence in 1810, the people born in
         Spain and migrated had higher status than people born in Argentina
@@ -487,7 +488,36 @@ shumway:
         did they all go?
       - I'm generally getting interested in learning more about dictators
         all over the world.
+      - I'm still quite confused about independence in the Americas. Why
+        was it so different from the kind of independence that happened
+        in, say, India? In India the narrative was that foreigners came in,
+        tried to subjugate the local people, and over centuries the local
+        people got tired, rebelled, and then the foreigners left.
+      - In the Americas, foreigners came in and almost successfully
+        subjugated the local people. So successfully that many of them
+        died and the local population drastically crashed. But then how
+        did the next generations, the children of those foreigners,
+        somehow get tired of the homeland and say, "We want our own
+        government"?
+      - What were their grievances? Why did they think independence would
+        make them happier? I'd like to read more about this for North and
+        South America combined, well beyond Argentina.
     thoughts: |
       - Enlightenment sounds cool.
       - This Shumway book is getting kinda boring. I can read like 15 mins at
         a time, but any more than that I start getting bored.
+      - Overall, I did not find it very engaging. I think the promise of
+        this book was that it had more narrative, went into the details
+        of people's lives and was less academic. But in the end it was
+        quite academic, and the narratives were only a small fraction.
+      - Plus there were too many different narratives. It wasn't like the
+        whole book was about one small group of characters. It just kept
+        switching between many different characters and their stories.
+        But the stories were only like one paragraph long. There was no
+        getting deep into the story of a family or of a person. It was
+        just proving multiple academic points and giving people's stories
+        as examples to demonstrate those points.
+      - I don't want to say that I don't want to read any of these kinds
+        of books at all, but these books end up being harder to read, and
+        maybe I want them at a lower frequency than more narrative-driven
+        books.

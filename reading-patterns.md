@@ -16,8 +16,10 @@ disagree with.
 - **Travel memoir with history mixed in:** a writer living in or travelling
   through a place and teaching its history along the way. Four for four so
   far. *(dalrymple, france, durrell, winter)*
-- **A few real people, written by someone who got to know them.**
-  *(guerriero, gilliland)*
+- **Time with a few real people the writer got to know.** Guerriero follows
+  one dancer and Gilliland stays with one family long enough for you to
+  care what happens to them. Shumway often gave people a paragraph to
+  illustrate a point before moving on. *(guerriero, gilliland, shumway)*
 - **Humour keeps you reading.** *(durrell)*
 - **Places you know.** The part of *Smoke and Ashes* you found interesting was
   the opium trade in Bihar, since you grew up in Patna. *(ghosh)*
@@ -38,11 +40,6 @@ disagree with.
 - **Repetition and padding, not length.** Bridges felt twice as long as it
   needed to be, but Gilliland, at about 470 pages, was hard to put down.
   *(bridges, gilliland)*
-- **Academic, exhaustive treatments,** even of a great story. Evita's life
-  fascinated you, with its drama and heroism, but you could have skipped
-  Hedges's technical detail. Shumway's academic history taught you a lot at
-  first, from the criollos to the Enlightenment, but by December 2026 you
-  could read it only 15 minutes at a time. *(hedges, shumway)*
 - **Too many new names and ideas at once.** Mount's first chapter introduced
   them in rapid succession, and you dropped the book. Bridges' many
   characters with unfamiliar names were hard to keep track of over many
@@ -53,6 +50,15 @@ disagree with.
 
 ## How you move between books
 
+- **Favour narrative history and recommend academic books occasionally.**
+  Evita's life fascinated you, but you could have skipped Hedges's
+  technical detail. You learned a lot from Shumway and finished it, even
+  when you could read only 15 minutes at a time. *(hedges, shumway)*
+- **Independence across the Americas.** Shumway left you wondering why
+  descendants of European settlers in North and South America wanted
+  their own governments. What were their grievances, what did they hope
+  to gain, and how does that compare with the account of Indian
+  independence you know? *(shumway)*
 - **You follow threads.** France's mentions of Eva Perón led to Hedges, and an
   interest in Argentina's animals led to Durrell. The dictatorship runs
   through France, Timerman and Gilliland. Pick the next book on a thread in a
