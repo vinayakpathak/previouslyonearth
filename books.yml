@@ -521,3 +521,56 @@ shumway:
         of books at all, but these books end up being harder to read, and
         maybe I want them at a lower frequency than more narrative-driven
         books.
+
+fraser:
+  type: book
+  title: "Evita: The Real Life of Eva Perón"
+  author:
+    - Fraser, Nicholas
+    - Navarro, Marysa
+  date: 1980
+  topics: [Argentina, Buenos Aires, Eva Perón, Peronism, family, marriage, gender, 20th century]
+  form: narrative biography
+  # Eva was the youngest of five children, with four older siblings.
+  # https://museoevita.org.ar/qr-1/
+  read:
+    status: reading
+    difficulty: easy
+    engagement: good
+    learned: |
+      Chapter 1
+      - Eva Perón was born, technically, in some sense, what they call
+        "illegitimately," which means that her mother and her father weren't
+        really married. The father actually had another wife, and he left
+        the wife and his other kids to move to Los Toldos. That's where he
+        met Eva Perón's mother, and then they started dating or whatever,
+        and they never really got married. And they had, I think, four kids.
+      - After Eva Perón was born, at some point the father was like, "Nah,
+        I'm just gonna go back." And so he left them and went back to his
+        old family. So that left Eva Perón and her mother and her siblings
+        in a very difficult situation because they were being supported by
+        the father so far, and then he left.
+      - So the mother became pretty stressed out, and she started working
+        really, really hard. And she was doing sewing, so she started doing
+        that, like, 24 hours of the day, and maybe not 24, but whatever,
+        like all of her time to support her kids.
+      - Later on, when Eva Perón became politically important, people
+        started spreading gossip about her family, that her mother was
+        running some kind of brothel or something. There isn't a lot of
+        evidence that she actually was.
+      - She somehow managed to survive for a while, and at some point Eva
+        Perón moved to Junín. And also as a teenager she wanted to become
+        an actress.
+    questions: |
+      - Even if Eva Perón's mother was running a brothel, then why is
+        everyone looking down upon it? Like, if that made her money and
+        that way she supported her kids, why is that a bad thing?
+    thoughts: |
+      I just read the first chapter, and it seems pretty good so far.
+      It doesn't bombard me with lots of facts, and it reads more like
+      a story than an academic work. But I've only done the first chapter
+      so far, so we'll see.
+
+      I've already read one biography in the past, so this is a good
+      refresher, and I've forgotten many things, so this is reminding me
+      of those things.

@@ -59,15 +59,17 @@ disagree with.
   their own governments. What were their grievances, what did they hope
   to gain, and how does that compare with the account of Indian
   independence you know? *(shumway)*
-- **You follow threads.** France's mentions of Eva Perón led to Hedges, and an
-  interest in Argentina's animals led to Durrell. The dictatorship runs
-  through France, Timerman and Gilliland. Pick the next book on a thread in a
-  form you enjoy, not just the most authoritative one. Evita's thread is
-  still open: her story fascinated you, though Hedges told it too
-  academically. Shumway got you curious about the Enlightenment and what
-  happened to the Black population of Buenos Aires. Your interest in Rosas
-  has widened to dictators around the world. *(france, hedges, durrell,
-  timerman, gilliland, shumway)*
+- **A familiar story can be worth revisiting.** France's mentions of Eva
+  Perón led to Hedges and now a second biography by Fraser and Navarro.
+  You liked how the first chapter brought back things you'd forgotten
+  without bombarding you with facts. When following up on an interest,
+  give the way the author tells the story as much weight as their
+  expertise. *(france, hedges, fraser)*
+- **You follow threads.** An interest in Argentina's animals led to Durrell.
+  The dictatorship runs through France, Timerman and Gilliland. Shumway
+  got you curious about the Enlightenment and what happened to the Black
+  population of Buenos Aires. Your interest in Rosas has widened to
+  dictators around the world. *(france, durrell, timerman, gilliland, shumway)*
 - **After an intense book, you want something lighter.** *(hudson after
   gilliland)*
 
