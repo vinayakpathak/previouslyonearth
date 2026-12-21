@@ -88,16 +88,16 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - El Imperfecto moved to "Not fitted yet", to keep this week to two empanada dinners. Its Salta empanadas are the kind you had at La Morena.
 - La Viruta is done: you went on Saturday 5.
 
-### Sat 19: Parque de la Memoria, Belgrano and Corrientes
+### Sat 19: Parque de la Memoria, Belgrano, Museo Etnográfico and Corrientes
 - [x] Parque de la Memoria, originally planned for Wednesday 23. You found Patricia Roisinblit's name and enjoyed the walk by the river.
 - [x] Belgrano and a meal at the Peruvian restaurant.
+- [x] [Pushaki Ke’iú](https://museoetnografico.filo.uba.ar/pushaki-kei%C3%BA-fuego-todav%C3%ADa), the Tierra del Fuego exhibition at the Museo Etnográfico. Hearing the sounds of Tierra del Fuego after reading *Uttermost Part of the Earth* made you want to visit Ushuaia.
 - [x] La Noche de las Librerías on Corrientes. You found another book by Gerald Durrell.
 
 <details>
 <summary>Earlier Saturday plan, including the 25th anniversary of the 2001 crash</summary>
 
 - [ ] 11:00 the Museo Evita (Lafinur 2988, Tuesday to Sunday 11:00–19:00), moved from Saturday 5: the shelter her foundation ran, the first women's voting cards, and her dresses. Then lunch in its patio restaurant (entrance at J. M. Gutiérrez 3926), whose tortilla, with caramelised onion and garlic toast, is on Time Out's 2026 list of the city's best; ask for it *más húmeda* if you like it runny. Then Line D from Plaza Italia to Catedral for the afternoon. The Museo de la Inmigración moved to "Not fitted yet".
-- [ ] 15:00 Museo Etnográfico (Moreno 350, Saturdays 15:00–19:00): Tierra del Fuego and the people in Bridges' book.
 - [ ] Two blocks away: Librería de Ávila (Alsina 500), if it's open on Saturdays, and the Roca monument on Diagonal Sur.
 - [ ] St John's Anglican Cathedral (25 de Mayo 276), just north of the Plaza: the British community's church since 1831, from Shumway's story of Protestants and Catholics. Look inside if it's open.
 - [ ] If there's time before the walk: a tasting at the Museo del Mate (Av. de Mayo 853), moved from Sunday 6, a few doors from Pedemonte. Book on Passline. Sources disagree on whether the last entry is at 17:30 or 18:30. *You:* learning to tell yerbas apart, and finding the strong one you like.
@@ -139,7 +139,6 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 ### Wed 23: Museo Evita and the Abuelas
 - [ ] 11:00 [Museo Evita](https://museoevita.org.ar/ubicacion-y-contacto/) (Lafinur 2988), moved from Saturday into the slot freed up by the park visit. Rihab might like the dresses and lunch on the patio.
 - [ ] 15:30 the Abuelas' Casa por la Identidad, on the ESMA grounds. An old listing gives guided visits on Wednesdays at 15:30, so check first.
-- If the tour isn't running, the [Museo Etnográfico](https://museoetnografico.filo.uba.ar/informaci%C3%B3n-general-0) (Moreno 350) is a Wednesday afternoon option for the Tierra del Fuego exhibition from Saturday's plan. Check holiday hours first.
 
 ### Thu 24: Christmas Eve
 - [ ] In the morning, the Reserva Ecológica, if you skipped it on the 6th. Shops and museums close early; dinner is late, and fireworks go off at midnight.
@@ -187,7 +186,7 @@ For free evenings, gaps or swaps:
 
 ## If it rains
 
-The Reserva closes, the Mataderos fair is called off and the San Telmo fair thins out. Swap in a museum (Evita, José Hernández, Etnográfico, Inmigración, natural history or the Museo del Mate) or a café.
+The Reserva closes, the Mataderos fair is called off and the San Telmo fair thins out. Swap in a museum (Evita, José Hernández, Inmigración, natural history or the Museo del Mate) or a café.
 
 ## Done before the plan
 

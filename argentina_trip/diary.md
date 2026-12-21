@@ -92,7 +92,7 @@ We went to the library already. I think we went two days ago? It was to study an
 
 We went to La Cocina for their empanadas. They were nice. We also went to a Madrid restaurant whose name I have forgotten. Bar de Madrid or something? (It was the Lady Madrid Bar.) We wanted to have the Spanish omelette because last time we had it in Madrid and it was mind-blowing. But this one was very average. Quite disappointing actually. And it cost like 24,000 ARS or something.
 
-## Saturday 19 December 2026: Parque de la Memoria, Belgrano and La Noche de las Librerías
+## Saturday 19 December 2026: Parque de la Memoria, Belgrano, Museo Etnográfico and La Noche de las Librerías
 
 We went to Parque de la Memoria, where they have all the name tags for all the people who disappeared. That was actually quite nice. I really enjoyed walking along the waterfront. I think I really like waterfronts and nature, and it was a great break from just my Airbnb, which is, like, right at a traffic light basically.
 
@@ -101,6 +101,8 @@ We found Patricia Roisinblit's name on one of the placards at Parque de la Memor
 There's also a statue of a man out in the water, which looks kind of freaky because it's just a man standing there, and you look at it and you feel like it's a real human, but it's actually a statue. And UBA was right there. It looks like it has a nice campus, with a view of the river, and there was lots of greenery, so it was pretty nice.
 
 Then we went to Belgrano, a neighbourhood Rihab had found that she'd said was going to be quiet, which it actually was. So that was nice. We went to a restaurant, I forget its name, but it was Peruvian, Peruvian-Japanese or something. And the food was actually quite delicious. First time, I think, or maybe after a long time, that I'm saying some food I ate in Buenos Aires was actually delicious. I got fried rice and Rihab got a seafood thing. Both of them were quite nice.
+
+I also went to the Museo Etnográfico and saw the Tierra del Fuego exhibition. It was really cool. It's really cool to see something after having read a long book about it. They had, like, sounds and stuff from Tierra del Fuego, and it really made me want to go to Ushuaia or something. Maybe I'll plan another trip.
 
 We came back and I took a nap, and then we went out again for La Noche de las Librerías. It was OK in the beginning, but it was very crowded and it was hot, and all the bookstores on Corrientes were so crowded. I burnt out after, like, a few hours of just walking around in the crowd. But we did find some used books. I found another book by Gerald Durrell that apparently is about his failed attempts at collecting animals in Argentina.
 
