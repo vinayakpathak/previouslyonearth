@@ -88,7 +88,14 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - El Imperfecto moved to "Not fitted yet", to keep this week to two empanada dinners. Its Salta empanadas are the kind you had at La Morena.
 - La Viruta is done: you went on Saturday 5.
 
-### Sat 19: Evita, then downtown, 25 years after the 2001 crash
+### Sat 19: Parque de la Memoria, Belgrano and Corrientes
+- [x] Parque de la Memoria, originally planned for Wednesday 23. You found Patricia Roisinblit's name and enjoyed the walk by the river.
+- [x] Belgrano and a meal at the Peruvian restaurant.
+- [x] La Noche de las Librerías on Corrientes. You found another book by Gerald Durrell.
+
+<details>
+<summary>Earlier Saturday plan, including the 25th anniversary of the 2001 crash</summary>
+
 - [ ] 11:00 the Museo Evita (Lafinur 2988, Tuesday to Sunday 11:00–19:00), moved from Saturday 5: the shelter her foundation ran, the first women's voting cards, and her dresses. Then lunch in its patio restaurant (entrance at J. M. Gutiérrez 3926), whose tortilla, with caramelised onion and garlic toast, is on Time Out's 2026 list of the city's best; ask for it *más húmeda* if you like it runny. Then Line D from Plaza Italia to Catedral for the afternoon. The Museo de la Inmigración moved to "Not fitted yet".
 - [ ] 15:00 Museo Etnográfico (Moreno 350, Saturdays 15:00–19:00): Tierra del Fuego and the people in Bridges' book.
 - [ ] Two blocks away: Librería de Ávila (Alsina 500), if it's open on Saturdays, and the Roca monument on Diagonal Sur.
@@ -98,11 +105,21 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - [ ] Dinner at Pedemonte (Av. de Mayo 676).
 - *You:* Evita's foundation, Winter's crisis on its anniversary, Bridges' Selk'nam and Yaghan, and Shumway's Protestants. *Rihab:* the Museo Evita's dresses and patio, and Pedemonte's old dining room and its artichoke tart.
 
-### Sun 20: Mataderos
+</details>
+
+### Sun 20: Parrilla Cero 5 and Palacio Noel
+- [x] Steak at Parrilla Cero 5.
+- [x] Coffee, dessert and a read in the garden at Palacio Noel.
+
+<details>
+<summary>Earlier Sunday plan for Mataderos</summary>
+
 - [ ] 12:30 lunch at the fair's stalls: empanadas and locro. Rihab had her Bolivian meal on Saturday 5; if she wants more, Liniers is the next barrio (salteñas at El Conejo, or Restaurante de Miriam, Ibarrola 7184).
 - [ ] 14:00–19:00 the Feria de Mataderos (Lisandro de la Torre and Av. de los Corrales): folk dancing in the street and gaucho riding games. It's your best chance of seeing malambo.
 - Rain stops the fair. If it rains, swap this day with Sun 27.
 - *You:* the dances of Guerriero's world, maybe malambo. *Rihab:* locro at the fair, and more Bolivian food in Liniers if she wants it.
+
+</details>
 
 ## Christmas week: 21–28 December
 
@@ -119,10 +136,10 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - [ ] Dinner at Pirrukén (Guardia Vieja 3700), nearby in Almagro, moved from Tuesday 8. It may have closed: the last sign of it online is a 2023 video, so check its Instagram, @pirruken, first. If it has, have dinner at Las Violetas instead, which is open until about midnight. *You:* Chile's empanada de pino (beef, onion, egg and an olive). It often has raisins too, so ask for it *sin pasas* if you'd rather it wasn't sweet. *Rihab:* Chilean food, from her list.
 - *You:* Durrell's museum and cheap books. *Rihab:* the Molino, the stalls and Las Violetas.
 
-### Wed 23: the dictatorship, by the river
-- [ ] 10:00 Parque de la Memoria (daily 10:00–18:00): the wall of names, beside the river of the death flights.
+### Wed 23: Museo Evita and the Abuelas
+- [ ] 11:00 [Museo Evita](https://museoevita.org.ar/ubicacion-y-contacto/) (Lafinur 2988), moved from Saturday into the slot freed up by the park visit. Rihab might like the dresses and lunch on the patio.
 - [ ] 15:30 the Abuelas' Casa por la Identidad, on the ESMA grounds. An old listing gives guided visits on Wednesdays at 15:30, so check first.
-- *You:* where Gilliland's Abuelas work. *Rihab:* the park on the river.
+- If the tour isn't running, the [Museo Etnográfico](https://museoetnografico.filo.uba.ar/informaci%C3%B3n-general-0) (Moreno 350) is a Wednesday afternoon option for the Tierra del Fuego exhibition from Saturday's plan. Check holiday hours first.
 
 ### Thu 24: Christmas Eve
 - [ ] In the morning, the Reserva Ecológica, if you skipped it on the 6th. Shops and museums close early; dinner is late, and fireworks go off at midnight.
