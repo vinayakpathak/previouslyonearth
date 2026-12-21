@@ -70,6 +70,10 @@ disagree with.
   got you curious about the Enlightenment and what happened to the Black
   population of Buenos Aires. Your interest in Rosas has widened to
   dictators around the world. *(france, durrell, timerman, gilliland, shumway)*
+- **Immigration and land in Argentina.** Shumway left you wondering what
+  became of the British immigrants in Buenos Aires. In *Evita*, you
+  picked up the story of later European immigration and how much land
+  ended up in so few hands. *(shumway, fraser)*
 - **After an intense book, you want something lighter.** *(hudson after
   gilliland)*
 
