@@ -74,6 +74,9 @@ disagree with.
   became of the British immigrants in Buenos Aires. In *Evita*, you
   picked up the story of later European immigration and how much land
   ended up in so few hands. *(shumway, fraser)*
+- **Seeing a place after reading about it.** The estancias in Hudson and
+  Durrell left you wanting to see a working ranch, especially the house
+  and its cluster of trees in the open country. *(hudson, durrell)*
 - **After an intense book, you want something lighter.** *(hudson after
   gilliland)*
 
