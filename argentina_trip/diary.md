@@ -113,3 +113,11 @@ So yeah, overall it was a good experience.
 Today I went and ate some parrilla, which is basically barbecue here, at Parrilla Cero 5. That was the name of the restaurant. We ordered a steak and a salad and some fries with garlic and parsley. Once again, taste-wise it was just like, whatever, average. I mean, maybe the steak was juicier than any steak I've had in Canada before. But yeah, I'm not a big fan of steak anyway.
 
 Then we went to the café at Palacio Noel, one of those fancy palace-like cafés inside a museum. I had a coffee and a dessert. And the dessert was also really bad, actually. But we sat in a garden and read a book. So that was not bad. It was relaxing.
+
+## Wednesday 23 December 2026: La Boca and Las Violetas
+
+Today we went to La Boca, and then we went to Las Violetas. La Boca was quite boring for me because I don't really know. I haven't really encountered that region in any of my books. So it was just like a tourist spot. I don't know what you're supposed to do. There was just, like, colorful buildings. So what?
+
+Anyway, then we went to Las Violetas. So that was interesting because I have read about it in my books, and apparently the Abuelas used to go there. Yeah, so it was fun to match what I have read with the experience.
+
+We also ate a delicious dessert there, bakalche, something like that. I forget the name. It was really good.

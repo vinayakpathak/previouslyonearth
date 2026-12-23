@@ -133,35 +133,33 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - [ ] With [storms forecast](https://www.meteored.com.ar/tiempo-en_Buenos%2BAires-America%2BSur-Argentina-Ciudad%2BAutonoma%2Bde%2BBuenos%2BAires-SABE-1-13584.html), use the rest of the morning for work if needed. If it's dry, start at Parque Rivadavia before lunch. [Rihab's used book fairs](https://buenosaires.gob.ar/espacio-publico/paisaje-urbano/ferias-de-libros) there and at Parque Centenario usually run 10:00–20:00 in summer.
 - [ ] 14:00 [Natural history museum](https://www.macnconicet.gob.ar/visitas-reapertura/) at Parque Centenario, a stop for the Durrell connection. Last admission 18:15. Pay electronically.
 - [ ] From 16:00, if it's dry, browse the bookstalls and the [Christmas market](https://linda.buenosaires.gob.ar/eventos/mercados-navidenos-parque-centenario) in the same park, at Av. Díaz Vélez and Campichuelo. The market is scheduled until 22:00.
-- [ ] [Las Violetas](https://www.lasvioletas.com/) (Rivadavia 3899) for merienda, then [Pirrukén](https://www.happycow.net/reviews/pirruken-autonoma-de-buenos-aires-539013) (Guardia Vieja 3700) for the Chilean dinner Rihab wanted. Try the empanada de pino *sin pasas* if you prefer it less sweet. Las Violetas is the dinner backup.
+- [ ] [Pirrukén](https://www.happycow.net/reviews/pirruken-autonoma-de-buenos-aires-539013) (Guardia Vieja 3700) for the Chilean dinner Rihab wanted. Try the empanada de pino *sin pasas* if you prefer it less sweet.
 
-### Wed 23: Museo Evita and the Abuelas
-Keep [Museo Hudson](hudson.md) for Sunday 27, subject to confirmation. Today's [forecast](https://www.canal26.com/clima/2026/12/23/alerta-por-fuertes-tormentas-a-un-dia-de-nochebuena-cuales-son-las-provincias-afectadas-y-como-seguira-el-clima-segun-el-smn/) has showers easing in the afternoon.
-
-- [ ] 12:15 [Museo Evita](https://museoevita.org.ar/ubicacion-y-contacto/) (Lafinur 2988). Open until 19:00, closed 24 and 25 December. Try the [English audioguide](https://museoevita.org.ar/visitas-guiadas/) and look for Eva's acting years. Rihab might like the dresses.
-- [ ] 13:30 Lunch at the museum restaurant, indoors if it's still raining. Aim to leave by 14:15.
-- [ ] 15:00 [Casa por la Identidad](https://abuelas.org.ar/acciones/sitios-de-memoria/casa-por-la-identidad), the Abuelas' space on the former ESMA grounds. Enter at Av. del Libertador 8151 and follow the [map to building 12](https://www.espaciomemoria.ar/wp-content/uploads/2023/03/Plano-Espacio-Memoria-y-Derechos-Humanos-ex-ESMA.pdf). It's a separate visit from the museum you saw in November. Open weekdays 11:00–17:00. Plan to explore independently as the 15:30 guided tour is unconfirmed.
-- [ ] Pick up groceries for both days on the way home. [La Juvenil](https://www.lajuvenilpastas.com.ar/horarios-direcciones-telefonos-y-servicios-de-sucursales-la-juvenil/) at Av. Santa Fe 3280 normally stays open until 20:00 on Wednesdays. You both could repeat the ñoquis and sauce you enjoyed. [Supermarkets and malls](https://www.canal26.com/general/2026/12/19/navidad-2026-en-el-amba-uno-por-uno-como-funcionaran-los-colectivos-trenes-bancos-y-supermercados-el-24-y-25-de-diciembre/) close early on Thursday and close for Christmas.
+### Wed 23: La Boca and Las Violetas
+- [x] La Boca. Without a connection to your books, the colorful buildings didn't do much for you.
+- [x] [Las Violetas](https://www.lasvioletas.com/) (Rivadavia 3899), where [the Abuelas used to meet](https://abuelas.org.ar/prensa-y-difusion/noticias/2074). The dessert was probably [torta Balcarce](https://www.clarin.com/informacion-general/cafe-notable-votado-portenos-almagro-siempre-cola-destaca-tortas-especiales_0_xoAmcJ8ua7.html).
 
 ### Thu 24: Christmas Eve
 - [ ] Suggested work block at the Airbnb, 09:00–13:00. [The city's Christmas schedule](https://buenosaires.gob.ar/noticias/cronograma-fiestas) closes municipal museums, libraries and all three reserves both days. The Subte finishes by 21:00 today.
+- [ ] If you still need groceries for Christmas, go after work. [La Juvenil](https://www.lajuvenilpastas.com.ar/horarios-fiestas-2026-2027/) at Av. Santa Fe 3280 closes at 16:30 and stays closed on Friday. You could repeat the ñoquis and sauce you both enjoyed.
 - [ ] If it clears up, walk by the Puerto Madero docks and along the Costanera Sur promenade outside the reserve. Leave time to get home for dinner.
 
 ### Fri 25: Christmas
 - [ ] Suggested work block at the Airbnb, 09:00–13:00. Extend into the afternoon if you need more time or storms persist.
 - [ ] If the weather allows, walk around the Palermo lakes and look for the statues of Rosas and Sarmiento facing one another near the site of Rosas's house. The [rose garden](https://www.buenosaires123.com.ar/paseos/rosedal.html) closes for Christmas. The [lake boats](https://lagosdepalermo.com/) open at 13:00. The Subte runs 08:00–22:00.
 
-### Sat 26: Chacarita
+### Sat 26: Chacarita and Palermo
 - [ ] If you missed [Reserva Ecológica Costanera Sur](https://www.reservacostanera.com.ar/es/la-reserva/donde-estamos/) on Tuesday, 08:00 on Saturday is a possible swap for the cemetery morning if you stay in town. It closes during rain, the day after heavy rain and during a weather alert. Check first (011 4893-1853), especially if Friday was wet.
 - [ ] Before Christmas, ask the [British Cemetery office](https://cementeriobritanico.com.ar/) for the grave locations of [Thomas and Esteban Lucas Bridges](https://www.patbrit.org/eng/cmy/chacarita.htm). [WhatsApp](https://wa.me/541128074302) on a weekday, 09:00–17:00.
 - [ ] 10:00 [Chacarita cemetery](https://entradasba.buenosaires.gob.ar/evento/d746ec93-1eb3-4224-82ac-c177e6909629) for Gardel's statue. Walk independently if the usual fourth-Saturday tour isn't running. Then visit the British Cemetery next door (Elcano 4568, 09:00–17:00).
+- [ ] 13:00 [Museo Evita](https://museoevita.org.ar/ubicacion-y-contacto/) (Lafinur 2988) if you missed it on Wednesday. Try the [English audioguide](https://museoevita.org.ar/visitas-guiadas/) and look for Eva's acting years. Rihab might like the dresses. Lunch at the museum restaurant around 14:00.
 - [ ] A reading break at [Eterna Cadencia](https://eternacadencia.com.ar/contacto) (Honduras 5582), the bookshop café with a patio.
 - [ ] 18:00 [Milonga de Buenos Aires](https://quepasaen.com/buenos-aires/evento/998898-milonga-de-buenos-aires/) at Salón Canning (Scalabrini Ortiz 1331), the hall in Winter's book.
 - *You:* the Bridges graves, after their book, and Winter's Canning. *Rihab:* Eterna Cadencia's patio, and the dancers.
 
 ### Sun 27: Hudson's birthplace
 - [ ] [Hudson day trip, driver quotes and public transit](hudson.md). Confirm holiday opening and the 14:00 tour first. Request pickup at Austria 1772 at noon, a driver who waits, and a 16:15 departure from the gate straight back to the Airbnb. Aim to be home by 18:00.
-- [ ] If you go to Hudson on Wednesday or the museum is closed, use Sunday for San Telmo instead. Start at 10:00 before the crowds.
+- [ ] If the Hudson trip falls through, use Sunday for San Telmo instead. Start at 10:00 before the crowds.
   - The Sunday fair along Defensa to [Plaza Dorrego](https://turismo.buenosaires.gob.ar/es/otros-establecimientos/plaza-dorrego), where the city heard the independence announcement in 1816.
   - Lunch in San Telmo at El Banco Rojo (Bolívar 866), whose lamb empanadas come mild or spicy when it has them.
   - The CGT (Azopardo 802), where Evita's body lay, and her foundation's old building across the road (Paseo Colón 850), both seen from outside.
@@ -170,6 +168,7 @@ Keep [Museo Hudson](hudson.md) for Sunday 27, subject to confirmation. Today's [
 - *You:* Hudson's pampas in person or the CGT from France's book. *Rihab:* a green day out under the ombús or San Telmo's antiques.
 
 ### Mon 28
+- [ ] 11:00 [Casa por la Identidad](https://abuelas.org.ar/acciones/sitios-de-memoria/casa-por-la-identidad) if you missed it on Wednesday, only if opening is confirmed and there's time before your flight. The Abuelas' space usually opens weekdays 11:00–17:00. It's separate from the museum you saw in November. Enter at Av. del Libertador 8151 and follow the [map to building 12](https://www.espaciomemoria.ar/wp-content/uploads/2023/03/Plano-Espacio-Memoria-y-Derechos-Humanos-ex-ESMA.pdf).
 - Fly out.
 
 ## Not fitted yet
