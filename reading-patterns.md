@@ -1,10 +1,12 @@
 # Reading patterns
 
-What the reading record in `books.yml` shows about how you read, so that every
-recommendation starts from the same picture. Claude updates this whenever a
-book is logged. Each point names the books it rests on, by their keys in
-`books.yml`, so it can be checked and corrected. Edit or delete anything you
-disagree with.
+**Your rule for recommendations.** Only recommend a book if it's worth
+reading in full at this point in your reading journey. Suggest individual
+chapters only when you explicitly ask for them.
+
+The patterns below are inferred from your reading record and updated whenever
+a book is logged. Each names the books it rests on by their keys in
+`books.yml`, so you can check and correct it.
 
 ## What works
 

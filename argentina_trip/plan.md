@@ -8,7 +8,7 @@ When to fit in the places from [suggestions.md](suggestions.md) over the rest of
 - **Weekends and the days off at Christmas** get the daytime places. Each of those days stays in one part of town.
 - **Only one outing needs a weekday break from work,** and it's optional.
 - **Empanadas** come about twice a week at most, and never two days running: on 16 December you said you don't want them every day.
-- **Assumed:** you work Monday to Friday until Friday 18 December, including Mon 7 and Tue 8, which are local holidays, and you're off from Monday 21. If that's wrong, say so and Claude will reshuffle.
+- You still have work to finish during Christmas week. The suggested blocks on 24 and 25 December allow eight hours in total, adjustable to your deadline.
 - **Missed while you're in Mendoza (10–13 December):** the Human Rights Day march, Gardel's birthday and the polo final. You also fly out the day before the next ñoquis day.
 
 ## Week 1: 1–6 December
@@ -36,7 +36,7 @@ The long weekend begins. Rihab's padel runs until 1:00 the night before, so star
 - [x] Late: La Viruta, from about 23:00 to 2:00, watching Rihab's friend Alejandra dance.
 
 ### Sun 6: an afternoon of reading in a palace café
-- The Reserva Ecológica moved to Christmas Eve, after the late milonga, and the Museo José Hernández to "Not fitted yet".
+- The Reserva Ecológica moved to Tuesday 22 because it closes on Christmas Eve. The Museo José Hernández is in "Not fitted yet".
 - [x] An afternoon of reading over coffee. You ended up at Croque Madame, and it was OK.
 - Café Gutiérrez, Claude's pick for a long read, moved to "Not fitted yet".
 - The rest of the day moved. The San Telmo fair, El Banco Rojo and the CGT go to Sunday 27, on the way back from the Hudson museum. The Museo del Mate goes to Saturday 19, a few doors from Pedemonte.
@@ -97,13 +97,13 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 <details>
 <summary>Earlier Saturday plan, including the 25th anniversary of the 2001 crash</summary>
 
-- [ ] 11:00 the Museo Evita (Lafinur 2988, Tuesday to Sunday 11:00–19:00), moved from Saturday 5: the shelter her foundation ran, the first women's voting cards, and her dresses. Then lunch in its patio restaurant (entrance at J. M. Gutiérrez 3926), whose tortilla, with caramelised onion and garlic toast, is on Time Out's 2026 list of the city's best; ask for it *más húmeda* if you like it runny. Then Line D from Plaza Italia to Catedral for the afternoon. The Museo de la Inmigración moved to "Not fitted yet".
-- [ ] Two blocks away: Librería de Ávila (Alsina 500), if it's open on Saturdays, and the Roca monument on Diagonal Sur.
-- [ ] St John's Anglican Cathedral (25 de Mayo 276), just north of the Plaza: the British community's church since 1831, from Shumway's story of Protestants and Catholics. Look inside if it's open.
-- [ ] If there's time before the walk: a tasting at the Museo del Mate (Av. de Mayo 853), moved from Sunday 6, a few doors from Pedemonte. Book on Passline. Sources disagree on whether the last entry is at 17:30 or 18:30. *You:* learning to tell yerbas apart, and finding the strong one you like.
-- [ ] 19:30 walk Avenida de Mayo from the Plaza to Congress, past the plaques for Gastón Riva and Gustavo Benedetto, on the night the pot-banging began. See what's on for the anniversary.
-- [ ] Dinner at Pedemonte (Av. de Mayo 676).
-- *You:* Evita's foundation, Winter's crisis on its anniversary, Bridges' Selk'nam and Yaghan, and Shumway's Protestants. *Rihab:* the Museo Evita's dresses and patio, and Pedemonte's old dining room and its artichoke tart.
+- [ ] 10:00 Plaza Evita (Austria and Libertador) only if you missed the statue on Thursday. No need to go back into the library.
+- [ ] 11:00 [Museo Evita](https://museoevita.org.ar/ubicacion-y-contacto/) (Lafinur 2988), moved from Saturday 5. Take the [English audioguide](https://museoevita.org.ar/visitas-guiadas/) around the shelter her foundation ran. Rihab might like the dresses and the patio. Lunch there at 12:30 (J. M. Gutiérrez 3926). Try the [tortilla with caramelised onion and garlic toast](https://www.timeout.com/es/buenos-aires/tortilla-papas-tapeando-condarco-paxapoga), *más húmeda* if you like it runny.
+- [ ] Allow an hour from lunch to get downtown on Line D from Plaza Italia to 9 de Julio. At 15:00 [photojournalists gather with their pictures from 2001](https://www.eldiarioar.com/politica/25-anos-estallido-2001-habra-marchas-ajuste-milei-homenajes-victimas-represion_1_13746185.html) at 9 de Julio and Hipólito Yrigoyen. The main march to Plaza de Mayo is also a political protest. Expect crowds. If you'd prefer a quieter afternoon, go straight to the museum.
+- [ ] 16:00 [Bagualazo](https://indicecultural.com.ar/buenos-aires/propuesta/bagualazo-2026-encuentro-de-cantores-con-caja-museo-etnografico), Andean singing with caja drums at Moreno 350.
+- [ ] After the museum, walk west along Avenida de Mayo toward Congress, past the [plaques](https://www.agenciapacourondo.com.ar/violencia-institucional/homenaje-las-victimas-de-la-represion-del-19-y-20-de-diciembre-de-2001) for Gustavo Benedetto at Chacabuco and Gastón Riva at Tacuarí.
+  - If you missed Friday's tasting, stop between the two plaques at the [Museo del Mate](https://www.passline.com/eventos/museo-del-mate-1912-582765) (Av. de Mayo 853). Arrive by 17:40 for the 18:00 tasting. Buy the tasting in person. [WhatsApp](https://wa.me/5491150115513) to reserve and request English. Passline sells general admission only.
+- [ ] Dinner at [Los 36 Billares](https://los36billares.com.ar/) (Av. de Mayo 1271). Its [menu](https://los36billares.com.ar/L36B_salon_ESP.pdf) has ñoquis de papa with fileto for you and ricotta ravioli for Rihab. Pedemonte's [former premises are listed for rent](https://www.zonaprop.com.ar/locales-comerciales-alquiler-centro-microcentro-con-cocinas-a-estrenar.html).
 
 </details>
 
@@ -114,55 +114,59 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 <details>
 <summary>Earlier Sunday plan for Mataderos</summary>
 
-- [ ] 12:30 lunch at the fair's stalls: empanadas and locro. Rihab had her Bolivian meal on Saturday 5; if she wants more, Liniers is the next barrio (salteñas at El Conejo, or Restaurante de Miriam, Ibarrola 7184).
-- [ ] 14:00–19:00 the Feria de Mataderos (Lisandro de la Torre and Av. de los Corrales): folk dancing in the street and gaucho riding games. It's your best chance of seeing malambo.
-- Rain stops the fair. If it rains, swap this day with Sun 27.
-- *You:* the dances of Guerriero's world, maybe malambo. *Rihab:* locro at the fair, and more Bolivian food in Liniers if she wants it.
+- [ ] Noon at the [Feria de Mataderos](https://linda.buenosaires.gob.ar/eventos/feria-de-mataderos-ultima-edicion-del-ano) (Lisandro de la Torre and Av. de los Corrales, free, 11:00–19:00). Get lunch at the stalls and look for locro for Rihab.
+- [ ] Be at the stage before 13:00 for Raíces Criollas MD, followed by Ballet Huellas Gauchas at 13:30. Live music from 14:00. No specific promise of malambo or riding games.
+- This is the last fair of the year. If it looks wet, check [the fair's announcements](https://www.instagram.com/feriademataderos/) before setting out. If cancelled, see [La Alasita](https://linda.buenosaires.gob.ar/eventos/la-alasita-la-feria-de-los-deseos) at the Museo José Hernández (Libertador 2373, 11:00–20:00), where Rihab can see the Bolivian tradition of buying tiny versions of things you wish for.
+- [ ] Optional at 20:00. Director Lucas Gallo presents [Diciembre](https://arthaus.ar/events/2001-odisea-de-la-crisis/) at ArtHaus (Bartolomé Mitre 434), with restored TV footage of the crisis in Winter's book. [Tickets](https://www.alternativateatral.com/obra101975-diciembre). English subtitles unconfirmed.
 
 </details>
 
 ## Christmas week: 21–28 December
 
 ### Mon 21: Tigre and the river
-- [ ] Take the Mitre line from Retiro to Tigre, about an hour, for the delta, a boat ride and the Puerto de Frutos market.
-- [ ] On the way back, get off at Vicente López for the Paseo de la Costa at sunset (about 19:50).
-- *You:* a day out of the city, on the water. *Rihab:* two of her river walks.
+- [ ] [Ask Museo Hudson about access for two](hudson.md) on Wednesday 23 or Sunday 27 and get a round-trip quote before the holidays.
+- [ ] Aim to leave Retiro by 09:00 on the [Mitre train to Tigre](https://www.argentina.gob.ar/transporte/trenes-argentinos/areametropolitana/retiro-tigre). Allow about an hour. The [10:00–14:00 strike](https://noticiasargentinas.com/politica/paro-de-la-cgt--que-servicios-y-actividades-estaran-afectados-este-21-de-diciembre_a6b27e935ce720c7505bf8f30) affects the Subte in shifts. Trains and buses are expected to run.
+- [ ] Check the [Tigre forecast](https://www.meteored.com.ar/tiempo-en_Tigre-America%2BSur-Argentina-Provincia%2Bde%2BBuenos%2BAires--1-16293.html) before setting out. If clear, take the first available [one-hour delta cruise](https://catamaranestigre.com.ar/es/exp/paseo-5-rios) from the Estación Fluvial, then browse Puerto de Frutos. Skip the boat and the waterfront if storms threaten.
+- [ ] If it's still clear on the way home, get off at Vicente López for the [Paseo de la Costa](https://www.vicentelopez.gov.ar/paseo-de-la-costa/). After Saturday's river walk, this one's for both of you.
 
-### Tue 22: west along Avenida Rivadavia, on Line A
-- [ ] 10:00 the Confitería del Molino tour (Rivadavia 1815). It's free but needs booking at [inscripciones-delmolino.hcdn.gob.ar](https://inscripciones-delmolino.hcdn.gob.ar), and December's places may already be out, so book now. Bring your passports.
-- [ ] Parque Rivadavia's bookstalls, then lunch.
-- [ ] 14:00 Parque Centenario: more stalls, and the natural history museum (daily 14:00–19:00), where Durrell kept his animals.
-- [ ] Las Violetas (Rivadavia 3899) for merienda.
-- [ ] Dinner at Pirrukén (Guardia Vieja 3700), nearby in Almagro, moved from Tuesday 8. It may have closed: the last sign of it online is a 2023 video, so check its Instagram, @pirruken, first. If it has, have dinner at Las Violetas instead, which is open until about midnight. *You:* Chile's empanada de pino (beef, onion, egg and an olive). It often has raisins too, so ask for it *sin pasas* if you'd rather it wasn't sweet. *Rihab:* Chilean food, from her list.
-- *You:* Durrell's museum and cheap books. *Rihab:* the Molino, the stalls and Las Violetas.
+### Tue 22: Caballito and the natural history museum
+- [ ] With [storms forecast](https://www.meteored.com.ar/tiempo-en_Buenos%2BAires-America%2BSur-Argentina-Ciudad%2BAutonoma%2Bde%2BBuenos%2BAires-SABE-1-13584.html), use the rest of the morning for work if needed. If it's dry, start at Parque Rivadavia before lunch. [Rihab's used book fairs](https://buenosaires.gob.ar/espacio-publico/paisaje-urbano/ferias-de-libros) there and at Parque Centenario usually run 10:00–20:00 in summer.
+- [ ] 14:00 [Natural history museum](https://www.macnconicet.gob.ar/visitas-reapertura/) at Parque Centenario, a stop for the Durrell connection. Last admission 18:15. Pay electronically.
+- [ ] From 16:00, if it's dry, browse the bookstalls and the [Christmas market](https://linda.buenosaires.gob.ar/eventos/mercados-navidenos-parque-centenario) in the same park, at Av. Díaz Vélez and Campichuelo. The market is scheduled until 22:00.
+- [ ] [Las Violetas](https://www.lasvioletas.com/) (Rivadavia 3899) for merienda, then [Pirrukén](https://www.happycow.net/reviews/pirruken-autonoma-de-buenos-aires-539013) (Guardia Vieja 3700) for the Chilean dinner Rihab wanted. Try the empanada de pino *sin pasas* if you prefer it less sweet. Las Violetas is the dinner backup.
 
 ### Wed 23: Museo Evita and the Abuelas
+If [Museo Hudson](hudson.md) confirms a weekday appointment for two at 11:00 and you prefer it, use the 09:00–15:00 car plan instead. Otherwise keep the two visits below.
+
 - [ ] 11:00 [Museo Evita](https://museoevita.org.ar/ubicacion-y-contacto/) (Lafinur 2988), moved from Saturday into the slot freed up by the park visit. Rihab might like the dresses and lunch on the patio.
-- [ ] 15:30 the Abuelas' Casa por la Identidad, on the ESMA grounds. An old listing gives guided visits on Wednesdays at 15:30, so check first.
+- [ ] 15:00 [Casa por la Identidad](https://abuelas.org.ar/acciones/sitios-de-memoria/casa-por-la-identidad), the Abuelas' space on the former ESMA grounds. It's a separate visit from the museum you saw in November. Open weekdays 11:00–17:00. Plan to explore independently as the 15:30 guided tour is unconfirmed.
+- [ ] Pick up groceries for both days on the way home. [La Juvenil](https://www.lajuvenilpastas.com.ar/horarios-direcciones-telefonos-y-servicios-de-sucursales-la-juvenil/) at Av. Santa Fe 3280 normally stays open until 20:00 on Wednesdays. You both could repeat the ñoquis and sauce you enjoyed. [Supermarkets and malls](https://www.canal26.com/general/2026/12/19/navidad-2026-en-el-amba-uno-por-uno-como-funcionaran-los-colectivos-trenes-bancos-y-supermercados-el-24-y-25-de-diciembre/) close early on Thursday and close for Christmas.
 
 ### Thu 24: Christmas Eve
-- [ ] In the morning, the Reserva Ecológica, if you skipped it on the 6th. Shops and museums close early; dinner is late, and fireworks go off at midnight.
+- [ ] Suggested work block at the Airbnb, 09:00–13:00. [The city's Christmas schedule](https://buenosaires.gob.ar/noticias/cronograma-fiestas) closes municipal museums, libraries and all three reserves both days. The Subte finishes by 21:00 today.
+- [ ] If it clears up, walk by the Puerto Madero docks and along the Costanera Sur promenade outside the reserve. Leave time to get home for dinner.
 
 ### Fri 25: Christmas
-- [ ] Most things are shut, so walk in the Palermo park. See Rodin's Sarmiento, on the site of Rosas's house, the 1999 statue of Rosas that almost faces it, and the rose garden.
+- [ ] Suggested work block at the Airbnb, 09:00–13:00. Extend into the afternoon if you need more time or storms persist.
+- [ ] If the weather allows, walk around the Palermo lakes and look for the statues of Rosas and Sarmiento facing one another near the site of Rosas's house. The [rose garden](https://www.buenosaires123.com.ar/paseos/rosedal.html) closes for Christmas. The [lake boats](https://lagosdepalermo.com/) open at 13:00. The Subte runs 08:00–22:00.
 
 ### Sat 26: Chacarita
-- [ ] 10:00 the free guided tour of Chacarita cemetery, with Gardel's statue. It runs on the fourth Saturday, but check that it's on the day after Christmas.
-- [ ] The British Cemetery next door (Elcano 4568): Thomas and Lucas Bridges' graves. Ask at the office.
-- [ ] The afternoon at Eterna Cadencia (Honduras 5574), the bookshop café with a patio.
-- [ ] From 18:00, Salón Canning (Scalabrini Ortiz 1331), the hall in Winter's book, moved from Friday 4. Its milonga now is A Puro Tango, on Saturdays and Sundays from 18:00. Book entry through its Instagram (@a.puro.tango), dress up, and check that it's on the day after Christmas.
+- [ ] If you missed [Reserva Ecológica Costanera Sur](https://www.reservacostanera.com.ar/es/la-reserva/donde-estamos/) on Tuesday, 08:00 on Saturday is a possible swap for the cemetery morning if you stay in town. It closes during rain, the day after heavy rain and during a weather alert. Check first (011 4893-1853), especially if Friday was wet.
+- [ ] Before Christmas, ask the [British Cemetery office](https://cementeriobritanico.com.ar/) for the grave locations of [Thomas and Esteban Lucas Bridges](https://www.patbrit.org/eng/cmy/chacarita.htm). [WhatsApp](https://wa.me/541128074302) on a weekday, 09:00–17:00.
+- [ ] 10:00 [Chacarita cemetery](https://entradasba.buenosaires.gob.ar/evento/d746ec93-1eb3-4224-82ac-c177e6909629) for Gardel's statue. Walk independently if the usual fourth-Saturday tour isn't running. Then visit the British Cemetery next door (Elcano 4568, 09:00–17:00).
+- [ ] A reading break at [Eterna Cadencia](https://eternacadencia.com.ar/contacto) (Honduras 5582), the bookshop café with a patio.
+- [ ] 18:00 [Milonga de Buenos Aires](https://quepasaen.com/buenos-aires/evento/998898-milonga-de-buenos-aires/) at Salón Canning (Scalabrini Ortiz 1331), the hall in Winter's book.
 - *You:* the Bridges graves, after their book, and Winter's Canning. *Rihab:* Eterna Cadencia's patio, and the dancers.
 
 ### Sun 27: Hudson's birthplace
-- [ ] The Museo Hudson in Florencio Varela, about an hour south: the house of the twenty-five ombú trees, where *Far Away and Long Ago* begins. It opens at weekends, about 11:00–17:00; check its Instagram, @museohudsonpba.
-- [ ] On the way back, moved from Sunday 6:
-  - lunch in San Telmo at El Banco Rojo (Bolívar 866), whose lamb empanadas come mild or spicy when it has them;
-  - the Sunday fair along Defensa, until about 17:00;
-  - the CGT (Azopardo 802), where Evita's body lay, and her foundation's old building across the road (Paseo Colón 850), both seen from outside.
+- [ ] [Hudson day trip, driver quotes and public transit](hudson.md). Confirm holiday opening and the 14:00 tour first. Request pickup at Austria 1772 at noon, a driver who waits, and a 16:15 departure from the gate straight back to the Airbnb. Aim to be home by 18:00.
+- [ ] If you go to Hudson on Wednesday or the museum is closed, use Sunday for San Telmo instead. Start at 10:00 before the crowds.
+  - The Sunday fair along Defensa to [Plaza Dorrego](https://turismo.buenosaires.gob.ar/es/otros-establecimientos/plaza-dorrego), where the city heard the independence announcement in 1816.
+  - Lunch in San Telmo at El Banco Rojo (Bolívar 866), whose lamb empanadas come mild or spicy when it has them.
+  - The CGT (Azopardo 802), where Evita's body lay, and her foundation's old building across the road (Paseo Colón 850), both seen from outside.
 
   The free milonga in Plaza Dorrego starts at 18:00 if you want to stay.
-- If rain stopped Mataderos on the 20th, go there instead.
-- *You:* Hudson's pampas, in person, then lamb empanadas and the CGT from France's book. *Rihab:* a green day out under the ombús, then San Telmo's antiques.
+- *You:* Hudson's pampas in person or the CGT from France's book. *Rihab:* a green day out under the ombús or San Telmo's antiques.
 
 ### Mon 28
 - Fly out.
@@ -170,6 +174,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 ## Not fitted yet
 
 For free evenings, gaps or swaps:
+- Downtown on a weekday, moved from Saturday 19 to leave time for the anniversary. Librería de Ávila (Alsina 500), the Roca monument on Diagonal Sur and St John's Anglican Cathedral (25 de Mayo 276), from Shumway's story of Protestants and Catholics. Look inside if it's open.
 - Tango: Parakultural, the milonga that left Canning at the end of 2022, now on Tuesdays and Fridays from 22:30 at Salón Marabú (Maipú 365); Sunderland (Saturday nights), Sin Rumbo and El Beso.
 - A beginners' chacarera class, moved from Tuesday 15, when none turned up. Cursos de Folklore's beginners' course (Rivadavia 1180) meets on Thursdays, 18:30–19:30, in work hours, and you have to enrol; its page still shows a September start. Folklore Estudio's website no longer loads. No tango.
 - More empanadas, about twice a week at most: El Imperfecto (Gascón 1417, Palermo), moved from Friday 18, bakes Salta ones in a wood-fired clay oven, Wednesday to Friday 20:00–23:00; El Sanjuanino (Sánchez de Bustamante 1788) fries or bakes them, so order one of each; Costumbres Criollas (Tucumán, in Retiro). La Paceña (Belgrano) makes Bolivian salteñas, so it's more for Rihab, since you found their crust sweet. See [suggestions.md](suggestions.md).

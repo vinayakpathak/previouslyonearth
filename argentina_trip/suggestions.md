@@ -117,7 +117,7 @@ Added on 2 December 2026, after Shumway's account of Protestant immigrants and C
 
 ## Day trip (Hudson)
 
-- **Hudson's birthplace** in Florencio Varela, about 35 km south. It's now a museum at Los Veinticinco Ombúes, the house "of the twenty-five ombú trees" where *Far Away and Long Ago* begins. **When:** Saturday or Sunday, 11:00–17:00. Those are 2022 hours, so check its Instagram, @museohudsonpba.
+- **Hudson's birthplace** in Florencio Varela, about 35 km south. It's now a museum at Los Veinticinco Ombúes, the house "of the twenty-five ombú trees" where *Far Away and Long Ago* begins. The [museum](https://hudsonculturalnatural.com/museo-2/) lists public visits Saturday and Sunday 10:00–17:00, with tours from 14:00. Wednesday to Friday are for groups and schools by appointment. See the [Hudson day trip](hudson.md) for contacts and transport.
 
 ## One evening: a night on Corrientes
 

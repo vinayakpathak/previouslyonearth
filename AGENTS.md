@@ -32,7 +32,7 @@ When the user tells you about a book they have read, add it to `books.yml`, or u
 
 ## Recommending books
 
-Use the `recommend-books` skill.
+Use the `recommend-books` skill. Recommend only books worth reading in full right now. Suggest individual chapters only if the user explicitly asks for them.
 
 ## The Argentina trip
 

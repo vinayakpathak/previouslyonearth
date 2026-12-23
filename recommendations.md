@@ -1,6 +1,6 @@
 # Recommendations
 
-Books Claude has recommended, oldest first. They're kept so that no book is
+Books recommended so far, oldest first. They're kept so that no book is
 suggested twice, and so that it's clear which suggestions worked: when a
 recommended book is read, its line here says how it went, and its full notes
 are in `books.yml`.
@@ -138,3 +138,30 @@ like a story. Of these, only Darwin is in the Buenos Aires shops in English.
   by Kathleen Ross (1845; translation 2003). The stretch: the book against
   Rosas, written in exile by the man who later became president.
 - Also the film *Camila* (1984), by María Luisa Bemberg, for the couple.
+
+## 2026-12-20: books about Canada
+
+- *Beauty Tips from Moose Jaw: Travels in Search of Canada*, by Will Ferguson
+  (2004). The pick for the mix of travel, history and humour in *City of
+  Djinns*. Start with the Finnish immigrant who built a ship on the prairie.
+- *Finding Otipemisiwak: The People Who Own Themselves*, by Andrea Currie
+  (2024). After the grandmothers in *A Flower Traveled in My Blood*, the
+  search from the child's side. Currie found her Métis family at 38.
+- *The Long Road Home: On Blackness and Belonging*, by Debra Thompson
+  (2022). Shumway raised a question about who gets left out of a country's
+  history. What happened to the Black families who reached Canada on the
+  Underground Railroad? Thompson follows her own.
+
+## 2026-12-20: what to read about Argentina after Shumway
+
+- *The Rabbit House*, by Laura Alcoba (2007), translated by Polly McLean
+  (2008). Read this first after Gilliland. At seven, Alcoba lived in the
+  house from which Chicha Mariani's granddaughter was later abducted.
+- *Black Legend: The Many Lives of Raúl Grigera and the Power of Racial
+  Storytelling in Argentina*, by Paulina L. Alberto (2022). Who came to the
+  dances Grigera organised for Black Buenos Aires if the community had
+  supposedly disappeared? The stretch, following one family.
+- *A Woman, a Man, a Nation: Mariquita Sánchez, Juan Manuel de Rosas, and
+  the Beginnings of Argentina*, by Jeffrey M. Shumway (2019). Save chapters
+  3–5 (pp. 50–102) for the question about independence. This time Shumway
+  follows two childhood friends whose politics eventually drove them apart.

@@ -36,17 +36,18 @@ If the request is too vague to place, ask one question before searching.
 - Search the web for candidates rather than relying on memory: reviews in serious publications, historians' reading lists, Five Books interviews, Tyler Cowen's Marginal Revolution.
 - Check every book you recommend: exact title, author, year of first publication, page count, and that it can be bought in print or as an ebook. Drop any you cannot confirm.
 - Read what reviewers and readers say about readability and pace, not just importance.
+- Recommend a book only if it is worth reading in full at this point in the user's reading journey. Drop it if only a few chapters fit or if the whole book would be better saved for later. Recommend individual chapters or suggest skipping sections only when the user explicitly asks for that kind of guidance.
 - Leave out books already in `books.yml` or in `recommendations.md`, unless they ask again.
 
 ## 4. Recommend
 
-Recommend three books unless they ask for another number. Usually one sits squarely at the margin, one is a stretch, and one is a different form, such as a memoir, primary source or biography, where that suits the topic. For each, give:
+Aim for three books unless they ask for another number. If only one or two qualify, recommend just those. Usually one sits squarely at the margin, one is a stretch, and one is a different form, such as a memoir, primary source or biography, where that suits the topic. For each, give:
 
 - title, author, year and length;
 - what it would add to what they already know, naming the books or chapters it builds on;
 - why they would likely enjoy it, from their own notes;
 - how hard it is, compared with a book they rated;
-- any caveat, such as chapters to skip.
+- any caveat about the book's pace, scope or style.
 
 Then say which one to start with, and why. End with links to the sources you used.
 
