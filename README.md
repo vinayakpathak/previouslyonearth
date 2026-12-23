@@ -68,6 +68,14 @@ Straight quotes (`"…"`) and dashes (`--` for –, `---` for —) are converted
 
 Tell Codex what you've read and what you thought of it. It records your notes in your own words and saves your questions under `read.questions`, even when it answers them in chat.
 
+## Revisit a reading note
+
+Open [notes.html](notes.html) directly in a browser. Press **Space**, a letter, an arrow key or **Enter** for another note. Clicking or tapping works too. The reader shuffles through all the notes before repeating one. It works offline.
+
+When you tell Codex about a book, it keeps your original notes in `books.yml` and writes a polished, fact-checked version in [notes.js](notes.js). That file also holds the sources. The reader checks it on every draw, so new notes join the mix without a page reload.
+
+To change a note, tell Codex the book and a few words from the note. Switch back to the reader to see the edit in place.
+
 ## What to read next
 
 Ask Codex for a book in plain language, or type `$recommend-books a new book about Germany`. Codex reads `books.yml` and your chapters to find books that build on what you know, stretch you a little and are written in a way you enjoy. Each round of recommendations goes in `recommendations.md`. The reading preferences Codex infers from your notes go in `reading-patterns.md`, with the books each conclusion rests on. Edit anything you disagree with.

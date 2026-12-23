@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading notes · Previously, on Earth</title>
+  <style>
+    @font-face {
+      font-family: "EB Garamond";
+      src: url("fonts/eb-garamond/EBGaramond-Regular.otf");
+    }
+    @font-face {
+      font-family: "EB Garamond";
+      font-style: italic;
+      src: url("fonts/eb-garamond/EBGaramond-Italic.otf");
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      background: #fbf8f1;
+      color: #1d1a16;
+      font-family: "EB Garamond", Georgia, serif;
+      font-variant-numeric: oldstyle-nums;
+    }
+    main {
+      width: min(86vw, 44rem);
+      padding: clamp(1rem, 4vh, 3rem) 0;
+      text-align: center;
+      text-wrap: balance;
+      overflow-wrap: anywhere;
+    }
+    p {
+      margin: 0;
+      font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.25rem);
+      line-height: 1.32;
+    }
+    @media (max-width: 360px) {
+      p { font-size: 1.375rem; }
+    }
+    cite {
+      display: block;
+      max-width: 30em;
+      margin: 2em auto 0.35em;
+      color: #8f2f1f;
+      font-size: clamp(1.2rem, 1rem + 0.6vw, 1.5rem);
+      line-height: 1.18;
+    }
+    #author {
+      font-size: clamp(1rem, 0.92rem + 0.3vw, 1.2rem);
+      font-variant-caps: all-small-caps;
+      letter-spacing: 0.09em;
+      color: #675b50;
+    }
+  </style>
+</head>
+<body>
+  <main aria-live="polite" aria-atomic="true">
+    <p id="note"></p>
+    <cite id="book"></cite>
+    <div id="author"></div>
+    <noscript>Enable JavaScript to read the notes.</noscript>
+  </main>
+  <script>
+    const note = document.querySelector("#note");
+    const book = document.querySelector("#book");
+    const author = document.querySelector("#author");
+    const seen = new Set();
+    let current;
+    let request = 0;
+
+    function pick(all) {
+      let choices = all.filter(item => !seen.has(item.id));
+      if (!choices.length) {
+        seen.clear();
+        choices = all.filter(item => item.id !== current || all.length === 1);
+      }
+      return choices[Math.floor(Math.random() * choices.length)];
+    }
+
+    function showNotes(books) {
+      const all = Object.values(books).flatMap(({ title, author, notes }) =>
+        notes.map(({ id, text }) => ({ id, text, title, author }))
+      );
+      if (!all.length) {
+        current = undefined;
+        seen.clear();
+        note.textContent = "There are no notes yet.";
+        book.textContent = author.textContent = "";
+        return;
+      }
+
+      const keep = document.currentScript?.hasAttribute("data-refresh");
+      const existing = keep && all.find(item => item.id === current);
+      const next = existing || pick(all);
+      current = next.id;
+      seen.add(current);
+      note.textContent = next.text;
+      book.textContent = next.title;
+      author.textContent = next.author;
+      if (!existing) window.scrollTo(0, 0);
+    }
+
+    // A classic script works even when opened directly from disk. Read it
+    // afresh for each draw so edits are picked up without reloading the page.
+    function draw(refresh = false) {
+      const script = document.createElement("script");
+      if (refresh) script.setAttribute("data-refresh", "");
+      script.src = `notes.js?${Date.now()}-${++request}`;
+      script.async = false;
+      script.onload = () => script.remove();
+      script.onerror = () => {
+        script.remove();
+        if (!current) note.textContent = "Couldn’t load notes.js. Press a key to retry.";
+      };
+      document.head.append(script);
+    }
+
+    document.addEventListener("keydown", event => {
+      if (event.repeat || event.isComposing || event.ctrlKey || event.altKey || event.metaKey) return;
+      if (event.key.length !== 1 && event.key !== "Enter" && !event.key.startsWith("Arrow")) return;
+      event.preventDefault();
+      draw();
+    });
+    document.addEventListener("click", () => {
+      if (window.getSelection().isCollapsed) draw();
+    });
+    window.addEventListener("focus", () => draw(true));
+    draw();
+  </script>
+</body>
+</html>

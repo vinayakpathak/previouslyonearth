@@ -1,9 +1,10 @@
 # Previously, on Earth
 
-This repo has two purposes.
+This repo has three purposes.
 
 1. **The book.** The user is writing *Previously, on Earth*, a history written while reading, typeset with Typst. README.md explains how it is built and laid out. The look matters most: check any design change by rendering the pages and looking at them. The writing is deliberately casual and silly, set in very serious typography, and the design keeps that contrast.
 2. **Finding the next book.** `books.yml` records every book the user has read for the project, with its topics and their notes on it. `reading-patterns.md` sums up what that record shows about how they read. Use both, together with the chapters, to recommend what to read next, at the margin of what they know.
+3. **Revisiting notes.** `notes.html` displays a random reading note from `notes.js`, with the book and author.
 
 ## Logging a book
 
@@ -17,8 +18,16 @@ When the user tells you about a book they have read, add it to `books.yml`, or u
 - If the book was recommended in `recommendations.md`, note there how it went.
 - Update `reading-patterns.md`: add, revise or remove the patterns the new book supports or contradicts, naming the books each one rests on. Keep it short. Do the same when they correct an entry.
 - While they are reading a book, they may tell you what they are learning as they go. Log it with `status: reading` the first time, and add each new note to `learned` (or `questions` or `thoughts`) in their words. Fill in `when` once they finish or stop.
+- Whenever you log or correct notes, including mid-book updates, update `notes.js` in the same commit. Follow the reading notes instructions below.
 - Run `make` to check that the book still builds.
 - Commit and push to `main` without asking, so the record is the same on every computer.
+
+## Reading notes
+
+- Keep the original notes in `books.yml`. Cover each distinct point from `read.learned`, `read.questions` and `read.thoughts` in `notes.js`. Combine repetitions. Make each note short enough to read on its own, in the user's casual first-person voice. Keep their opinions and open questions intact.
+- Check factual claims against reliable sources on the web. Correct errors in the reader, attribute interpretations and flag uncertain memories. Put direct URLs in the note's `sources` array. Personal reactions need no sources.
+- Group notes under the book's key from `books.yml`, with the title and all authors in reading order. Give each note a unique, stable `id` and plain `text`. When the user asks to edit a displayed note, revise that entry in place and preserve the original log unless they ask to correct it too. Keep earlier edits when adding notes.
+- Check the file with `node --check notes.js` and verify that IDs are unique and attributions match `books.yml`.
 
 ## Recommending books
 
