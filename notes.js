@@ -527,6 +527,46 @@ showNotes({
           "https://www.perlego.com/book/539555/civilizing-argentina-science-medicine-and-the-modern-state-pdf",
           "https://www.penguinlibros.com/mx/tematicas/141548-ebook-los-estancieros-9789500737388/fragmento"
         ]
+      },
+      {
+        "id": "fraser-pensiones",
+        "text": "So, in her late teens, Eva Perón was a struggling actress, and she lived in Buenos Aires in one of those places that were called pensiones. She was poor, and she used to have to live in a room in a boarding house, sometimes sharing it with another actress.",
+        "sources": [
+          "https://buenosaires.gob.ar/gcaba_historico/noticias/26-de-julio-eva-duarte",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=44"
+        ]
+      },
+      {
+        "id": "fraser-live-theater",
+        "text": "As an actress, Eva Perón would go and perform, like, live theater in Buenos Aires. She did also have a small part in a movie in 1937, when she was 18.",
+        "sources": [
+          "https://museoevita.org.ar/wp-content/uploads/2023/05/TO-BE-EVITA-2003_2007.pdf#page=9",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=43"
+        ]
+      },
+      {
+        "id": "fraser-actors-pay",
+        "text": "When Eva Perón was doing theater in Buenos Aires, people used to mistreat the actors and actresses a lot, and you wouldn't even always get paid. If the show wasn't a hit, sometimes they wouldn't even pay the actors.",
+        "sources": [
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Evita_%20The%20Life%20of%20Eva%20Per%C3%B3n-I.B.%20Tauris%20%282017%29.pdf#page=50",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=41"
+        ]
+      },
+      {
+        "id": "fraser-sintonia",
+        "text": "At some point Eva Perón started to figure out how things worked and how glamour works and how gossip works, and she started visiting the office of a magazine called Sintonía to get them to write about her. I mean, the book doesn't explicitly say, but I think it implies it, that she engineered some of the gossip.",
+        "sources": [
+          "https://www.bn.gob.ar/micrositios/admin_assets/issues/files/0549a0a261349895ff90dfef78c82c1c.pdf#page=651",
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Evita_%20The%20Life%20of%20Eva%20Per%C3%B3n-I.B.%20Tauris%20%282017%29.pdf#page=58"
+        ]
+      },
+      {
+        "id": "fraser-corrientes",
+        "text": "When Eva Perón was a struggling actress in Buenos Aires, the theaters were, many of them were on Corrientes. Seems like Corrientes has been a very eventful street throughout the history of Buenos Aires.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=40",
+          "https://buenosaires.gob.ar/gcaba_historico/noticias/de-calle-olvidada-epicentro-del-entretenimiento-y-la-noche-portena"
+        ]
       }
     ]
   }

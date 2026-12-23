@@ -21,8 +21,10 @@ disagree with.
   care what happens to them. Shumway often gave people a paragraph to
   illustrate a point before moving on. *(guerriero, gilliland, shumway)*
 - **Humour keeps you reading.** *(durrell)*
-- **Places you know.** The part of *Smoke and Ashes* you found interesting was
-  the opium trade in Bihar, since you grew up in Patna. *(ghosh)*
+- **Places you know.** The opium trade in Bihar caught your attention
+  because you grew up in Patna. In *Evita*, the theaters on Corrientes
+  got you thinking about the history of a street you'd walked during
+  La Noche de las Librerías. *(ghosh, fraser)*
 
 ## What doesn't
 
