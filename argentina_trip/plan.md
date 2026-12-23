@@ -136,10 +136,11 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - [ ] [Las Violetas](https://www.lasvioletas.com/) (Rivadavia 3899) for merienda, then [Pirrukén](https://www.happycow.net/reviews/pirruken-autonoma-de-buenos-aires-539013) (Guardia Vieja 3700) for the Chilean dinner Rihab wanted. Try the empanada de pino *sin pasas* if you prefer it less sweet. Las Violetas is the dinner backup.
 
 ### Wed 23: Museo Evita and the Abuelas
-If [Museo Hudson](hudson.md) confirms a weekday appointment for two at 11:00 and you prefer it, use the 09:00–15:00 car plan instead. Otherwise keep the two visits below.
+Keep [Museo Hudson](hudson.md) for Sunday 27, subject to confirmation. Today's [forecast](https://www.canal26.com/clima/2026/12/23/alerta-por-fuertes-tormentas-a-un-dia-de-nochebuena-cuales-son-las-provincias-afectadas-y-como-seguira-el-clima-segun-el-smn/) has showers easing in the afternoon.
 
-- [ ] 11:00 [Museo Evita](https://museoevita.org.ar/ubicacion-y-contacto/) (Lafinur 2988), moved from Saturday into the slot freed up by the park visit. Rihab might like the dresses and lunch on the patio.
-- [ ] 15:00 [Casa por la Identidad](https://abuelas.org.ar/acciones/sitios-de-memoria/casa-por-la-identidad), the Abuelas' space on the former ESMA grounds. It's a separate visit from the museum you saw in November. Open weekdays 11:00–17:00. Plan to explore independently as the 15:30 guided tour is unconfirmed.
+- [ ] 12:15 [Museo Evita](https://museoevita.org.ar/ubicacion-y-contacto/) (Lafinur 2988). Open until 19:00, closed 24 and 25 December. Try the [English audioguide](https://museoevita.org.ar/visitas-guiadas/) and look for Eva's acting years. Rihab might like the dresses.
+- [ ] 13:30 Lunch at the museum restaurant, indoors if it's still raining. Aim to leave by 14:15.
+- [ ] 15:00 [Casa por la Identidad](https://abuelas.org.ar/acciones/sitios-de-memoria/casa-por-la-identidad), the Abuelas' space on the former ESMA grounds. Enter at Av. del Libertador 8151 and follow the [map to building 12](https://www.espaciomemoria.ar/wp-content/uploads/2023/03/Plano-Espacio-Memoria-y-Derechos-Humanos-ex-ESMA.pdf). It's a separate visit from the museum you saw in November. Open weekdays 11:00–17:00. Plan to explore independently as the 15:30 guided tour is unconfirmed.
 - [ ] Pick up groceries for both days on the way home. [La Juvenil](https://www.lajuvenilpastas.com.ar/horarios-direcciones-telefonos-y-servicios-de-sucursales-la-juvenil/) at Av. Santa Fe 3280 normally stays open until 20:00 on Wednesdays. You both could repeat the ñoquis and sauce you enjoyed. [Supermarkets and malls](https://www.canal26.com/general/2026/12/19/navidad-2026-en-el-amba-uno-por-uno-como-funcionaran-los-colectivos-trenes-bancos-y-supermercados-el-24-y-25-de-diciembre/) close early on Thursday and close for Christmas.
 
 ### Thu 24: Christmas Eve
