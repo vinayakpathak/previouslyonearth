@@ -18,14 +18,15 @@ When the user tells you about a book they have read, add it to `books.yml`, or u
 - If the book was recommended in `recommendations.md`, note there how it went.
 - Update `reading-patterns.md`: add, revise or remove the patterns the new book supports or contradicts, naming the books each one rests on. Keep it short. Do the same when they correct an entry.
 - While they are reading a book, they may tell you what they are learning as they go. Log it with `status: reading` the first time, and add each new note to `learned` (or `questions` or `thoughts`) in their words. Fill in `when` once they finish or stop.
-- Whenever you log or correct notes, including mid-book updates, update `notes.js` in the same commit. Follow the reading notes instructions below.
+- Whenever you log or correct something the user learned, including mid-book updates, update `notes.js` in the same commit. Follow the reading notes instructions below.
 - Run `make` to check that the book still builds.
 - Commit and push to `main` without asking, so the record is the same on every computer.
 
 ## Reading notes
 
-- Keep the original notes in `books.yml`. Cover each distinct point from `read.learned`, `read.questions` and `read.thoughts` in `notes.js`. Combine repetitions. Make each note short enough to read on its own, in the user's casual first-person voice. Keep their opinions and open questions intact.
-- Check factual claims against reliable sources on the web. Correct errors in the reader, attribute interpretations and flag uncertain memories. Put direct URLs in the note's `sources` array. Personal reactions need no sources.
+- Keep the full record in `books.yml`. In `notes.js`, include only specific things the user learned from a book and wants to remember. Look for these in `read.learned` and also within thoughts and questions. Leave out book reviews, reading experiences, vague summaries and open questions. Skip books with no concrete takeaways. Use statements the user can reread, never quizzes or question-and-answer pairs.
+- Start with the user's exact words. Keep the phrasing, asides, uncertainty and style. Don't polish, imitate their voice or invent details. Cut unrelated parts and add only the minimum context needed for the note to make sense on its own.
+- Fact-check against reliable sources on the web. Change only what's necessary for accuracy, qualify uncertain claims and keep direct URLs in the note's `sources` array. Leave out claims you can't substantiate. Don't turn research into extra notes.
 - Group notes under the book's key from `books.yml`, with the title and all authors in reading order. Give each note a unique, stable `id` and plain `text`. When the user asks to edit a displayed note, revise that entry in place and preserve the original log unless they ask to correct it too. Keep earlier edits when adding notes.
 - Check the file with `node --check notes.js` and verify that IDs are unique and attributions match `books.yml`.
 

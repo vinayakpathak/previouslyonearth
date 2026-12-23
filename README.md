@@ -72,7 +72,7 @@ Tell Codex what you've read and what you thought of it. It records your notes in
 
 Open [notes.html](notes.html) directly in a browser. Press **Space**, a letter, an arrow key or **Enter** for another note. Clicking or tapping works too. The reader shuffles through all the notes before repeating one. It works offline.
 
-When you tell Codex about a book, it keeps your original notes in `books.yml` and writes a polished, fact-checked version in [notes.js](notes.js). That file also holds the sources. The reader checks it on every draw, so new notes join the mix without a page reload.
+The reader shows things you learned, in your own words. When you tell Codex about a book, it keeps the full record, including your reviews and questions, in `books.yml`. It fact-checks the things you learned and adds them to [notes.js](notes.js) with source links. The reader checks that file on every draw, so new notes join the mix without a page reload.
 
 To change a note, tell Codex the book and a few words from the note. Switch back to the reader to see the edit in place.
 
