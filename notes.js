@@ -567,6 +567,16 @@ showNotes({
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=40",
           "https://buenosaires.gob.ar/gcaba_historico/noticias/de-calle-olvidada-epicentro-del-entretenimiento-y-la-noche-portena"
         ]
+      },
+      {
+        "id": "fraser-argentina-wwii",
+        "text": "It seems Argentina was quite confused during the Second World War because there were immigrants from all over Europe and people supported different countries, sometimes the country that they came from. Even people who came from the same country didn't always support the same side. However, the government maintained a neutral stance for most of the war. They didn't actually declare war on Germany and Japan until March 27, 1945, and they didn't send troops to fight.",
+        "sources": [
+          "https://www.utdt.edu/nota_prensa.php?id_item_menu=439&id_nota_prensa=22651",
+          "https://museodelholocausto.org.ar/muestra-argentina-en/5-the-german-community-in-argentina-between-nazism-and-anti-nazism/",
+          "https://www.argentina.gob.ar/secretariageneral/museo-casa-rosada/argentina-frente-la-segunda-guerra-mundial",
+          "https://www.clarin.com/viste/tropas-espias-carne-enlatada-contribuyo-america-latina-ii-guerra-mundial_0_VaZIhMPCF5.html"
+        ]
       }
     ]
   }

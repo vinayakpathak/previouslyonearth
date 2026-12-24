@@ -74,10 +74,11 @@ a book is logged. Each names the books it rests on by their keys in
   got you curious about the Enlightenment and what happened to the Black
   population of Buenos Aires. Your interest in Rosas has widened to
   dictators around the world. *(france, durrell, timerman, gilliland, shumway)*
-- **Immigration and land in Argentina.** Shumway left you wondering what
+- **Immigration in Argentina.** Shumway left you wondering what
   became of the British immigrants in Buenos Aires. In *Evita*, you
   picked up the story of later European immigration and how much land
-  ended up in so few hands. *(shumway, fraser)*
+  ended up in so few hands. You also noticed how divided loyalties
+  complicated Argentina's position in the Second World War. *(shumway, fraser)*
 - **Seeing a place after reading about it.** The estancias in Hudson and
   Durrell left you wanting to see a working ranch, especially the house
   and its cluster of trees in the open country. *(hudson, durrell)*
