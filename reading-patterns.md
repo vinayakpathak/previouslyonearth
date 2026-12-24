@@ -26,7 +26,8 @@ a book is logged. Each names the books it rests on by their keys in
 - **Places you know.** The opium trade in Bihar caught your attention
   because you grew up in Patna. In *Evita*, the theaters on Corrientes
   got you thinking about the history of a street you'd walked during
-  La Noche de las Librerías. *(ghosh, fraser)*
+  La Noche de las Librerías. You also connected Juan Perón's apartment
+  with an area where you'd had breakfast near your Airbnb. *(ghosh, fraser)*
 
 ## What doesn't
 
@@ -82,6 +83,9 @@ a book is logged. Each names the books it rests on by their keys in
   divided loyalties during the Second World War, then revisited the idea
   that Argentina stayed out of it after reading about the attempt to get
   weapons from Germany. *(fraser)*
+- **Who has power.** Perón's jobs in the military government led you to
+  ask how the government, the military and labor unions each shape where
+  a country goes. *(fraser)*
 - **Seeing a place after reading about it.** The estancias in Hudson and
   Durrell left you wanting to see a working ranch, especially the house
   and its cluster of trees in the open country. *(hudson, durrell)*

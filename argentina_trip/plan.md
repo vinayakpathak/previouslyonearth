@@ -140,6 +140,7 @@ Friday 11 is a day off, so Friday and Saturday are full days. Pick from the five
 - [x] [Las Violetas](https://www.lasvioletas.com/) (Rivadavia 3899), where [the Abuelas used to meet](https://abuelas.org.ar/prensa-y-difusion/noticias/2074). The dessert was probably [torta Balcarce](https://www.clarin.com/informacion-general/cafe-notable-votado-portenos-almagro-siempre-cola-destaca-tortas-especiales_0_xoAmcJ8ua7.html).
 
 ### Thu 24: Christmas Eve
+- [x] Breakfast near Arenales and Coronel Díaz, where Juan Perón had an apartment.
 - [ ] Suggested work block at the Airbnb, 09:00–13:00. [The city's Christmas schedule](https://buenosaires.gob.ar/noticias/cronograma-fiestas) closes municipal museums, libraries and all three reserves both days. The Subte finishes by 21:00 today.
 - [ ] If you still need groceries for Christmas, go after work. [La Juvenil](https://www.lajuvenilpastas.com.ar/horarios-fiestas-2026-2027/) at Av. Santa Fe 3280 closes at 16:30 and stays closed on Friday. You could repeat the ñoquis and sauce you both enjoyed.
 - [ ] If it clears up, walk by the Puerto Madero docks and along the Costanera Sur promenade outside the reserve. Leave time to get home for dinner.

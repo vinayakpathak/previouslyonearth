@@ -121,3 +121,7 @@ Today we went to La Boca, and then we went to Las Violetas. La Boca was quite bo
 Anyway, then we went to Las Violetas. So that was interesting because I have read about it in my books, and apparently the Abuelas used to go there. Yeah, so it was fun to match what I have read with the experience.
 
 We also ate a delicious dessert there, bakalche, something like that. I forget the name. It was really good.
+
+## Thursday 24 December 2026: Breakfast near Arenales and Coronel Díaz
+
+Juan Perón used to, at some point, have an apartment that is kind of close to my Airbnb, it seems. It was at the intersection of Arenales and Coronel Díaz. I went to that area this morning for breakfast. That's where the Las Heras Park is, I think.

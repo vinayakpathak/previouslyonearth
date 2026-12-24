@@ -588,6 +588,77 @@ showNotes({
           "https://ci.usal.edu.ar/archivos/csoc/docs/idicso-sdti002.pdf#page=74",
           "https://www.eldiplo.org/wp-content/uploads/2018/files/5513/5768/0294/relaciones_peligrosas.pdf#page=17"
         ]
+      },
+      {
+        "id": "fraser-arenales",
+        "text": "Juan Perón used to, at some point, have an apartment that is kind of close to my Airbnb in Buenos Aires, it seems. It was at the intersection of Arenales and Coronel Díaz.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=60",
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Juan%20Per%C3%B3n_%20The%20Life%20of%20the%20People%27s%20Colonel-I.B.%20Tauris%20%282021%29.pdf#page=67"
+        ]
+      },
+      {
+        "id": "fraser-meeting-ages",
+        "text": "By the way, Juan Perón was 48 when he met Eva Perón in January 1944, and she was 24.",
+        "sources": [
+          "https://museoevita.org.ar/terremoto-de-san-juan/",
+          "https://www.casarosada.gob.ar/nuestro-pais/presidentes/93-nuestro-pais/presidentes/47102-juan-domingo-peron-i-1946-1952",
+          "https://www.diputados.gov.ar/comisiones/permanentes/ccultura/proyecto.html?exp=2211-D-2019"
+        ]
+      },
+      {
+        "id": "fraser-mendoza",
+        "text": "Right when Juan Perón met Eva Perón, he was living with María Cecilia Yurbel. He used to actually introduce her as his daughter sometimes. But apparently she was his mistress. There was a huge age difference. Juan Perón had met her in Mendoza, by the way, when she was a teenager and he was in his 40s. She was from Mendoza.",
+        "sources": [
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Juan%20Per%C3%B3n_%20The%20Life%20of%20the%20People%27s%20Colonel-I.B.%20Tauris%20%282021%29.pdf#page=66",
+          "https://www.losandes.com.ar/sociedad/la-novia-mendocina-de-peron",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=60"
+        ]
+      },
+      {
+        "id": "fraser-moving-in",
+        "text": "When Juan Perón met Eva Perón, there was the question of what to do about María Cecilia Yurbel, who was living with him. According to one version, Eva Perón took care of it. She just went to his apartment, packed all María Cecilia's stuff, and asked her to leave. And moved into his apartment. María Cecilia's sister said Eva had already moved in by the time María Cecilia got back from Mendoza.",
+        "sources": [
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Juan%20Per%C3%B3n_%20The%20Life%20of%20the%20People%27s%20Colonel-I.B.%20Tauris%20%282021%29.pdf#page=89",
+          "https://reader.digitalbooks.pro/content/preview/books/183265/book/OEBPS/Text/Evita-7.html",
+          "https://www.losandes.com.ar/sociedad/la-novia-mendocina-de-peron"
+        ]
+      },
+      {
+        "id": "fraser-italy",
+        "text": "At some point Juan Perón was sent to Italy to understand their military and train there. And he spent some time in Italy, Spain, France and Portugal. He was singing the praises of Mussolini, and apparently he said he'd met him. But one of the officers who was there with him said they never got to meet him.",
+        "sources": [
+          "https://www.laprensa.com.ar/Mitos-y-realidades-del-viaje-de-Peron-a-Europa-572937.note.aspx",
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Juan%20Per%C3%B3n_%20The%20Life%20of%20the%20People%27s%20Colonel-I.B.%20Tauris%20%282021%29.pdf#page=61",
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Juan%20Per%C3%B3n_%20The%20Life%20of%20the%20People%27s%20Colonel-I.B.%20Tauris%20%282021%29.pdf#page=62"
+        ]
+      },
+      {
+        "id": "fraser-coup",
+        "text": "Juan Perón was a colonel in the Argentine army. The military had staged a coup against the government in June 1943, and so that's how he kind of became an important person in the government itself, because the military was the government at that point.",
+        "sources": [
+          "https://fh.mdp.edu.ar/revistas/revistasfh/index.php/pasadoabierto/rt/printerFriendly/4554/4737",
+          "https://www.argentina.gob.ar/sites/default/files/manual_de_historia.pdf#page=12",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=58"
+        ]
+      },
+      {
+        "id": "fraser-two-jobs",
+        "text": "Interestingly, when Juan Perón met Eva Perón, he was secretary to the minister of war and he was also in charge of the government's Secretariat of Labor and Social Welfare. That's where he dealt with the labor unions. So, in some sense he had two jobs.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=58",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=60",
+          "https://repositorio.ub.edu.ar/bitstream/handle/123456789/2083/74_constantinidis.pdf?isAllowed=y&sequence=1#page=107",
+          "https://museoevita.org.ar/terremoto-de-san-juan/"
+        ]
+      },
+      {
+        "id": "fraser-siesta",
+        "text": "Interestingly, Juan Perón also used to take siestas in the afternoon. He'd start work at the Ministry of War early in the morning, take a short siesta and then go to work at the Secretariat of Labor and Social Welfare. It's interesting that even powerful people would take siestas.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=60",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=130"
+        ]
       }
     ]
   }
