@@ -577,6 +577,17 @@ showNotes({
           "https://www.argentina.gob.ar/secretariageneral/museo-casa-rosada/argentina-frente-la-segunda-guerra-mundial",
           "https://www.clarin.com/viste/tropas-espias-carne-enlatada-contribuyo-america-latina-ii-guerra-mundial_0_VaZIhMPCF5.html"
         ]
+      },
+      {
+        "id": "fraser-hellmuth",
+        "text": "It seems like there was something, some involvement in the Second World War even while Argentina was neutral. In August 1943, apparently Argentina asked the U.S. for weapons, and the U.S. said no. They were already trying to get weapons from Germany. And then in November the British caught the man they'd sent to arrange it, Osmar Hellmuth, in Trinidad on his way to Europe. And the U.S. threatened to make the whole thing public.",
+        "sources": [
+          "https://history.state.gov/historicaldocuments/frus1943v05/d410",
+          "https://history.state.gov/historicaldocuments/frus1943v05/d413",
+          "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=ohiou1256330041&disposition=inline#page=305",
+          "https://ci.usal.edu.ar/archivos/csoc/docs/idicso-sdti002.pdf#page=74",
+          "https://www.eldiplo.org/wp-content/uploads/2018/files/5513/5768/0294/relaciones_peligrosas.pdf#page=17"
+        ]
       }
     ]
   }

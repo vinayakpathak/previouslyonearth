@@ -77,8 +77,11 @@ a book is logged. Each names the books it rests on by their keys in
 - **Immigration in Argentina.** Shumway left you wondering what
   became of the British immigrants in Buenos Aires. In *Evita*, you
   picked up the story of later European immigration and how much land
-  ended up in so few hands. You also noticed how divided loyalties
-  complicated Argentina's position in the Second World War. *(shumway, fraser)*
+  ended up in so few hands. *(shumway, fraser)*
+- **What neutrality meant in practice.** In *Evita*, you first noticed
+  divided loyalties during the Second World War, then revisited the idea
+  that Argentina stayed out of it after reading about the attempt to get
+  weapons from Germany. *(fraser)*
 - **Seeing a place after reading about it.** The estancias in Hudson and
   Durrell left you wanting to see a working ranch, especially the house
   and its cluster of trees in the open country. *(hudson, durrell)*
