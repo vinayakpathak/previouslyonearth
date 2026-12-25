@@ -740,6 +740,65 @@ showNotes({
           "https://www.scielo.org.mx/j/latinoam/a/fDWd5v3TRyTpn6HydwBh4xp/?format=pdf&ilang=es&lang=es#page=13",
           "https://www.rtve.es/fotogalerias/la-exposicion-de-los-75-anos-de-efe/136755/eva-duarte-peron-esposa-del-presidente-argentina-saluda-multitud-desde-balcon-del-palacio-oriente-acompanada-franco-1947/5/"
         ]
+      },
+      {
+        "id": "fraser-la-vanguardia",
+        "text": "So it seems like Juan Perón's government did do some sneaky dictatorial stuff. La Vanguardia was a newspaper that was super critical of his administration. In 1947, people from seven different government agencies showed up on the same day to find problems with it. And the city shut down its printing shop. Apparently, there was no first-aid room and they made too much noise unloading the rolls of paper.",
+        "sources": [
+          "https://cedinpe.unsam.edu.ar/sites/default/files/pdfs/juan_buonuome_sociabilidad_cultural_peri.pdf#page=23",
+          "https://dialnet.unirioja.es/descarga/articulo/6219469.pdf#page=18"
+        ]
+      },
+      {
+        "id": "fraser-womens-vote",
+        "text": "Eva Perón is sometimes remembered as a feminist, and she's often credited with giving women in Argentina the vote. But women had been fighting for it for decades. Juan Perón supported it, and by the time Eva was campaigning for it on the radio in 1947, the Senate had already passed the bill. It became law later that year.",
+        "sources": [
+          "https://www.conicet.gov.ar/todas-las-voces-todas-las-mujeres-por-el-voto-femenino/",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=150",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=158",
+          "https://www.archivorta.com.ar/asset/eva-peron-se-refiere-al-voto-femenino/"
+        ]
+      },
+      {
+        "id": "fraser-womens-party",
+        "text": "Eva Perón did lead a women's political party. And maybe the whole idea was that if you could allow women to vote, then Juan Perón was going to get so many extra votes. But in 1947, when women got the vote nationally in Argentina, he couldn't even run for a second consecutive term. That changed in 1949, the year Eva started the Peronist Women's Party to help get him reelected. In 1951 he got about 64% of the women's vote, though he would've won with just the men's votes.",
+        "sources": [
+          "https://www.conicet.gov.ar/todas-las-voces-todas-las-mujeres-por-el-voto-femenino/",
+          "https://cdi.mecon.gov.ar/bases/doc/cema/doctrab/453.pdf#page=13",
+          "https://www.archivorta.com.ar/asset/1-asamblea-del-partido-peronista-femenino/",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=182"
+        ]
+      },
+      {
+        "id": "fraser-party-organizers",
+        "text": "As the leader of the Peronist Women's Party, Eva Perón would often behave like a Juan Perón fanatic. And even when she was picking the women who'd organize the party around Argentina, she filtered for extreme loyalty. She said she needed fanatics.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=179",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=180",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=291"
+        ]
+      },
+      {
+        "id": "fraser-blind-trust",
+        "text": "Eva Perón would say things like, you must have blind faith in Juan Perón. So I guess it makes sense that if a prominent person like Eva Perón went out in public all the time telling people that, then people might buy into it. If Juan Perón went all over the place telling people to blindly trust him, that wouldn't work. But if there was somebody else doing that, maybe that's the trick.",
+        "sources": [
+          "https://digitales.bcn.gob.ar/files/textos/Discursos-Eva-Peron.pdf#page=104",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=178",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=291",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=292"
+        ]
+      },
+      {
+        "id": "fraser-public-speaking",
+        "text": "Eva Perón became gradually better at public speaking. At the beginning of her political career, apparently, she spoke so softly at one rally that the crowd drowned her out. But as she gave more and more speeches, she became really animated and she would communicate some emotion and some passion to her audience.",
+        "sources": [
+          "https://fileserver-az.core.ac.uk/download/pdf/228458451.pdf#page=115",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=111",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=289",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=291",
+          "https://www.archivorta.com.ar/asset/eva-peron-se-refiere-al-voto-femenino/",
+          "https://www.archivorta.com.ar/asset/eva-peron-habla-por-ultima-vez-en-el-dia-del-trabajador-01-05-1952/"
+        ]
       }
     ]
   }

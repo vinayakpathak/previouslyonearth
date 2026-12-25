@@ -67,9 +67,11 @@ a book is logged. Each names the books it rests on by their keys in
 - **A familiar story can be worth revisiting.** France's mentions of Eva
   Perón led to Hedges and now a second biography by Fraser and Navarro.
   You liked how the first chapter brought back things you'd forgotten
-  without bombarding you with facts. When following up on an interest,
-  give the way the author tells the story as much weight as their
-  expertise. *(france, hedges, fraser)*
+  without bombarding you with facts. You remembered Eva fighting for
+  women's rights from Hedges. Fraser and Navarro made you reconsider
+  how much credit she deserved for the vote. When following up on an
+  interest, give the way the author tells the story as much weight as
+  their expertise. *(france, hedges, fraser)*
 - **You follow threads.** An interest in Argentina's animals led to Durrell.
   The dictatorship runs through France, Timerman and Gilliland. Shumway
   got you curious about the Enlightenment and what happened to the Black
@@ -91,6 +93,9 @@ a book is logged. Each names the books it rests on by their keys in
   link. Juan's admiration for Mussolini and the way Europeans read Eva's
   gestures left you wanting to know what Peronism actually borrowed from
   fascism. *(fraser)*
+- **Who does the persuading.** You suspect people were more likely to
+  trust Juan Perón blindly if Eva made the appeal than if he made it
+  himself. *(fraser)*
 - **Seeing a place after reading about it.** The estancias in Hudson and
   Durrell left you wanting to see a working ranch, especially the house
   and its cluster of trees in the open country. *(hudson, durrell)*
