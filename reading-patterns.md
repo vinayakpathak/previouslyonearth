@@ -87,6 +87,10 @@ a book is logged. Each names the books it rests on by their keys in
   ask how the government, the military and labor unions each shape where
   a country goes. The events of October 17, 1945, left you wondering how
   workers helped bring him back and how much Eva had to do with it. *(fraser)*
+- **Peronism and fascism.** You think Fraser and Navarro downplay the
+  link. Juan's admiration for Mussolini and the way Europeans read Eva's
+  gestures left you wanting to know what Peronism actually borrowed from
+  fascism. *(fraser)*
 - **Seeing a place after reading about it.** The estancias in Hudson and
   Durrell left you wanting to see a working ranch, especially the house
   and its cluster of trees in the open country. *(hudson, durrell)*

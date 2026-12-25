@@ -687,6 +687,55 @@ showNotes({
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=103",
           "https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=18919"
         ]
+      },
+      {
+        "id": "fraser-europe",
+        "text": "So in 1947, Eva Perón visited Europe. Yeah, it was a long trip. She visited Spain, Italy, the Vatican, Portugal, France, Monaco and Switzerland. There was some confusion about England. The British were willing to receive her as a private visitor, and she ended up not going.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=139",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=141",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=143",
+          "https://api.parliament.uk/historic-hansard/written-answers/1947/jun/25/senora-perons-visit"
+        ]
+      },
+      {
+        "id": "fraser-portugal",
+        "text": "Apparently, when Eva Perón went to Portugal in 1947, she was warned that meeting Juan de Borbón, the Spanish prince living in exile there, would upset Franco. But she met him anyway.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=141",
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Evita_%20The%20Life%20of%20Eva%20Per%C3%B3n-I.B.%20Tauris%20%282017%29.pdf#page=149"
+        ]
+      },
+      {
+        "id": "fraser-trip-purpose",
+        "text": "Originally, according to Juan Perón, the invitation to visit Spain in 1947 was for him, but he said no and suggested Evita go instead. She bought dresses for the trip. Many people didn't understand the purpose of her trip to Europe. Some thought it was just a waste of money.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=146",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=133",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=148",
+          "https://time.com/archive/6775562/argentina-little-eva/"
+        ]
+      },
+      {
+        "id": "fraser-flight",
+        "text": "Eva Perón had actually been on an airplane before she went to Europe in 1947. She'd flown to Tucumán the year before. But apparently she got so scared she might die on the way to Europe that she wrote a whole letter to her husband. In the letter attributed to her, she denies a rumor about her childhood in Junín.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=129",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=134",
+          "https://elhistoriador.com.ar/una-despedida-anticipada-de-evita-a-peron/",
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Evita_%20The%20Life%20of%20Eva%20Per%C3%B3n-I.B.%20Tauris%20%282017%29.pdf#page=141",
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Evita_%20The%20Life%20of%20Eva%20Per%C3%B3n-I.B.%20Tauris%20%282017%29.pdf#page=160"
+        ]
+      },
+      {
+        "id": "fraser-madrid-gesture",
+        "text": "Many people in Europe actually did link Peronism to fascism. Apparently, when Eva Perón was on a balcony with Franco in Madrid in 1947, she made some hand gesture that the press interpreted as a fascist salute. But she might just have been waving.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=139",
+          "https://time.com/archive/6600348/argentina-dashing-blonde/",
+          "https://www.scielo.org.mx/j/latinoam/a/fDWd5v3TRyTpn6HydwBh4xp/?format=pdf&ilang=es&lang=es#page=13",
+          "https://www.rtve.es/fotogalerias/la-exposicion-de-los-75-anos-de-efe/136755/eva-duarte-peron-esposa-del-presidente-argentina-saluda-multitud-desde-balcon-del-palacio-oriente-acompanada-franco-1947/5/"
+        ]
       }
     ]
   }
