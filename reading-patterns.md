@@ -97,7 +97,8 @@ a book is logged. Each names the books it rests on by their keys in
   fascism. *(fraser)*
 - **Who does the persuading.** You suspect people were more likely to
   trust Juan Perón blindly if Eva made the appeal than if he made it
-  himself. *(fraser)*
+  himself. You noticed how the Peróns made sure they got credit for
+  the Foundation's work and wondered who paid for it. *(fraser)*
 - **Seeing a place after reading about it.** The estancias in Hudson and
   Durrell left you wanting to see a working ranch, especially the house
   and its cluster of trees in the open country. *(hudson, durrell)*

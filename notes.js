@@ -811,6 +811,67 @@ showNotes({
           "https://www.archivorta.com.ar/asset/eva-peron-se-refiere-al-voto-femenino/",
           "https://www.archivorta.com.ar/asset/eva-peron-habla-por-ultima-vez-en-el-dia-del-trabajador-01-05-1952/"
         ]
+      },
+      {
+        "id": "fraser-foundation-direct-aid",
+        "text": "Eva Perón did a lot of charity work through the Eva Perón Foundation. It sounds like a very brute-force way of doing charity. Basically, she would just ask people what they wanted and then often get it for them. One woman asked for some sheets of metal to finish a room and, if it wasn't too much to ask, false teeth for herself and her husband. Apparently, two or three days later a truck showed up with the sheets of metal, the false teeth and a whole lot of other stuff.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=205"
+        ]
+      },
+      {
+        "id": "fraser-foundation-afternoons",
+        "text": "In the afternoons, sometimes until very late at night, people would come into Eva Perón's office at the Ministry of Labor and meet her and talk to her. Apparently her staff answered letters asking to meet her regardless of which political party you belonged to. And during these meetings, she would be very friendly and loving towards people, and that probably helped create that aura around her.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=204",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=205",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=206",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=208"
+        ]
+      },
+      {
+        "id": "fraser-foundation-kiss",
+        "text": "Apparently, a young woman with a really bad sore on her lip came into Eva Perón's office and was going to kiss her. A doctor there thought it might be syphilis. José María Castiñeira de Dios, a poet who was visiting Eva, tried to stop her. And then Eva stopped him and leaned in so the woman could kiss her anyway.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=222",
+          "https://dialnet.unirioja.es/descarga/articulo/5094780.pdf#page=67"
+        ]
+      },
+      {
+        "id": "fraser-foundation-benitez",
+        "text": "According to Eva Perón's priest, Hernán Benítez, she would hug and kiss people with leprosy. He said he was standing right next to her and he himself would back away.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=208",
+          "https://pajarorojo.com.ar/evita-por-quien-mejor-la-conocio-su-confesor-el-padre-hernan-benitez/"
+        ]
+      },
+      {
+        "id": "fraser-foundation-funding",
+        "text": "The Eva Perón Foundation did get a lot of donations, but they also had ways of extracting kind of a tax from many different economic activities. They got money from lotteries, casinos and taxes on horse racing. And a law in 1950 said that 2% of a worker's annual bonus had to go to the Foundation, and the employer had to put in another 1% of that bonus.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=214",
+          "https://www.argentina.gob.ar/normativa/nacional/ley-13992-296368/texto"
+        ]
+      },
+      {
+        "id": "fraser-foundation-wage-deals",
+        "text": "When labor unions in Argentina negotiated a pay raise for their workers, the Eva Perón Foundation would sometimes get a cut of the raise. The Foundation's 1953 report lists just over 50 million pesos from those deals put together.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=214"
+        ]
+      },
+      {
+        "id": "fraser-foundation-hospitals",
+        "text": "The Eva Perón Foundation built houses and really nice, modern, luxurious hospitals for poor people. Three of the hospitals near Buenos Aires had marble interiors, big windows and completely free treatment. Well, it was charity, but they also made sure that they got credit. There were portraits of Juan and Eva Perón in the Foundation's buildings, and even some of the medical equipment had the Foundation's initials engraved on it.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=203",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=204",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=207",
+          "https://www.saiehe.org.ar/anuario/revista/article/view/22/25",
+          "https://somehide.org/wp-content/uploads/2022/02/anuario-saiehe-2021-12.pdf#page=14",
+          "https://www.argentina.gob.ar/sites/default/files/anm_-_golpe_de_estado_de_1955.pdf#page=15",
+          "https://www.elcohetealaluna.com/los-caminos-del-hospital/"
+        ]
       }
     ]
   }
