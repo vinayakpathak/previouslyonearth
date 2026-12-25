@@ -690,12 +690,16 @@ showNotes({
       },
       {
         "id": "fraser-europe",
-        "text": "So in 1947, Eva Perón visited Europe. Yeah, it was a long trip. She visited Spain, Italy, the Vatican, Portugal, France, Monaco and Switzerland. There was some confusion about England. The British were willing to receive her as a private visitor, and she ended up not going.",
+        "text": "So in 1947, Eva Perón visited Europe. Yeah, it was a long trip. She visited Spain, Italy, the Vatican, Portugal, France, Monaco and Switzerland. There was some confusion about England. The British were willing to receive her as a private visitor. Apparently, the Queen would be away on vacation when Evita wanted to go. According to one account, Evita could come to Buckingham Palace for tea with the Queen another day, but she couldn't stay there. And Evita was like, nah, if it's not an official invitation, I don't want to meet her. So she didn't go.",
         "sources": [
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=139",
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=141",
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=143",
-          "https://api.parliament.uk/historic-hansard/written-answers/1947/jun/25/senora-perons-visit"
+          "https://api.parliament.uk/historic-hansard/written-answers/1947/jun/25/senora-perons-visit",
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Evita_%20The%20Life%20of%20Eva%20Per%C3%B3n-I.B.%20Tauris%20%282017%29.pdf#page=149",
+          "https://www.cristoraul.org/SPANISH/sala-de-lectura/BIBLIOTECATERCERMILENIO/BIOGRAFIAS/1919-1952_EVA-PERON.pdf#page=11",
+          "https://www.infobae.com/sociedad/2025/06/06/el-viaje-de-evita-a-europa-el-temor-a-un-atentado-su-frustrada-reunion-con-la-reina-de-inglaterra-y-las-andanzas-de-su-hermano/",
+          "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_2delaunay_ver01/data/sn83045462/00280604227/1947072101/0182.pdf#page=1"
         ]
       },
       {
