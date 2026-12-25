@@ -88,7 +88,9 @@ a book is logged. Each names the books it rests on by their keys in
 - **Who has power.** Perón's jobs in the military government led you to
   ask how the government, the military and labor unions each shape where
   a country goes. The events of October 17, 1945, left you wondering how
-  workers helped bring him back and how much Eva had to do with it. *(fraser)*
+  workers helped bring him back and how much Eva had to do with it.
+  You also asked how the rules changed so he could run for a second
+  consecutive term. *(fraser)*
 - **Peronism and fascism.** You think Fraser and Navarro downplay the
   link. Juan's admiration for Mussolini and the way Europeans read Eva's
   gestures left you wanting to know what Peronism actually borrowed from

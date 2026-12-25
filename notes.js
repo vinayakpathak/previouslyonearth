@@ -761,12 +761,24 @@ showNotes({
       },
       {
         "id": "fraser-womens-party",
-        "text": "Eva Perón did lead a women's political party. And maybe the whole idea was that if you could allow women to vote, then Juan Perón was going to get so many extra votes. But in 1947, when women got the vote nationally in Argentina, he couldn't even run for a second consecutive term. That changed in 1949, the year Eva started the Peronist Women's Party to help get him reelected. In 1951 he got about 64% of the women's vote, though he would've won with just the men's votes.",
+        "text": "Eva Perón did lead a women's political party. And maybe the whole idea was that if you could allow women to vote, then Juan Perón was going to get so many extra votes. But in 1947, when women got the vote nationally in Argentina, he couldn't even run for a second consecutive term. In 1949 Argentina changed its constitution to allow that. That same year Eva started the Peronist Women's Party to help get him reelected. In 1951 he got about 64% of the women's vote, though he would've won with just the men's votes.",
         "sources": [
           "https://www.conicet.gov.ar/todas-las-voces-todas-las-mujeres-por-el-voto-femenino/",
+          "https://www.argentina.gob.ar/sites/default/files/anm_-_constitucion_de_1949.pdf#page=37",
           "https://cdi.mecon.gov.ar/bases/doc/cema/doctrab/453.pdf#page=13",
           "https://www.archivorta.com.ar/asset/1-asamblea-del-partido-peronista-femenino/",
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=182"
+        ]
+      },
+      {
+        "id": "fraser-presidential-reelection",
+        "text": "When Juan Perón became president of Argentina in 1946, you could run for a second term, but you had to sit out a whole six-year term in between. In March 1949, a constitutional convention got rid of that rule. You could now run again right away, and there was no limit on how many terms in a row you could serve. So Perón ran again in 1951 and won.",
+        "sources": [
+          "https://archivos.juridicas.unam.mx/www/bjv/libros/16/7696/4_7696.pdf#page=2",
+          "https://www.argentina.gob.ar/sites/default/files/anm_-_constitucion_de_1949.pdf#page=37",
+          "https://www.argentina.gob.ar/sites/default/files/anm_-_constitucion_de_1949.pdf#page=43",
+          "https://www.casarosada.gob.ar/informacion/actividad-oficial/36330-juan-domingo-peron-i-",
+          "https://digitales.bcn.gob.ar/files/textos/Parlamentarias.pdf#page=12"
         ]
       },
       {
