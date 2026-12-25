@@ -659,6 +659,34 @@ showNotes({
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=60",
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=130"
         ]
+      },
+      {
+        "id": "fraser-october-islands",
+        "text": "Apparently, Juan Perón fled Buenos Aires with Eva in October 1945 after a group of army officers forced him to resign. He still had some support in the military, but he'd turned down a proposal to use troops against the other officers. He and Eva went to an island in the Tigre Delta. And then the government had him arrested and sent to a different island, Martín García.",
+        "sources": [
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Juan%20Per%C3%B3n_%20The%20Life%20of%20the%20People%27s%20Colonel-I.B.%20Tauris%20%282021%29.pdf#page=111",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=87",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=92"
+        ]
+      },
+      {
+        "id": "fraser-october-workers",
+        "text": "On 17th October 1945, the labor union people went out on the streets of Buenos Aires demanding Juan Perón's release and caused a lot of disruption. The same general who'd helped force Perón out ended up negotiating with him to get the crowd to go home. And that helped Perón get to power. He won the presidential election in February 1946.",
+        "sources": [
+          "https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=18919",
+          "https://campus.untrefvirtual.edu.ar/archivos/repositorio/500/552/html/Biblioteca_unidad01/archivos/doc/torre.pdf#page=20",
+          "https://psi329.cankaya.edu.tr/uploads/files/Hedges%20-%20Juan%20Per%C3%B3n_%20The%20Life%20of%20the%20People%27s%20Colonel-I.B.%20Tauris%20%282021%29.pdf#page=111",
+          "https://www.argentina.gob.ar/sites/default/files/30_anos_de_la_biblioteca_bialet_masse.pdf#page=18"
+        ]
+      },
+      {
+        "id": "fraser-october-eva",
+        "text": "Somehow Eva Perón was credited with engineering some of the demonstrations to get Juan Perón released on 17th October 1945. Apparently she did look for legal help to get him out, but there's very little evidence that she actually organized the demonstrations.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=97",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=103",
+          "https://www.utdt.edu/ver_nota_prensa.php?id_item_menu=6&id_nota_prensa=18919"
+        ]
       }
     ]
   }
