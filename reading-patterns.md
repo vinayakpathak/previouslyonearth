@@ -26,8 +26,9 @@ a book is logged. Each names the books it rests on by their keys in
 - **Places you know.** The opium trade in Bihar caught your attention
   because you grew up in Patna. In *Evita*, the theaters on Corrientes
   got you thinking about the history of a street you'd walked during
-  La Noche de las Librerías. You also connected Juan Perón's apartment
-  with an area where you'd had breakfast near your Airbnb. *(ghosh, fraser)*
+  La Noche de las Librerías. You recognized the area around Juan Perón's
+  apartment from a breakfast near your Airbnb and the site of Eva's 1951
+  rally from seeing her giant portrait on 9 de Julio. *(ghosh, fraser)*
 
 ## What doesn't
 

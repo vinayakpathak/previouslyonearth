@@ -872,6 +872,60 @@ showNotes({
           "https://www.argentina.gob.ar/sites/default/files/anm_-_golpe_de_estado_de_1955.pdf#page=15",
           "https://www.elcohetealaluna.com/los-caminos-del-hospital/"
         ]
+      },
+      {
+        "id": "fraser-cabildo-abierto",
+        "text": "The rally on August 22, 1951, was originally supposed to be for Juan Perón. He went on stage with his party members, without Eva. But the public started shouting Eva's name, and the head of the CGT, the labor federation, went and got her. People were demanding that she run for vice president. The CGT had actually proposed that almost three weeks earlier. There was already a huge sign on the stage saying Perón–Eva Perón.",
+        "sources": [
+          "https://revistas.unc.edu.ar/index.php/refa/article/download/35874/36336/127950#page=21",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=229",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=230",
+          "https://www.infobae.com/historias/2022/08/22/la-dramatica-noche-en-que-enferma-de-cancer-eva-peron-renuncio-a-los-honores/",
+          "https://www.archivorta.com.ar/asset/cabildo-abierto-del-22-de-agosto-renunciamiento-de-eva-peron-1951/"
+        ]
+      },
+      {
+        "id": "fraser-renunciamiento",
+        "text": "At the rally on August 22, 1951, when people were demanding that Eva Perón run for vice president, she asked for four days to think about it. Then just until the next day. Then two hours. And people kept shouting, “Now!” She finally said she'd do what the people wanted. The next morning the headline in Democracia was “They accepted!” Nine days after the rally, on August 31, she went on the radio and turned it down.",
+        "sources": [
+          "https://www.archivorta.com.ar/asset/cabildo-abierto-del-justicialismo-eva-peron-pide-al-pueblo-que-no-la-proclame-candidata/",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=231",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=232",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=233",
+          "https://www.archivorta.com.ar/asset/cadena-nacional-el-renunciamiento-de-eva-peron/"
+        ]
+      },
+      {
+        "id": "fraser-vice-presidency",
+        "text": "Eva Perón became really popular from all the hard work that she was doing. One theory is that Juan Perón started to get uneasy that she was actually building an identity of her own. Some military officers opposed her becoming vice president. And there's controversy over whether she wanted it or not. She probably wanted it, but yeah, she couldn't just come out and say it.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=208",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=233",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=234",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=236",
+          "https://cedinpe.unsam.edu.ar/sites/default/files/pdfs/regolo-_e_p_y_sindicalismo.pdf#page=21",
+          "https://cedinpe.unsam.edu.ar/sites/default/files/pdfs/regolo-_e_p_y_sindicalismo.pdf#page=23"
+        ]
+      },
+      {
+        "id": "fraser-9-de-julio",
+        "text": "By the way, the speech where people were demanding that Eva Perón become vice president happened on Avenida 9 de Julio, the one that we went to to see Eva Perón's giant portrait. And it's the same street that has the obelisk. That portrait of her speaking into a microphone, the one facing the obelisk, was actually based on a photo from that very speech.",
+        "sources": [
+          "https://www.archivorta.com.ar/asset/cabildo-abierto-del-justicialismo-eva-peron-pide-al-pueblo-que-no-la-proclame-candidata/",
+          "https://www.argentina.gob.ar/normativa/nacional/decreto-329-2010-164955/texto",
+          "https://cdn2.buenosaires.gob.ar/turismo/TurismoEnBarrios_BarrioCascoHistoricoCircuito1.pdf#page=9",
+          "https://www.eldiarioar.com/cultura/alejandro-marmo-escultor-evita-9-julio-hay-renovar-plataforma-heroes-no-dieron-batalla-siglo-xix_128_8378245.html",
+          "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/obelisco"
+        ]
+      },
+      {
+        "id": "fraser-cancer-treatment",
+        "text": "By the time Eva Perón gave that speech on Avenida 9 de Julio on August 22, 1951, she was already really, really sick. She'd been avoiding consulting doctors. A biopsy in late August showed she had cervical cancer. She started radiation treatment on September 28 and had surgery on November 6.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=235",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=244",
+          "https://www.anestesia.org.ar/search/articulos_completos/1/1/1031/c.pdf#page=5"
+        ]
       }
     ]
   }
