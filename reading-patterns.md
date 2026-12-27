@@ -100,6 +100,9 @@ a book is logged. Each names the books it rests on by their keys in
   trust Juan Perón blindly if Eva made the appeal than if he made it
   himself. You noticed how the Peróns made sure they got credit for
   the Foundation's work and wondered who paid for it. *(fraser)*
+- **Who gets to tell Eva's story.** You noticed what Juan wanted changed
+  in Eva's autobiography and how even the question of where to put her
+  body became political. *(fraser)*
 - **Seeing a place after reading about it.** The estancias in Hudson and
   Durrell left you wanting to see a working ranch, especially the house
   and its cluster of trees in the open country. *(hudson, durrell)*

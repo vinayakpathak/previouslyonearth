@@ -926,6 +926,45 @@ showNotes({
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=244",
           "https://www.anestesia.org.ar/search/articulos_completos/1/1/1031/c.pdf#page=5"
         ]
+      },
+      {
+        "id": "fraser-last-speech",
+        "text": "So Eva Perón got out of the hospital in November 1951 and went back to the presidential residence. Her health kept declining over the next several months. But even then she kept wanting to work. And in that state she even went out to give a speech from the balcony of the Casa Rosada on May 1, 1952. According to the Museo Evita, by the time she died that July she weighed 34 kilos.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=245",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=247",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=248",
+          "https://www.archivorta.com.ar/asset/eva-peron-habla-por-ultima-vez-en-el-dia-del-trabajador-01-05-1952/",
+          "https://web.legisrn.gov.ar/legislativa/proyectos/documento?a=2013&c=P&e=original&n=471#page=3"
+        ]
+      },
+      {
+        "id": "fraser-la-razon-de-mi-vida",
+        "text": "Eva Perón worked on a book, La razón de mi vida, an autobiography of some sort, with a journalist called Manuel Penella de Silva. Apparently she was very honest with him about her anger and her worries. But Juan Perón objected to what the book said about women and sent it to two of his officials. It got heavily edited. Penella's son says Eva had already approved the draft and they cut parts of it to please Juan Perón.",
+        "sources": [
+          "https://museoevita.org.ar/a-75-anos-de-la-publicacion-de-la-razon-de-mi-vida/",
+          "https://atelier.liternet.ro/articol/17219/Nicholas-Fraser-Marysa-Navarro-Mihaela-Petre-Prioteasa/Evita-Viata-secreta-a-Evei-Peron.html",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=275",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=276",
+          "https://www.infobae.com/cultura/2019/06/11/manuel-penella-h-el-original-de-la-razon-de-mi-vida-fue-manipulado-para-complacer-a-peron/"
+        ]
+      },
+      {
+        "id": "fraser-pedro-ara",
+        "text": "An expert embalmer, Dr. Pedro Ara, was hired to embalm Eva Perón's body. And he did an amazing job. The body kept looking real for a long time. According to one person who saw her 19 years after she died, she looked like she was just asleep.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=256",
+          "https://time.com/archive/6843839/historical-notes-the-odyssey-of-eva-per/"
+        ]
+      },
+      {
+        "id": "fraser-body-at-the-cgt",
+        "text": "After Eva Perón died, her dead body became a whole thing. It was kept in the offices of the CGT, the labor federation, while they were supposed to be building a monument for her. But it was very politically charged. After the 1955 coup, the military government was afraid there'd be demonstrations if people started going there to see her. So they moved her body in secret.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=261",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=263",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=278"
+        ]
       }
     ]
   }
