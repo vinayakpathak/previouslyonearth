@@ -165,3 +165,19 @@ like a story. Of these, only Darwin is in the Buenos Aires shops in English.
   the Beginnings of Argentina*, by Jeffrey M. Shumway (2019). Save chapters
   3–5 (pp. 50–102) for the question about independence. This time Shumway
   follows two childhood friends whose politics eventually drove them apart.
+
+## 2026-12-27: three more books about Panama
+
+- *Getting to Know the General: The Story of an Involvement*, by Graham
+  Greene (1984). Start here after *Evita*. In 1976 General Omar Torrijos
+  invited Greene to Panama. A year later the British novelist was in
+  Washington, part of Panama's delegation at the signing of the canal
+  treaties.
+- *Erased: The Untold Story of the Panama Canal*, by Marixa Lasso (2019).
+  For the question Shumway left you with about where a whole community
+  went. Why did the US clear towns in the Canal Zone that the waters of
+  Gatún Lake would never reach?
+- *The Tapir's Morning Bath: Solving the Mysteries of the Tropical Rain
+  Forest*, by Elizabeth Royte (2001). For the humour in *The Whispering
+  Land*. On a hilltop that became an island when Gatún Lake filled, the
+  biologists study the monkeys and Royte studies the biologists.
