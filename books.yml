@@ -549,9 +549,10 @@ fraser:
   # Eva was the youngest of five children, with four older siblings.
   # https://museoevita.org.ar/qr-1/
   read:
-    status: reading
+    when: 2026-12
+    status: finished
     difficulty: easy
-    engagement: good
+    engagement: gripping
     learned: |
       Chapter 1
       - Eva Perón was born, technically, in some sense, what they call
@@ -902,3 +903,11 @@ fraser:
       into it. It's better than Juan Perón doing it himself. If he went
       all over the place telling people to blindly trust him, that wouldn't
       work. But if there was somebody else doing that, maybe that's the trick.
+
+      Overall, I quite liked this biography. Even though the previous one
+      by Jill Hedges was kind of very academic, and it really cared about
+      establishing the facts and it was giving me all the evidence for
+      and against. This one was written more like a story, and I really
+      enjoyed it. And it was quite gripping at many places. Although not
+      as gripping as A Flower Traveled in My Blood, but still quite
+      gripping.

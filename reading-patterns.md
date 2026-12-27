@@ -57,22 +57,22 @@ a book is logged. Each names the books it rests on by their keys in
 ## How you move between books
 
 - **Favour narrative history and recommend academic books occasionally.**
-  Evita's life fascinated you, but you could have skipped Hedges's
-  technical detail. You learned a lot from Shumway and finished it, even
-  when you could read only 15 minutes at a time. *(hedges, shumway)*
+  Jill Hedges spent more time weighing the evidence than you wanted.
+  You preferred Fraser and Navarro's *Evita* because it read like a
+  story. You found it gripping in many places and *A Flower Traveled in
+  My Blood* even more so. You learned a lot from Shumway even when you
+  could read only 15 minutes at a time. *(hedges, fraser, gilliland, shumway)*
 - **Independence across the Americas.** Shumway left you wondering why
   descendants of European settlers in North and South America wanted
   their own governments. What were their grievances, what did they hope
   to gain, and how does that compare with the account of Indian
   independence you know? *(shumway)*
 - **A familiar story can be worth revisiting.** France's mentions of Eva
-  Perón led to Hedges and now a second biography by Fraser and Navarro.
-  You liked how the first chapter brought back things you'd forgotten
-  without bombarding you with facts. You remembered Eva fighting for
-  women's rights from Hedges. Fraser and Navarro made you reconsider
-  how much credit she deserved for the vote. When following up on an
-  interest, give the way the author tells the story as much weight as
-  their expertise. *(france, hedges, fraser)*
+  Perón led you to Hedges and then to Fraser and Navarro. The second
+  biography brought back things you'd forgotten and made you reconsider
+  how much credit Eva deserved for women's suffrage. When following up
+  on an interest, give the way the author tells the story as much weight
+  as their expertise. *(france, hedges, fraser)*
 - **You follow threads.** An interest in Argentina's animals led to Durrell.
   The dictatorship runs through France, Timerman and Gilliland. Shumway
   got you curious about the Enlightenment and what happened to the Black
