@@ -1000,6 +1000,58 @@ showNotes({
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=280",
           "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d13"
         ]
+      },
+      {
+        "id": "fraser-peron-returns",
+        "text": "When Juan Perón came back from Spain for good in June 1973, Héctor Cámpora was the president of Argentina. Then for three months it was Raúl Lastiri. And eventually Juan Perón himself became the president again. He and his then wife, Isabel Perón, were elected president and vice president together in September.",
+        "sources": [
+          "https://www.cedinpe.unsam.edu.ar/sites/default/files/pdfs/amaral_el_conductor_y_la_masa.pdf#page=20",
+          "https://www.senado.gob.ar/bundles/senadomicrositios/pdf/museo/publicaciones/historia_politica.pdf#page=270",
+          "https://www.senado.gob.ar/bundles/senadomicrositios/pdf/museo/publicaciones/historia_politica.pdf#page=271"
+        ]
+      },
+      {
+        "id": "fraser-isabel-and-evita",
+        "text": "Juan Perón's third wife, Isabel Perón, tried to play the role of Eva Perón, but she failed to win the same loyalty. Apparently she even lightened her hair to look more like Evita.",
+        "sources": [
+          "https://time.com/archive/6847213/argentina-this-is-only-a-little-goodbye/",
+          "https://www.cambridge.org/core/books/emergence-and-revival-of-charismatic-movements/supply-side/BFDCE0D89F9CC2691122067AD9CED2F1"
+        ]
+      },
+      {
+        "id": "fraser-isabel-succeeds-juan",
+        "text": "Juan Perón died soon after becoming the president of Argentina for the third time. He took office on October 12, 1973, and died of heart problems on July 1, 1974, at 78. And then his wife, Isabel Perón, who was the vice president, became the president.",
+        "sources": [
+          "https://www.casarosada.gob.ar/nuestro-pais/presidentes/47095-juan-domingo-peron-1973-1974",
+          "https://www.casarosada.gob.ar/la-casa-rosada/bustos-presidenciales/50907-juan-domingo-peron-1895-1974"
+        ]
+      },
+      {
+        "id": "fraser-evita-montonera",
+        "text": "By the early '70s there was a Peronist guerrilla group in Argentina called Montoneros who thought the country needed a revolution. And they were basically rebelling in Eva Perón's name. Her name was symbolic at this point. One of their slogans in 1973 was “Si Evita viviera sería Montonera.” If Evita were alive, she'd be one of them.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=280",
+          "https://cedinpe.unsam.edu.ar/content/montoneros-aqui-estan-estos-son-los-soldados-de-peron"
+        ]
+      },
+      {
+        "id": "fraser-isabel-and-the-armed-groups",
+        "text": "In September 1975, Isabel Perón's government banned the activities of Montoneros, the left-wing Peronist guerrillas. José López Rega, who'd been her minister of social welfare, ran the Triple A, a far-right death squad that went after people on the left, including other Peronists.",
+        "sources": [
+          "https://upload.wikimedia.org/wikipedia/commons/3/34/Decreto_2452-75.pdf#page=2",
+          "https://www.argentina.gob.ar/sites/default/files/anm_-_cuadernos_del_anm_4.pdf#page=89",
+          "https://www.casarosada.gob.ar/nuestro-pais/presidentes/47094-maria-estela-martinez-de-peron-1974-1976",
+          "https://www.fiscales.gob.ar/lesa-humanidad/condenaron-por-asociacion-ilicita-a-cinco-integrantes-de-la-triple-a/",
+          "https://www.argentina.gob.ar/sites/default/files/historia_politica._el_largo_camino_de_la_democracia.pdf#page=102"
+        ]
+      },
+      {
+        "id": "fraser-videla-coup",
+        "text": "And then the military intervened again. On March 24, 1976, they overthrew Isabel Perón. And so that's when Jorge Rafael Videla came into power in Argentina. He was one of the three commanders in the military junta, and five days later the junta made him president.",
+        "sources": [
+          "https://www.argentina.gob.ar/sites/default/files/dai_-_0006_-_2022.pdf#page=2",
+          "https://www.argentina.gob.ar/node/48921"
+        ]
       }
     ]
   }

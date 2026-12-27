@@ -92,7 +92,9 @@ a book is logged. Each names the books it rests on by their keys in
   workers helped bring him back and how much Eva had to do with it.
   You asked how the rules changed so he could run for a second
   consecutive term. Later you noticed how disillusionment with military
-  rule drew new people to Peronism while Perón was in exile. *(fraser)*
+  rule drew new people to Peronism while Perón was in exile. You lost
+  track of who governed between the 1955 coup and his return to office
+  in 1973. *(fraser)*
 - **Peronism and fascism.** You think Fraser and Navarro downplay the
   link. Juan's admiration for Mussolini and the way Europeans read Eva's
   gestures left you wanting to know what Peronism actually borrowed from
@@ -101,9 +103,10 @@ a book is logged. Each names the books it rests on by their keys in
   trust Juan Perón blindly if Eva made the appeal than if he made it
   himself. You noticed how the Peróns made sure they got credit for
   the Foundation's work and wondered who paid for it. *(fraser)*
-- **Who gets to tell Eva's story.** You noticed what Juan wanted changed
-  in Eva's autobiography and how even the question of where to put her
-  body became political. *(fraser)*
+- **Who gets to tell Eva's story.** You noticed how Juan had Eva's
+  autobiography edited and how even the question of where to put her
+  body became political. Years later, Isabel tried to fill Eva's role
+  and revolutionaries rebelled in Eva's name. *(fraser)*
 - **Seeing a place after reading about it.** The estancias in Hudson and
   Durrell left you wanting to see a working ranch, especially the house
   and its cluster of trees in the open country. *(hudson, durrell)*
