@@ -965,6 +965,41 @@ showNotes({
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=263",
           "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=278"
         ]
+      },
+      {
+        "id": "fraser-peron-after-eva",
+        "text": "After Eva Perón died in 1952, Juan Perón became more authoritarian and lost some popularity among the middle class. But in the congressional elections in 1954 the Peronists still got over 60% of the vote.",
+        "sources": [
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=266",
+          "https://eudem.mdp.edu.ar/admin/img/ebook/La%20historia%20argentina%20reciente%20digital.pdf#page=49"
+        ]
+      },
+      {
+        "id": "fraser-plaza-de-mayo-bombing",
+        "text": "On June 16, 1955, Argentine Navy and Air Force pilots tried to kill Juan Perón. They bombed the Casa Rosada and Plaza de Mayo and ended up killing a lot of civilians. More than 300 people died. Perón wasn't even in the Casa Rosada. It was three months later, in September, that the military actually overthrew him.",
+        "sources": [
+          "https://www.argentina.gob.ar/derechoshumanos/el-bombardeo-de-plaza-de-mayo-16-de-junio-de-1955",
+          "https://www.argentina.gob.ar/anm/muestras/golpe55",
+          "https://eudem.mdp.edu.ar/admin/img/ebook/La%20historia%20argentina%20reciente%20digital.pdf#page=49"
+        ]
+      },
+      {
+        "id": "fraser-peron-in-exile",
+        "text": "After the military overthrew him in September 1955, Juan Perón escaped to Paraguay and lived in exile for many, many years. He went to Panama, Venezuela and the Dominican Republic before he got to Spain in 1960. He spent most of his exile in Madrid. It was 17 years before he set foot in Argentina again.",
+        "sources": [
+          "https://www.cedinpe.unsam.edu.ar/sites/default/files/pdfs/amaral_el_conductor_y_la_masa.pdf#page=20",
+          "https://digitales.bcn.gob.ar/files/textos/la-hora-de-los-pueblospara-visualizar.pdf#page=20"
+        ]
+      },
+      {
+        "id": "fraser-new-peronists",
+        "text": "By the late 1960s, a lot of people in Argentina had started disliking military rule. Some young people, even ones who'd grown up in families that were against Juan Perón, started thinking maybe Peronism wasn't so bad. They saw it as the strongest opposition to General Onganía's dictatorship. And a new brand of Peronism came up, on the left.",
+        "sources": [
+          "https://academica.unse.edu.ar/documentos/sociales.pdf#page=84",
+          "https://rephip.unr.edu.ar/server/api/core/bitstreams/f1650bd9-ec37-49f5-9f14-d931051b7b40/content#page=4",
+          "https://pergamo.legislatura.gob.ar/pgmedia/biblioteca/LIBROS%20DIGITALIZADOS/036285_D.pdf#page=280",
+          "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d13"
+        ]
       }
     ]
   }
