@@ -184,3 +184,24 @@ like a story. Of these, only Darwin is in the Buenos Aires shops in English.
   Forest*, by Elizabeth Royte (2001). For the humour in *The Whispering
   Land*. On a hilltop that became an island when Gatún Lake filled, the
   biologists study the monkeys and Royte studies the biologists.
+
+## 2026-12-30: Canada revisited after Greene
+
+Two picks from 20 December stay. I'd set aside Debra Thompson's *The
+Long Road Home* for now. I oversold the family history. Much of the book
+is about race and politics in the four US cities where she lived.
+
+- *Louis Riel: A Comic-Strip Biography*, by Chester Brown (2003). Start
+  here. After *Evita*, another political life told as a story. The
+  [opening pages](https://drawnandquarterly.com/wp-content/uploads/2021/09/LOUISRIEL_webcerpt.pdf)
+  label the prime minister and show why the Métis at Red River objected
+  when Canada sent surveyors onto their land. Brown flags his dramatic
+  liberties in the endnotes.
+- *Finding Otipemisiwak: The People Who Own Themselves*, by Andrea Currie
+  (2024). Read this after Brown. Currie's great-great-grandfather Elzéar
+  Goulet served with Riel. Currie herself was 38 when she found out she
+  was Métis. After Gilliland, a family search from the child's side.
+- *Beauty Tips from Moose Jaw: Travels in Search of Canada*, by Will
+  Ferguson (2004). The lighter pick. As in *City of Djinns*, a stop on
+  the journey prompts a history lesson. The self-contained stories should
+  be as easy to pick up again as Hudson's.
