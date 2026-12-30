@@ -1054,5 +1054,63 @@ showNotes({
         ]
       }
     ]
+  },
+  "greene": {
+    "title": "Getting to Know the General: The Story of an Involvement",
+    "author": "Graham Greene",
+    "notes": [
+      {
+        "id": "greene-canal-treaties",
+        "text": "General Omar Torrijos helped negotiate the treaties that would give Panama control of the Panama Canal. He signed them with Jimmy Carter in 1977.",
+        "sources": [
+          "https://history.state.gov/milestones/1977-1980/panama-canal"
+        ]
+      },
+      {
+        "id": "greene-argentine-refugees",
+        "text": "During Videla's dictatorship, several people from Argentina escaped to Panama and became refugees there.",
+        "sources": [
+          "https://www.nybooks.com/articles/1978/01/26/the-great-spectacular/",
+          "https://www.kirkusreviews.com/book-reviews/graham-greene/getting-to-know-general/"
+        ]
+      },
+      {
+        "id": "greene-generals-on-the-platform",
+        "text": "At the signing of the Panama Canal treaties in Washington in 1977, they put a lot of the dictators on the same platform. And Graham Greene thought a lot of the demonstrators weren't really distinguishing between, say, Videla of Argentina and Pinochet of Chile on one hand and Torrijos of Panama on the other hand. Greene really had a friendship with Torrijos, and he thought that he was fighting a good fight.",
+        "sources": [
+          "https://www.nybooks.com/articles/1978/01/26/the-great-spectacular/",
+          "https://www.nybooks.com/articles/1977/02/17/the-country-with-five-frontiers/",
+          "https://www.penguin.co.uk/books/355191/getting-to-know-the-general-by-graham-greene/9781473580596"
+        ]
+      },
+      {
+        "id": "greene-sandinistas-and-castro",
+        "text": "General Omar Torrijos of Panama at some point helped the Nicaraguan revolution happen. He backed the Sandinistas, who overthrew Anastasio Somoza in 1979. Also Torrijos had some kind of friendship with Fidel Castro.",
+        "sources": [
+          "https://tile.loc.gov/storage-services/master/frd/frdcstdy/pa/panamacountrystu00medi/panamacountrystu00medi.pdf#page=256",
+          "https://history.state.gov/historicaldocuments/frus1977-80v15/d198",
+          "https://history.state.gov/milestones/1977-1980/central-america-carter",
+          "https://www.washingtonpost.com/archive/entertainment/books/1984/11/04/the-novelist-and-the-dictator/f4f3eaa0-765f-42bf-8823-16d0ade7320c/"
+        ]
+      },
+      {
+        "id": "greene-panamanian-delegation",
+        "text": "Graham Greene, the author of this book, had somehow managed to be present at important meetings between political leaders. He had found his way into a network of politicians. When General Torrijos signed the Panama Canal treaties with Jimmy Carter, Greene was part of the Panamanian delegation.",
+        "sources": [
+          "https://www.nybooks.com/articles/1978/01/26/the-great-spectacular/",
+          "https://www.theguardian.com/uk/2002/dec/02/film.books",
+          "https://www.kirkusreviews.com/book-reviews/graham-greene/getting-to-know-general/"
+        ]
+      },
+      {
+        "id": "greene-torrijos-crash",
+        "text": "General Omar Torrijos of Panama eventually died in a plane crash in 1981. And Graham Greene says that maybe he shouldn't completely discount the idea that the CIA might have been responsible for it. The investigators found no traces of explosives.",
+        "sources": [
+          "https://www.laestrella.com.pa/panama/nacional/omar-muerte-torrijos-accidente-FJLE117389",
+          "https://www.theguardian.com/uk/2002/dec/02/film.books",
+          "https://www.washingtonpost.com/archive/entertainment/books/1984/11/04/the-novelist-and-the-dictator/f4f3eaa0-765f-42bf-8823-16d0ade7320c/"
+        ]
+      }
+    ]
   }
 });

@@ -15,9 +15,10 @@ a book is logged. Each names the books it rests on by their keys in
   well ordered; and *City of Djinns*, a year in Delhi in chapters that
   alternate between the author's life at the time and a lesson in the
   city's history. *(gilliland, dalrymple)*
-- **Travel memoir with history mixed in:** a writer living in or travelling
-  through a place and teaching its history along the way. Four for four so
-  far. *(dalrymple, france, durrell, winter)*
+- **Travel memoir works when the writer explains the history along the
+  way.** Greene gave you a feel for the journey, though you mostly met
+  Torrijos and his circle. He assumed you already knew the politics.
+  *(dalrymple, france, durrell, winter, greene)*
 - **Time with a few real people the writer got to know.** Guerriero follows
   one dancer and Gilliland stays with one family long enough for you to
   care what happens to them. Shumway often gave people a paragraph to
@@ -46,12 +47,13 @@ a book is logged. Each names the books it rests on by their keys in
 - **Repetition and padding, not length.** Bridges felt twice as long as it
   needed to be, but Gilliland, at about 470 pages, was hard to put down.
   *(bridges, gilliland)*
-- **Too many new names and ideas at once.** Mount's first chapter introduced
-  them in rapid succession, and you dropped the book. Bridges' many
-  characters with unfamiliar names were hard to keep track of over many
-  pages. *Smoke and Ashes* had too many names too, and was hard to follow.
-  Self-contained episodes, and reminders of what came long before, make a
-  book easier. *(mount, bridges, ghosh, hudson)*
+- **Too many unfamiliar names without enough background.** Mount threw
+  too much at you at once. You lost track of people in Bridges and Ghosh.
+  Even a short memoir can be hard. Greene barely introduced Torrijos
+  himself, and you reckon you got only 40–50% of the book. Look for
+  introductions to who's who, especially in a first book on a country.
+  Hudson's self-contained episodes and reminders helped.
+  *(mount, bridges, ghosh, hudson, greene)*
 - **Slow starts:** Winter took a third of the book to win you over. *(winter)*
 
 ## How you move between books
@@ -77,7 +79,11 @@ a book is logged. Each names the books it rests on by their keys in
   The dictatorship runs through France, Timerman and Gilliland. Shumway
   got you curious about the Enlightenment and what happened to the Black
   population of Buenos Aires. Your interest in Rosas has widened to
-  dictators around the world. *(france, durrell, timerman, gilliland, shumway)*
+  dictators around the world. In Greene you noticed Argentine refugees
+  in Panama and Torrijos's ties to Castro and the Sandinistas. Latin
+  America is starting to make more sense to you, though you're still
+  wondering who was fighting whom in Nicaragua and why.
+  *(france, durrell, timerman, gilliland, shumway, greene)*
 - **Immigration in Argentina.** Shumway left you wondering what
   became of the British immigrants in Buenos Aires. In *Evita*, you
   picked up the story of later European immigration and how much land
@@ -115,7 +121,7 @@ a book is logged. Each names the books it rests on by their keys in
 
 ## Not yet known
 
-- **How hard is too hard?** The one book that was too hard, Mount's, was too
-  hard because it introduced too much too fast. Most other difficulty
-  ratings are Claude's guesses: only Bridges (moderate) and Hudson (easy) are
-  your own. *(mount, bridges, hudson)*
+- **How hard is too hard?** You finished Greene despite missing at least
+  half of it. You dropped Mount after one chapter. Most difficulty ratings
+  are estimates. You rated Bridges moderate and Hudson easy.
+  *(greene, mount, bridges, hudson)*

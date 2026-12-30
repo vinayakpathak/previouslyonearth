@@ -173,6 +173,9 @@ like a story. Of these, only Darwin is in the Buenos Aires shops in English.
   invited Greene to Panama. A year later the British novelist was in
   Washington, part of Panama's delegation at the signing of the canal
   treaties.
+  → Read 2026-12. Hard, okay. The travel writing gave you a feel for
+  the place, mostly through Torrijos and his circle. Greene assumed so
+  much political background that you got only 40–50% of the book.
 - *Erased: The Untold Story of the Panama Canal*, by Marixa Lasso (2019).
   For the question Shumway left you with about where a whole community
   went. Why did the US clear towns in the Canal Zone that the waters of
