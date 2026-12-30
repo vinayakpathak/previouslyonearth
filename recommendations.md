@@ -205,3 +205,20 @@ is about race and politics in the four US cities where she lived.
   Ferguson (2004). The lighter pick. As in *City of Djinns*, a stop on
   the journey prompts a history lesson. The self-contained stories should
   be as easy to pick up again as Hudson's.
+
+## 2026-12-30: books about Cuba
+
+- *¡Cuba Libre! Che, Fidel, and the Improbable Revolution That Changed
+  World History*, by Tony Perrottet (2019). Start here after Greene.
+  Perrottet explains why Fidel Castro took on Fulgencio Batista. After
+  *Evita*, watch how much the rebels depended on Celia Sánchez while
+  the American press was making a hero of Castro.
+- *Bacardi and the Long Fight for Cuba: The Biography of a Cause*, by
+  Tom Gjelten (2008). Shumway left you wondering why the children of
+  settlers wanted independence. Facundo Bacardí came from Spain. His
+  Cuban-born son Emilio helped build the family rum business while
+  raising money for the rebels fighting Spain.
+- *Trading with the Enemy: A Yankee Travels Through Castro's Cuba*, by
+  Tom Miller (1992). For the everyday life you missed in Greene and the
+  humour you liked in Durrell. As shortages worsen, Miller revisits a
+  TV cook who's teaching Cubans to make steak out of grapefruit peel.
