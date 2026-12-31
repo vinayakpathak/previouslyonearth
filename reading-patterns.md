@@ -74,6 +74,10 @@ a book is logged. Each names the books it rests on by their keys in
   their own governments. What were their grievances, what did they hope
   to gain, and how does that compare with the account of Indian
   independence you know? *(shumway)*
+- **Why federations form.** After Shumway you wanted to understand
+  Argentina's federalists and unitarians. In Gray you're asking why
+  the colonies united and whether sharing power helped people with
+  different languages and cultures live together. *(shumway, gray)*
 - **A familiar story can be worth revisiting.** France's mentions of Eva
   Perón led you to Hedges and then to Fraser and Navarro. The second
   biography brought back things you'd forgotten and made you reconsider
@@ -89,10 +93,12 @@ a book is logged. Each names the books it rests on by their keys in
   America is starting to make more sense to you, though you're still
   wondering who was fighting whom in Nicaragua and why.
   *(france, durrell, timerman, gilliland, shumway, greene)*
-- **Immigration in Argentina.** Shumway left you wondering what
+- **Immigration and land ownership.** Shumway left you wondering what
   became of the British immigrants in Buenos Aires. In *Evita*, you
   picked up the story of later European immigration and how much land
-  ended up in so few hands. *(shumway, fraser)*
+  ended up in so few hands. In Gray you asked what it meant for the
+  Hudson's Bay Company to own land when the people living there had
+  no say in the deal. *(shumway, fraser, gray)*
 - **What neutrality meant in practice.** In *Evita*, you first noticed
   divided loyalties during the Second World War, then revisited the idea
   that Argentina stayed out of it after reading about the attempt to get

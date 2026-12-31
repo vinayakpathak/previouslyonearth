@@ -1112,5 +1112,118 @@ showNotes({
         ]
       }
     ]
+  },
+  "gray": {
+    "title": "The Promise of Canada: People and Ideas That Have Shaped Our Country",
+    "author": "Charlotte Gray",
+    "notes": [
+      {
+        "id": "gray-macdonald-and-cartier",
+        "text": "John A. Macdonald and George-Étienne Cartier played important roles in forming the country of Canada. John Macdonald was the more friendly, charismatic guy, and Cartier was a hardworking guy, but also abrasive.",
+        "sources": [
+          "https://www.simonandschuster.ca/books/The-Promise-of-Canada/Charlotte-Gray/9781668246313",
+          "https://parks.canada.ca/lhn-nhs/qc/etiennecartier/culture/histoire-history/evenements-events"
+        ]
+      },
+      {
+        "id": "gray-american-expansion",
+        "text": "One of the reasons the British colonies wanted to get together was that the neighbor to the south was expansionist. Apparently, some people in the USA wanted Canada to be a part of them.",
+        "sources": [
+          "https://www.canada.ca/en/intergovernmental-affairs/services/federation/federalism-canada.html",
+          "https://www.govinfo.gov/content/pkg/SERIALSET-06105_00_00-016-0017-0000/pdf/SERIALSET-06105_00_00-016-0017-0000.pdf#page=38"
+        ]
+      },
+      {
+        "id": "gray-upper-and-lower-canada",
+        "text": "It sounds kind of flipped, like Upper Canada became Ontario and Lower Canada became Quebec. Upper Canada was upstream on the St. Lawrence and Lower Canada was downstream.",
+        "sources": [
+          "https://www.ontario.ca/page/about-ontario",
+          "https://blogs.ubc.ca/msruck/files/2014/09/Voices-Visions-Ch.6.pdf#page=9",
+          "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/quebec.html"
+        ]
+      },
+      {
+        "id": "gray-cartier-affair",
+        "text": "George-Étienne Cartier had an affair with Luce Cuvillier, and that was quite talked about.",
+        "sources": [
+          "https://www.simonandschuster.ca/books/The-Promise-of-Canada/Charlotte-Gray/9781668246313"
+        ]
+      },
+      {
+        "id": "gray-hudsons-bay-company",
+        "text": "Between Ontario and British Columbia, the Hudson's Bay Company claimed to own Rupert's Land, by some definition of “own.” The Indigenous people on the land didn't really have any say in the deal to transfer it to Canada.",
+        "sources": [
+          "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/manitoba.html",
+          "https://justice.canada.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t31.html",
+          "https://www.rcaanc-cirnac.gc.ca/DAM/DAM-CIRNAC-RCAANC/DAM-TAG/STAGING/texte-text/ap_htmc_treatliv_1314921040169_eng.pdf#page=7"
+        ]
+      },
+      {
+        "id": "gray-british-columbia",
+        "text": "George-Étienne Cartier helped get British Columbia to be a part of Canada by negotiating with them and accepting big demands like building a railway and absorbing their debt.",
+        "sources": [
+          "https://www.simonandschuster.ca/books/The-Promise-of-Canada/Charlotte-Gray/9781668246313",
+          "https://justice.canada.ca/eng/rp-pr/csj-sjc/constitution/lawreg-loireg/p1t42.html"
+        ]
+      },
+      {
+        "id": "gray-manitoba",
+        "text": "George-Étienne Cartier helped negotiate the deal with the Hudson's Bay Company over Rupert's Land. Getting Manitoba to be a part of Canada was a separate negotiation with delegates from the provisional government at Red River.",
+        "sources": [
+          "https://www.simonandschuster.ca/books/The-Promise-of-Canada/Charlotte-Gray/9781668246313",
+          "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/manitoba.html",
+          "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/12888/1/document.do#page=24"
+        ]
+      },
+      {
+        "id": "gray-charlottetown",
+        "text": "The meeting in 1864 that got Canadian Confederation going was in Prince Edward Island. In Charlottetown.",
+        "sources": [
+          "https://www.canada.ca/en/parks-canada/news/2016/02/charlottetown-and-quebec-conferences-of-1864.html"
+        ]
+      },
+      {
+        "id": "gray-federalism",
+        "text": "The form of government, where there is one federal government and then many provincial governments, that was not very common back then. Canada was one of the few countries that had such a form of government in 1867.",
+        "sources": [
+          "https://www.canada.ca/en/intergovernmental-affairs/services/federation/federalism-canada.html",
+          "https://wartimecanada.ca/sites/default/files/documents/Canadian%20Democracy%20in%20Action%201945.pdf#page=31"
+        ]
+      },
+      {
+        "id": "gray-government-and-culture",
+        "text": "Part of the challenge of creating Canada was how the French and the British could live together in peace. There was a sense in which government and culture were separated. George-Étienne Cartier's idea was that people could share a political nationality without having to share a culture.",
+        "sources": [
+          "https://www.simonandschuster.ca/books/The-Promise-of-Canada/Charlotte-Gray/9781668246313",
+          "https://primarydocuments.ca/confederation-debates-legislative-assembly-february-7-1865/amp/",
+          "https://www.canada.ca/en/intergovernmental-affairs/services/federation/federalism-canada.html"
+        ]
+      },
+      {
+        "id": "gray-cartier-telegram",
+        "text": "Eventually, George-Étienne Cartier died on a trip to England, and a telegram was sent to his friend John A. Macdonald, and John Macdonald was very sad. And he started sobbing after announcing Cartier's death in the Canadian House of Commons.",
+        "sources": [
+          "https://www.simonandschuster.ca/books/The-Promise-of-Canada/Charlotte-Gray/9781668246313",
+          "https://publications.gc.ca/collections/collection_2013/parl/X1-021-eng.pdf#page=626"
+        ]
+      },
+      {
+        "id": "gray-maritimes",
+        "text": "It was challenging to get the Maritime provinces to be a part of the whole Canadian federation. Some people in Nova Scotia were worried they'd lose their identity. New Brunswick and Nova Scotia joined in 1867. Prince Edward Island held out until 1873.",
+        "sources": [
+          "https://www.historymuseum.ca/teachers-zone/stories-of-confederation/estranged-voices/",
+          "https://www.canada.ca/en/intergovernmental-affairs/services/federation/federalism-canada.html",
+          "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/prince-edward-island.html"
+        ]
+      },
+      {
+        "id": "gray-riel",
+        "text": "Louis Riel was a leader at Red River in what became Manitoba. He was French-speaking Métis, and when the Canadians from Ontario were expanding towards Manitoba, he led the resistance to Canada taking over without consulting the people who lived there.",
+        "sources": [
+          "https://www.simonandschuster.ca/books/The-Promise-of-Canada/Charlotte-Gray/9781668246313",
+          "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/manitoba.html"
+        ]
+      }
+    ]
   }
 });
