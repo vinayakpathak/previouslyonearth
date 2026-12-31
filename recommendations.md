@@ -220,3 +220,19 @@ is about race and politics in the four US cities where she lived.
   Tom Miller (1992). For the everyday life you missed in Greene and the
   humour you liked in Durrell. As shortages worsen, Miller revisits a
   TV cook who's teaching Cubans to make steak out of grapefruit peel.
+
+## 2026-12-30: Canada in prose
+
+- *The Promise of Canada: People and Ideas That Have Shaped Our Country*,
+  by Charlotte Gray (2016). Start here. In the [opening](https://www.simonandschuster.com/books/The-Promise-of-Canada/Charlotte-Gray/9781476784687),
+  Gray notices who's looking at whom in an [1864 group photo](https://www.historymuseum.ca/teachers-zone/stories-of-confederation/from-charlottetown-to-london/fathers-of-confederation/).
+  A few paragraphs later you know why Quebec wanted a federation. That
+  picks up your question about federalism after Shumway.
+- *Louis Riel and Gabriel Dumont*, by Joseph Boyden (2010). The prose
+  replacement for Brown. Dumont needs to leave quietly to fetch Riel
+  from exile. His cart squeaks. The two men disagree over how to defend
+  Métis land in 1885. Boyden imagines some of their thoughts.
+- *Beauty Tips from Moose Jaw: Travels in Search of Canada*, by Will
+  Ferguson (2004). Still the lighter pick after *City of Djinns*. A man
+  in a pub has a cousin in Fort McMurray. One parenthesis later, so
+  does everyone in Newfoundland.
