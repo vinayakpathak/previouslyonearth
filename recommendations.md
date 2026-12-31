@@ -236,3 +236,23 @@ is about race and politics in the four US cities where she lived.
   Ferguson (2004). Still the lighter pick after *City of Djinns*. A man
   in a pub has a cousin in Fort McMurray. One parenthesis later, so
   does everyone in Newfoundland.
+
+## 2026-12-30: India after Smoke and Ashes
+
+- *A Matter of Rats: A Short Biography of Patna*, by Amitava Kumar
+  (2013). Start here. You grew up in Patna and the opium factory
+  caught your eye in Ghosh. [Kumar waits for a fax](https://theaerogram.com/read-excerpt-amitavas-matter-rats-short-biography-patna/)
+  to get into the former opium warehouse at Gulzarbagh. The power goes
+  out. By one he's late for a lecture on *Waiting for Godot*.
+- *The Great Hedge of India*, by Roy Moxham (2001). The mix of travel
+  and history you liked in *City of Djinns*. [Moxham wonders](https://www.sats-papers.co.uk/11-plus-papers/the-latymer-school-11-plus-enfield/11-plus-latymer-school-4.pdf#page=2)
+  why anyone pays extra for first editions. A footnote added to a later edition
+  sends him looking for the hedge the British grew to stop salt
+  smugglers. The whole journey hangs on that opening joke.
+- *Ants Among Elephants: An Untouchable Family and the Making of Modern
+  India*, by Sujatha Gidla (2017). One family, as in Gilliland. What
+  did independence change for Gidla's mother, who fought to get an
+  education, and her uncle, who became a revolutionary? In the
+  [opening](https://us.macmillan.com/books/9780374537821/antsamongelephants/),
+  three paragraphs begin with “I was born” and get shorter as she moves
+  from birthplace to class to caste.
