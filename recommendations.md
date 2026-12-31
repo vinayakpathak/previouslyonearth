@@ -256,3 +256,24 @@ is about race and politics in the four US cities where she lived.
   [opening](https://us.macmillan.com/books/9780374537821/antsamongelephants/),
   three paragraphs begin with “I was born” and get shorter as she moves
   from birthplace to class to caste.
+
+## 2026-12-30: books about Tunisia
+
+- *Among the Faithful: Tunisia in the 1920s*, by Dahris Martin (1937).
+  [Start here](https://www.travelbooks.co.uk/shop-online-books/p/among-the-faithful-ggyd9)
+  for the pleasure of getting to know a city through the
+  people who live there, as in *City of Djinns*. At sunset in Kairouan
+  during Ramadan, Martin takes in the whole bustling street, then
+  notices that every man is holding an unlit cigarette.
+- *Tunisia: An Arab Anomaly*, by Safwan M. Masri (2017). In a story
+  from eighth-century Kairouan, [a governor's wife takes him to court](https://www.carnegiecouncil.org/media/series/39/20171211-tunisia-an-arab-anomaly-safwan-masri)
+  over a clause in their marriage contract. That picks up your question
+  after Shumway. The account of the 2011 revolution gets at your
+  question after *Evita* about unions and the military. Masri wrote
+  before President Saied suspended parliament in 2021.
+- *Salt Journals: Tunisian Women on Political Imprisonment*, edited by
+  Haifa Zangana, Christalla Yakinthou and Virginie Ladisch (2019,
+  translated from Arabic by Katharine Halls and Nariman Youssef in
+  2024). For the families you cared about in Gilliland. [Hasna Ben Abid](https://www.jstor.org/stable/jj.13792677)
+  unpacks a basket of fruit her husband brought home and remembers the
+  baskets she used to take him in prison.
