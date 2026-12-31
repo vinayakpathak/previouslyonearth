@@ -191,16 +191,14 @@ Two picks from 20 December stay. I'd set aside Debra Thompson's *The
 Long Road Home* for now. I oversold the family history. Much of the book
 is about race and politics in the four US cities where she lived.
 
-- *Louis Riel: A Comic-Strip Biography*, by Chester Brown (2003). Start
-  here. After *Evita*, another political life told as a story. The
-  [opening pages](https://drawnandquarterly.com/wp-content/uploads/2021/09/LOUISRIEL_webcerpt.pdf)
-  label the prime minister and show why the Métis at Red River objected
-  when Canada sent surveyors onto their land. Brown flags his dramatic
-  liberties in the endnotes.
+- *Louis Riel: A Comic-Strip Biography*, by Chester Brown (2003). Suggested
+  for how the [opening pages](https://drawnandquarterly.com/wp-content/uploads/2021/09/LOUISRIEL_webcerpt.pdf)
+  introduce the dispute over land at Red River.
+  → Withdrawn. You prefer literary prose you can learn from as a writer.
 - *Finding Otipemisiwak: The People Who Own Themselves*, by Andrea Currie
-  (2024). Read this after Brown. Currie's great-great-grandfather Elzéar
-  Goulet served with Riel. Currie herself was 38 when she found out she
-  was Métis. After Gilliland, a family search from the child's side.
+  (2024). Currie's great-great-grandfather Elzéar Goulet served with
+  Louis Riel. Currie herself was 38 when she found out she was Métis.
+  After Gilliland, a family search from the child's side.
 - *Beauty Tips from Moose Jaw: Travels in Search of Canada*, by Will
   Ferguson (2004). The lighter pick. As in *City of Djinns*, a stop on
   the journey prompts a history lesson. The self-contained stories should

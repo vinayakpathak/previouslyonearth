@@ -1,5 +1,10 @@
 # Reading patterns
 
+**Your preference for prose.** You like reading linearly, sentence by
+sentence. You want to read good literary prose so you can improve your
+own writing as you go. Skip comics and graphic biographies. You made
+this clear after the suggestion of Chester Brown's *Louis Riel*.
+
 **Your rule for recommendations.** Only recommend a book if it's worth
 reading in full at this point in your reading journey. Suggest individual
 chapters only when you explicitly ask for them.
