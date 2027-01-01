@@ -995,11 +995,15 @@ gray:
   title: "The Promise of Canada: People and Ideas That Have Shaped Our Country"
   author: Gray, Charlotte
   date: 2016
-  topics: [Canada, United States, Upper Canada, Lower Canada, Ontario, Quebec, Prince Edward Island, Charlottetown, Maritimes, British Columbia, Manitoba, Rupert's Land, Red River, 19th century, Canadian Confederation, nation-building, federalism, John A. Macdonald, George-Étienne Cartier, French Canadians, multiculturalism, American expansionism, indigenous peoples, land ownership, Hudson's Bay Company, railways, Métis, Louis Riel, Red River Resistance]
+  topics: [Canada, United States, Upper Canada, Lower Canada, Ontario, Quebec, Prince Edward Island, Charlottetown, Maritimes, British Columbia, Manitoba, Rupert's Land, Red River, 19th century, 20th century, Napoleonic Wars, Canadian Confederation, nation-building, federalism, John A. Macdonald, George-Étienne Cartier, French Canadians, multiculturalism, American expansionism, indigenous peoples, land ownership, Hudson's Bay Company, railways, Métis, Louis Riel, Red River Resistance, Thomas Scott, Red River Expedition, Sam Steele, North-West Mounted Police, Royal Canadian Mounted Police, Musical Ride, public relations]
   form: narrative history
   # The company surrendered its charter claims. Negotiations with the
   # Red River provisional government led to the creation of Manitoba.
   # https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/manitoba.html
+  # Steele served at Red River in the militia in 1870. He joined the
+  # newly formed North-West Mounted Police in 1873.
+  # https://www.mhs.mb.ca/docs/pageant/17/winnipegriver.shtml
+  # https://rcmp.ca/en/history-rcmp/famous-cases-events-and-people
   read:
     status: reading
     difficulty: moderate
@@ -1043,6 +1047,24 @@ gray:
       - Louis Riel was a leader in Manitoba. He was French-speaking
         Métis, and when the Canadians from Ontario were expanding towards
         Manitoba, he revolted.
+      - So the Mounties police were created with the idea of fixing
+        some of the issues arising in law enforcement in the U.S. And
+        there was some higher emphasis on peace, particularly with the
+        Indigenous population.
+      - Sam Steele was one of the first Mounties. His father was, I
+        think, in the Napoleonic Wars or something.
+      - The first time that Sam Steele had an important role to play
+        was connected with what was happening in Manitoba. The
+        Confederation bought the land from Hudson's Bay Company in
+        Manitoba and was trying to extend the Dominion to that area.
+        But there was some conflict with the people already residing
+        there, and Louis Riel was their leader, and something had
+        happened where they had asked to execute somebody from Ontario,
+        I think. I'm forgetting the details. But anyway, Sam Steele
+        played some kind of important role in resolving this conflict.
+      - The Mounties also were used as PR for Canada. They would go all
+        over the world and do some shows. This was unusual for a police
+        force.
     questions: |
       - Something Étienne Cartier. Cartier? Cartier, I think.
       - I don't quite understand what the motivation was behind making
@@ -1059,6 +1081,14 @@ gray:
         money from?
       - And initially it was called the Confederation, or also the
         Dominion? I'm confused again.
+      - And apparently some movies like Pulp Fiction are based on him,
+        but I don't remember how. (Sam Steele)
+      - I need to read more about the Napoleonic Wars.
+      - Something had happened where they had asked to execute somebody
+        from Ontario, I think. I'm forgetting the details. (Louis Riel
+        and Red River)
+      - Sam Steele played some kind of important role in resolving this
+        conflict. (What was his role in Manitoba?)
     thoughts: |
       Also, it seems this is... the book doesn't say it exactly in these
       words, but the fact that the challenge of creating the country was

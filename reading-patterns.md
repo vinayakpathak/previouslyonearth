@@ -91,8 +91,10 @@ a book is logged. Each names the books it rests on by their keys in
   dictators around the world. In Greene you noticed Argentine refugees
   in Panama and Torrijos's ties to Castro and the Sandinistas. Latin
   America is starting to make more sense to you, though you're still
-  wondering who was fighting whom in Nicaragua and why.
-  *(france, durrell, timerman, gilliland, shumway, greene)*
+  wondering who was fighting whom in Nicaragua and why. Reading about
+  Sam Steele's father in Gray made you want to read more about the
+  Napoleonic Wars.
+  *(france, durrell, timerman, gilliland, shumway, greene, gray)*
 - **Immigration and land ownership.** Shumway left you wondering what
   became of the British immigrants in Buenos Aires. In *Evita*, you
   picked up the story of later European immigration and how much land

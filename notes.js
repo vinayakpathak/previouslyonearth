@@ -1223,6 +1223,64 @@ showNotes({
           "https://www.simonandschuster.ca/books/The-Promise-of-Canada/Charlotte-Gray/9781668246313",
           "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/manitoba.html"
         ]
+      },
+      {
+        "id": "gray-mounties-american-west",
+        "text": "The Mounties were created in 1873 partly to avoid some of the issues arising in the U.S. West, particularly the scale of warfare with Indigenous peoples. The Canadian government also wanted to assert control over the West.",
+        "sources": [
+          "https://parks.canada.ca/culture/designation/evenement-event/police-montee-creation-mounted-police?wbdisable=true",
+          "https://globalnews.ca/news/3147357/west-block-transcript-season-6-episode-16/"
+        ]
+      },
+      {
+        "id": "gray-first-mounties",
+        "text": "Sam Steele was one of the first Mounties. He joined the North-West Mounted Police in 1873, the year it was created.",
+        "sources": [
+          "https://rcmp.ca/en/history-rcmp/famous-cases-events-and-people",
+          "https://omeka.library.ualberta.ca/exhibits/show/forty/intro/bio"
+        ]
+      },
+      {
+        "id": "gray-steele-pulp-fiction",
+        "text": "Apparently Sam Steele was one of the models for the heroic Mountie in pulp fiction and Hollywood movies.",
+        "sources": [
+          "https://hazlitt.net/feature/reimagining-canadian-culture-pierre-berton-meets-wire",
+          "https://nwmp.galtmuseum.com/chapters/the-legacy-of-the-nwmp-today"
+        ]
+      },
+      {
+        "id": "gray-steele-father",
+        "text": "Sam Steele's father, Elmes Yelverton Steele, was in the Napoleonic Wars. He served in the British Royal Navy.",
+        "sources": [
+          "https://www.biographi.ca/en/bio/steele_elmes_yelverton_9E.html",
+          "https://www.biographi.ca/en/bio/7722?revision_id=31266"
+        ]
+      },
+      {
+        "id": "gray-thomas-scott",
+        "text": "The person from Ontario who was executed at Red River was Thomas Scott. He was one of the armed opponents of Louis Riel's provisional government. A military tribunal sentenced him to death and Riel refused to intervene.",
+        "sources": [
+          "https://www.biographi.ca/en/bio.php?id_nbr=4695",
+          "https://www.gov.mb.ca/chc/louis_riel/life_events.html",
+          "https://news.gov.mb.ca/news/archives/1964/03/1964-03-06-this_week_in_history.pdf#page=1"
+        ]
+      },
+      {
+        "id": "gray-steele-red-river",
+        "text": "Sam Steele went to Manitoba as a private in the 1st Ontario Rifles on the Red River expedition in 1870. By the time he got to Upper Fort Garry, Louis Riel had already left.",
+        "sources": [
+          "https://www.mhs.mb.ca/docs/pageant/17/winnipegriver.shtml",
+          "https://www.electriccanadian.com/forces/fortyyearsincana00steeuoft.pdf#page=44",
+          "https://www.gov.mb.ca/chc/louis_riel/life_events.html"
+        ]
+      },
+      {
+        "id": "gray-musical-ride",
+        "text": "The Mounties also were used as PR for Canada. They would go all over the world and do some shows. The show on horseback is called the Musical Ride.",
+        "sources": [
+          "https://rcmp.ca/en/corporate-information/musical-ride/history-rcmp-musical-ride",
+          "https://rcmp.ca/en/corporate-information/publications-and-manuals/evaluation-rcmps-musical-ride"
+        ]
       }
     ]
   }

@@ -228,9 +228,11 @@ is about race and politics in the four US cities where she lived.
   Gray notices who's looking at whom in an [1864 group photo](https://www.historymuseum.ca/teachers-zone/stories-of-confederation/from-charlottetown-to-london/fathers-of-confederation/).
   A few paragraphs later you know why Quebec wanted a federation. That
   picks up your question about federalism after Shumway.
-  → Reading 2026-12. The first chapter has you wondering why the
+  → Started 2026-12. The first chapter has you wondering why the
   colonies united, how French and English speakers shared power and
   what the Hudson's Bay Company could sell.
+  → Still reading 2027-01. Sam Steele brought you back to Louis Riel
+  and Red River. His father's story led to the Napoleonic Wars.
 - *Louis Riel and Gabriel Dumont*, by Joseph Boyden (2010). The prose
   replacement for Brown. Dumont needs to leave quietly to fetch Riel
   from exile. His cart squeaks. The two men disagree over how to defend
