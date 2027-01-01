@@ -1267,8 +1267,10 @@ showNotes({
       },
       {
         "id": "gray-steele-red-river",
-        "text": "Sam Steele went to Manitoba as a private in the 1st Ontario Rifles on the Red River expedition in 1870. By the time he got to Upper Fort Garry, Louis Riel had already left.",
+        "text": "When Canada sent surveyors to divide up Métis land in Manitoba, Louis Riel led the resistance. Sam Steele, a future Mountie, was one of the soldiers Canada sent in 1870. He reached Riel's headquarters five days after Riel fled.",
         "sources": [
+          "https://parks.canada.ca/lhn-nhs/mb/forks/culture/histoire-history/transition",
+          "https://rcmp.ca/en/history-rcmp/famous-cases-events-and-people",
           "https://www.mhs.mb.ca/docs/pageant/17/winnipegriver.shtml",
           "https://www.electriccanadian.com/forces/fortyyearsincana00steeuoft.pdf#page=44",
           "https://www.gov.mb.ca/chc/louis_riel/life_events.html"
